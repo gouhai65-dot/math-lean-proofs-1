@@ -1,0 +1,10 @@
+/build/
+/lean/.lake/
+__pycache__/
+*.py[cod]
+.venv/
+*.aux
+*.out
+*.log
+*.xdv
+*.synctex.gz
