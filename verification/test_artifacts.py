@@ -36,6 +36,9 @@ class ProofAuditTests(unittest.TestCase):
         self.assertIn("ExactResults.Angular.base_nine",names)
         self.assertIn("ExactResults.Endpoint.no_density_including_endpoint",names)
         self.assertIn("ExactResults.CantorFourier.rational_projection",names)
+        self.assertIn("ExactResults.NullObservers.good_area_zero",names)
+        self.assertIn("ExactResults.Weight.minimum_spaced",names)
+        self.assertIn("ExactResults.Concatenation.transfer_blocks",names)
 
     def test_wrapping(self):
         report = "'test' depends on axioms:\n [propext,\n Quot.sound]\n"

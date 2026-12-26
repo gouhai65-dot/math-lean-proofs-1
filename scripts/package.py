@@ -3,7 +3,7 @@ import argparse
 from hashlib import sha256
 from pathlib import Path
 import re
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+from zipfile import ZipFile, ZipInfo, ZIP_STORED
 
 from check import BASE, INDEX, files, require
 
@@ -28,7 +28,7 @@ def main():
             item = ZipInfo(root+"/"+rel,(2026,12,26,0,0,0))
             item.create_system = 3
             item.external_attr = 0o100644 << 16
-            z.writestr(item,raw,compress_type=ZIP_DEFLATED,compresslevel=9)
+            z.writestr(item,raw,compress_type=ZIP_STORED)
             if rel.startswith("papers/") and rel.endswith(".pdf"):
                 pdf_name = rel.removeprefix("papers/").replace("/", "-")
                 with (a.out/pdf_name).open("xb") as f:

@@ -25,6 +25,10 @@ jobs:
           persist-credentials: false
       - name: Verify manifest, references and source invariants
         run: python3 -B scripts/check.py
+      - name: Regenerate and independently verify the tent certificate
+        run: |
+          python3 -B scripts/generate_tents.py --check
+          python3 -B verification/tents.py
       - name: Test independent checkers
         run: python3 -B -m unittest discover -s verification -v
 

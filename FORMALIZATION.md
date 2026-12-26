@@ -1,10 +1,10 @@
 # Proof status
 
-[Paper](papers/projections/en.pdf) · [Chinese edition](papers/projections/zh.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
 
-## Which statements have proofs?
+## Planar projections
 
 A completed row describes the precise statement in that row. It does not extend to all theorems in the cited section.
 
@@ -20,7 +20,7 @@ A completed row describes the precise statement in that row. It does not extend 
 | Every representing density on that arc is essentially unbounded in every open subarc. | [Observers.no_essential_bound](lean/ExactResults/Observers.lean) | FORMALIZED |
 | Identification of the log digit-count ratios with Hausdorff dimension and the transfer between a circle and its radian chart. | Written proof in the paper | PENDING |
 | Absolute continuity, exact dimensionality of conditionals and typical set slices in Theorems 1.1 and 1.2. | Written proof in the paper | PENDING |
-| Area zero of the particular residual set constructed in Section 6. | Written proof in Section 7 | PENDING |
+| The particular residual set of observers in Section 6 has zero area in the real plane. | [NullObservers.good_area_zero](lean/ExactResults/NullObservers.lean) | FORMALIZED |
 
 Propositions and theorems that combine a completed obstruction with an unformalized dimension or density-existence assertion have **PARTIAL** overall coverage. None of the completed statements assumes the main projection theorem. In particular the density obstructions do not supply an existence proof for a density.
 
@@ -29,6 +29,23 @@ Propositions and theorems that combine a completed obstruction with an unformali
 **Odd bases.** The first sample space is the product of independent infinite sequences with uniform letters in `Fin m` and `Fin 2`. Digits start at index zero and have weight $b^{-(i+1)}$. The angle is $\arctan(Y/(1+X))$. The obstruction is formulated using existence of a nonnegative real function in the corresponding Lebesgue space which represents the angle measure on every finite-length measurable set. The statement about $m$ as a function of $p$ is existential after $p$ has been fixed.
 
 **Cantor product.** An independent uniform letter in `Fin 4` is mapped in order to $(0,0),(0,2),(2,0),(2,2)$, with base three on both coordinates. Both coordinates lie between zero and one. Observers range over the open square $(-11/10,-9/10)^2$, with its relative topology. The obstruction is on the interval of angles $(\arctan 1,\arctan(3/2))$. The proof works with the angle distribution of the actual random point. Upper semicontinuity is relative to that interval. An extended-valued representative must give the correct nonnegative integral on every measurable subset of it. No measurability assumption is needed to derive the contradiction under that identity.
+
+## Translated sums
+
+| Mathematical statement | Lean declaration or source | Status |
+| --- | --- | --- |
+| A closed semicircle contains all positions on a suitable bad orbit when there are at most three positions. The unit-spaced four have sharp covering radius $1/5$ of a turn over $[1/5,2/5]$. | [Phase.three_bad_orbit and Phase.radius_is_sharp](lean/ExactResults/Phase.lean) | FORMALIZED |
+| For a nonzero continuous nonnegative weight supported on a closed interval of length $D>0$, the minimum over finite nonnegative positions satisfying (4.1) on every dyadic orbit is four. | [Weight.kernel_ne and Weight.minimum_spaced](lean/ExactResults/Weight.lean) | FORMALIZED |
+| The weighted main term in either orientation with error at most $B$ and amplitude $A\ge0$ gives bounds of opposite sign once $A$ times the gain exceeds $B$. | [Weight.weighted_signs](lean/ExactResults/Weight.lean) | FORMALIZED |
+| For the actual two-peak kernel in Example 4.2 the unit positions fail (4.1) while spacing four works. | [TwoPeaks.two_peaks](lean/ExactResults/TwoPeaks.lean) | FORMALIZED |
+| The recurrence counts walks with fixed endpoints. Restriction to a component preserving all return edges preserves the return count. For the grid, leading-bit labels recover distinct words. | [Walks.count_correct, component_count and grid_count](lean/ExactResults/Walks.lean) | FORMALIZED |
+| Any infinite admissible path stays in the indicated closed cells after taking the binary tails. Local cell bounds transfer to every doubled pair. | [BinaryGrid.orbit_cell and BinaryGrid.transfer](lean/ExactResults/BinaryGrid.lean) | FORMALIZED |
+| For any positive common block length and arbitrary admissible return blocks, the stream returns at every seam and satisfies the strict bound at all times. Positive count yields existence. | [Concatenation.transfer_blocks and exists_passed](lean/ExactResults/Concatenation.lean) | FORMALIZED |
+| The full sum tests in Theorem 1.1, Proposition 4.1 and Example 4.2, including Poisson summation, error control, scale prescription and the converse. | Geometric parts listed above | PARTIAL |
+| The fixed-origin grid criterion, first-component theorem and tent classification. | Theorems 1.2 and 1.3, Propositions 5.1 and 6.1 | PENDING |
+| The two parameter families of Theorem 8.1, including the prefix, evaluated graph, concrete count, digit dimension and projection argument. | General return path and coding results above | PARTIAL |
+
+The phase predicates use turns and closed semicircles. The orbit criterion is defined by the displayed mathematical condition (4.1). Equivalence with the original arithmetic test requires a further argument in the paper. Each list representing a walk includes its starting cell and omits its separately fixed final cell. A zero-length walk is possible exactly for equal endpoints. The infinite-path statements take the edge rules and a strict bound throughout each source cell as explicit local hypotheses. The [separate certificate](docs/tents.md) supplies the concrete finite checks outside Lean.
 
 ## Trust and rerunning
 

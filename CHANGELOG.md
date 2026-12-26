@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 · 2026-12-26
+
+- Added *Translated divisor sums and dyadic sign tests* in English and Chinese, with the general position criterion, the strict grid threshold and the classification for triangular weights.
+- Supplied an exact certificate for two roots, the success band and return counts. The workflow regenerates and verifies the data independently.
+- Added Lean proofs for the minimum number of positions in the geometric test, the weighted phase bounds, the two-peak example, return words, real binary tails and concatenation. Also proved zero area for the specific residual set of observers constructed in the first paper.
+- Switched the source ZIP to uncompressed entries with fixed metadata for cross-platform reproduction.
+
 ## 0.1.0 · 2026-12-26
 
 - Prepared a bilingual preprint on planar digit measures, fixed observers and typical fibres.

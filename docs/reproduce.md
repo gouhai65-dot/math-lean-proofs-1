@@ -6,10 +6,14 @@ These instructions start at the root of an anonymous clone. Python 3.11 or later
 git clone https://github.com/gouhai65-dot/math-lean-proofs-1.git
 cd math-lean-proofs-1
 python3 -B scripts/check.py
+python3 -B scripts/generate_tents.py --check
+python3 -B verification/tents.py
 python3 -B -m unittest discover -s verification -v
 ```
 
 The manifest covers every tracked file except itself. It detects accidental changes. A checksum supplied with the files is not a signature. Compare against a trusted Git commit or tag before running code. For the source archive run `python3 -B scripts/check.py --no-git`. In an archive, a path is verified against the content manifest but there is no Git index to compare with.
+
+The [tent certificate guide](tents.md) explains the independent root, subdivision and return-walk checks. The verifier does not import the generator. Both programs and their tests run offline.
 
 ## Lean
 
@@ -32,7 +36,7 @@ The [formalization table](../FORMALIZATION.md) describes what a successful audit
 
 ## Typesetting and PDF audit
 
-The primary entry points are [en.tex](../papers/projections/en.tex) and [zh.tex](../papers/projections/zh.tex). Both read a single bilingual source. A language switch selects the corresponding prose around common mathematical expressions. Bibliographic entries are typeset in that source. Each paper also has a BibTeX database. The compilation script stages the shared layout and the chosen files in a fresh temporary directory. Direct compilation from the article directory alone lacks these staged inputs.
+Use the English and Chinese entry points for [projections](../papers/projections) and [translated sums](../papers/tents). Each pair of `en.tex` and `zh.tex` files reads one bilingual source. A language switch selects the corresponding prose around common mathematical expressions. Bibliographic entries are typeset in that source. Each paper also has a BibTeX database. The compilation script stages the shared layout and the chosen files in a fresh temporary directory. Direct compilation from the article directory alone lacks these staged inputs.
 
 For Debian or Ubuntu install the TeX packages below. Create the environment in `build` or another ignored directory. Each paper is compiled in both languages. XeLaTeX runs three times with shell escape disabled.
 
@@ -54,11 +58,11 @@ Different engines and TeX releases may produce different bytes, page breaks and 
 ## Version archives
 
 ```sh
-python3 -B scripts/package.py --version v0.1.0
+python3 -B scripts/package.py --version v0.2.0
 ```
 
-The output directory must be empty. The package command uses the manifest, verifies the archive members by reading them back and creates a SHA-256 list for the named PDFs and source ZIP. Zip entries use a fixed timestamp. Auxiliary files and third-party checkouts are excluded.
+The output directory must be empty. The package command uses the manifest, verifies the archive members by reading them back and creates a SHA-256 list for the named PDFs and source ZIP. Zip entries use a fixed timestamp, fixed Unix permissions and the stored method so that different compression libraries do not change the bytes. Auxiliary files and third-party checkouts are excluded.
 
 ## 中文复验提示
 
-在仓库根目录按顺序检查清单、运行负例测试、构建 Lean 并打印公理。选用中文 PDF 时，构建器按锁定版本获取字体并校验哈希。已具备全部字体和本地 TeX 环境时可加 `--offline`。中英文正文共享数学公式，但页数可不同。PDF 审查比较引用和定位点，数学证明的审查范围另见[状态表](../FORMALIZATION.md)。
+在仓库根目录按顺序检查清单、再生并独立核算三角权证书、运行测试、构建 Lean 并打印公理。选用中文 PDF 时，构建器按锁定版本获取字体并校验哈希。已具备全部字体和本地 TeX 环境时可加 `--offline`。中英文正文共享数学公式，但页数可不同。PDF 审查比较引用和定位点，数学证明的审查范围另见[状态表](../FORMALIZATION.md)。

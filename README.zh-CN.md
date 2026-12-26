@@ -2,6 +2,16 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
+如何从稀疏的采样中检出三角和的大值？漏检的尺度集又能有多大？这两篇论文通过一个反例构造相连，其中平面数字测度的投影定理给出了从平面构造到正长度参数集的一步。
+
+## 哪些尺度能检出大值？
+
+[**平移约数和与二进尺度上的符号判据**](papers/tents/zh.pdf) · [英文论文](papers/tents/en.pdf) · [双语源码](papers/tents/article.inc) · [文献库](papers/tents/references.bib) · [证书说明](docs/tents.md)
+
+考察带约数权 $\sigma_{-2}$、非负窗口和归一化因子 $\sqrt N$ 的有限正弦和。频率取无理数，窗口连续、非零、分段二阶连续可微，弱导数有界变差，支集为非负半轴的紧子集。在 $N=2^k$ 的各尺度上，四个固定相对位置就能检出频率的连分数部分商无界，并在同一批尺度上同时出现正负两号的大值。即使每层重新选择共同平移量和相位，结论仍成立。任意三个位置都不能普遍做到这一点。
+
+固定原点时，论文给出所有采样网格共同适用的严格间距界，并按三角权峰位分类。即使相邻尺度比上极限不超过二的网格中已有反例，单独的二进网格仍可能成功。峰位略偏右时，有整段成功的区间，也有正测度的漏检集。[小型证书](certificates/tents.json)与两套独立程序核验其中的有限不等式和游走计数。
+
 ## 一个固定的观察点能看见什么？
 
 把每个坐标写成三进制展开，每一位独立等概率地取 0 或 2。沿有理斜率作线性投影，所得测度有一列不衰减的傅里叶系数。若从任意给定点观察它的方向，角度分布却是绝对连续的。即使观察点就在康托乘积上，去掉这个零质量的点也足够了。区别在于视线的方向会随样本点变化。
@@ -14,16 +24,18 @@
 
 ## 复验
 
-从仓库根目录执行。前两条只需 Python 3.11 或更高版本的标准库，第三条还要有 [elan](https://github.com/leanprover/elan)、Git 和公开依赖的网络访问。Windows 可将 `python3` 换成 `python`。
+从仓库根目录执行。前四条只需 Python 3.11 或更高版本的标准库，最后一条还要有 [elan](https://github.com/leanprover/elan)、Git 和公开依赖的网络访问。Windows 可将 `python3` 换成 `python`。
 
 ```sh
 python3 -B scripts/check.py
+python3 -B scripts/generate_tents.py --check
+python3 -B verification/tents.py
 python3 -B -m unittest discover -s verification -v
 python3 -B scripts/check_lean.py --cache
 ```
 
 [复现说明](docs/reproduce.md) 给出 PDF 构建、离线输入、文件校验和发行包的操作方法。[持续集成](.github/workflows/verify.yml) 重新构建证明和中英文论文。
 
-主投影与切片定理有书面证明，采用 Shmerkin 已发表的两条维数定理。部分反例论证有独立 Lean 证明，逐项范围见[形式化说明](FORMALIZATION.md)。正面投影定理不依赖数值实验。
+主投影与切片定理有书面证明，采用 Shmerkin 已发表的两条维数定理。位置几何最小数、闭路组合原理及部分反例论证有独立 Lean 证明，逐项范围见[形式化说明](FORMALIZATION.md)。正面投影定理不依赖数值实验。
 
 本文以 Arithmetic and Fractals 为项目署名。人工智能参与了数学推导、写作和核验。另见[引用元数据](CITATION.cff)、[版本记录](CHANGELOG.md)及[权利说明](NOTICE.md)。
