@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0 · 2026-12-27
+
+- Add the English and Chinese preprint on sharp bounds for two samples of three rotating phases.
+- Verify the extremal ratio, exact gap, minimizers, limiting cases, dyadic samples and sharp trigonometric examples in Lean.
+
 ## 0.5.0 · 2026-12-27
 
 - Added *Restricted denominators and a prescribed irrationality exponent* in English and Chinese, including the local gauge criterion, base powers and an application to a Hölder level.

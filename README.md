@@ -2,7 +2,15 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-These bilingual preprints study rational approximation, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+These bilingual preprints study rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## How close can two three-term sums come to zero?
+
+[**Sharp bounds for two samples of three rotating phases**](papers/sector/en.pdf) · [中文论文](papers/sector/zh.pdf) · [Source](papers/sector/article.inc) · [Bibliography](papers/sector/references.bib)
+
+Three vectors of lengths $a,b,d$ add to zero. Double their angles, then rotate the first two vectors together by at most a quarter turn. Can the new sum also vanish? The largest possible $b/a$ is $2$. The lengths $1,2,\sqrt3$ attain it.
+
+For every positive even power $N$, the paper gives the exact minimum of the larger modulus under $a+b+d=1$ and $b\ge Ra$. It classifies every minimizer at and above the threshold. The [Lean minimum theorem](lean/ExactResults/SharpGap.lean) includes zero weights. [Integer frequencies](lean/ExactResults/Trinomial.lean) realize the sharp bound for a trigonometric trinomial.
 
 ## Can the ordinary exponent be fixed in advance?
 
@@ -65,6 +73,6 @@ The [reproduction guide](docs/reproduce.md) includes PDF compilation, offline in
 
 ## Evidence and citation
 
-The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean proofs cover specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
+The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean also verifies the phase minimum, its equality cases, specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
 
 Arithmetic and Fractals is a project attribution. AI systems assisted in the mathematics, writing and verification. See [citation metadata](CITATION.cff), the [version history](CHANGELOG.md) and the [rights notice](NOTICE.md).

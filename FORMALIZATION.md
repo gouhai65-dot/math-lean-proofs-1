@@ -1,8 +1,23 @@
 # Proof status
 
-[Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Three rotating phases
+
+The unit directions and the half-plane constraint on the multiplier are explicit. Each row below describes a formal result. Proofs can differ from the argument in the paper.
+
+| Paper | Lean files and conclusions |
+|---|---|
+| Theorem 1.1 | [Recurrence](lean/ExactResults/Recurrence.lean) proves the pair of root alternatives. [Sector](lean/ExactResults/Sector.lean) finds the maximum over the two odd orders and constructs a witness. [Balance](lean/ExactResults/Balance.lean) gives the upper-order formula. [Trinomial](lean/ExactResults/Trinomial.lean) proves strict comparison by rigidity. |
+| Theorem 1.2 | [SharpGap](lean/ExactResults/SharpGap.lean) gives `exact_minimum` as an `IsLeast` statement for every real bound on the ratio, including the faces of the closed simplex. At and above the transition, `equality_iff` and `witness` classify the minimizers and realize every allowed sign. The signed choices are in [PhaseChoice](lean/ExactResults/PhaseChoice.lean) and the third weight in [GapProfiles](lean/ExactResults/GapProfiles.lean). |
+| Preliminary bounds | [Turning](lean/ExactResults/Turning.lean), [Separation](lean/ExactResults/Separation.lean) and [OptimalGap](lean/ExactResults/OptimalGap.lean) give explicit estimates and positivity statements, with the allowed shifts stated separately. |
+| Variable projection | [CurveTest](lean/ExactResults/CurveTest.lean) and [Incline](lean/ExactResults/Incline.lean) give the global trigonometric estimate. [PhaseResidues](lean/ExactResults/PhaseResidues.lean), [BranchComparison](lean/ExactResults/BranchComparison.lean) and [RotationFrame](lean/ExactResults/RotationFrame.lean) give the angle comparison and a bound for $b\ge2a$. [GlobalSupport](lean/ExactResults/GlobalSupport.lean) proves the bound on the entire nonnegative cone, the exact equality condition including zero weights and strictness when $b<P_N a$. [GapLimits](lean/ExactResults/GapLimits.lean) includes the positive-first-weight configuration for the restricted bound, the right-hand slope, the large-ratio limit and the minimum on the face with zero first weight. |
+| Two dyadic times | [DyadicPairs](lean/ExactResults/DyadicPairs.lean) proves the maximum ratio and the least gap for every starting time and every positive separation. [Resonance](lean/ExactResults/Resonance.lean) and [CubicTable](lean/ExactResults/CubicTable.lean) give the two-zero classification, third-sample moduli and the case of perpetual cancellation. |
+| Two values of a trinomial | [Trinomial](lean/ExactResults/Trinomial.lean) proves the bound at any pair of natural frequencies and constructs strictly ordered positive frequencies attaining it. The frequencies are chosen before the ratio constraint. |
+
+The periodic example, the asymptotic growth of the threshold and the closing observation on smaller arcs have written proofs.
 
 ## Restricted denominators
 

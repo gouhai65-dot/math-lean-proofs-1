@@ -2,7 +2,15 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-本项目收录有理逼近、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+本项目收录有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## 三个向量能连续两次相消吗？
+
+[**三个复相位两次采样的最优界**](papers/sector/zh.pdf) · [英文论文](papers/sector/en.pdf) · [双语源码](papers/sector/article.inc) · [参考文献](papers/sector/references.bib)
+
+三个长度为 $a,b,d$ 的向量相加为零。将它们的角度加倍，再把前两个向量一起转动至多四分之一圈。如果此时仍相消，正权比 $b/a$ 最大为 $2$，长度 $1,2,\sqrt3$ 就能达到。
+
+对任意正偶数幂 $N$，论文求出 $a+b+d=1$、$b\ge Ra$ 时两次观测中较大模的最小值，并分类临界点及其以上的所有极小构型。[Lean 最小值定理](lean/ExactResults/SharpGap.lean)允许零权。[三项式构造](lean/ExactResults/Trinomial.lean)给出能取等的整数频率。
 
 ## 限制分母时能否同时指定通常无理性指数？
 
@@ -63,6 +71,6 @@ python3 -B scripts/check_lean.py --cache
 
 [复现说明](docs/reproduce.md) 给出 PDF 构建、离线输入、文件校验和发行包的操作方法。[持续集成](.github/workflows/verify.yml) 重新构建证明和中英文论文。
 
-主投影与切片定理有书面证明，采用 Shmerkin 已发表的两条维数定理。位置几何最小数、闭路组合原理及部分反例论证有独立 Lean 证明。径向返回的序列估计在显式上界假设下完成了形式化。逐项范围见[形式化说明](FORMALIZATION.md)。正面投影定理不依赖数值实验。
+主投影与切片定理有书面证明，采用 Shmerkin 已发表的两条维数定理。三相的精确间隔与取等条件、位置几何最小数、闭路组合原理及部分反例论证有独立 Lean 证明。径向返回的序列估计在显式上界假设下完成了形式化。逐项范围见[形式化说明](FORMALIZATION.md)。正面投影定理不依赖数值实验。
 
 本文以 Arithmetic and Fractals 为项目署名。人工智能参与了数学推导、写作和核验。另见[引用元数据](CITATION.cff)、[版本记录](CHANGELOG.md)及[权利说明](NOTICE.md)。

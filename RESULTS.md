@@ -1,5 +1,24 @@
 # Results and limits
 
+## Two observations of three rotating phases
+
+[Paper in English](papers/sector/en.pdf) · [中文论文](papers/sector/zh.pdf) · [Lean coverage](FORMALIZATION.md)
+
+Take a positive even integer $N$. Let $z,v,s$ be unit complex numbers with $\operatorname{Re}s\ge0$. Set $A=a+bz+dv$, $B=s(a+bz^N)+dv^N$. For $\theta=\pi/(2(N+1))$, take $\gamma=2\theta$ when $4\mid N$ and $\gamma=0$ otherwise. Write $P=\cos\gamma/\sin\theta$.
+
+| Constraint | Sharp result |
+|---|---|
+| All weights positive and $A=B=0$ | The largest $b/a$ is $P$, attainable at $s=i$. |
+| Nonnegative weights with sum one and $b\ge Ra$ | The minimum of $\max(\lvert A\rvert,\lvert B\rvert)$ is zero for $R\le P$. For $R\ge P$ it is $m/\sqrt{T^2+m^2}$, where $m=R\sin\theta-\cos\gamma$, $D=R\cos\theta+\sin\gamma$ and $T=1+R+D$. |
+| All minimizers for $R\ge P$ | Up to simultaneous conjugation take $s=i$, $z=i e^{i(\theta-\gamma)}$, $v=-z e^{-i\theta}$, with $a:b:d=1:R:(D+m^2/T)$. When $R=P$ and $4\mid N$, one may also replace $\gamma$ by $-\gamma$ in all formulas. |
+| Boundary face $a=0$ | The minimum is $\sin(\theta/2)$, also the large-$R$ limit. |
+
+Without normalization, every nonnegative triple satisfies
+$\max(\lvert A\rvert,\lvert B\rvert)\ge b\sin(\theta-\sigma)+d\sin\sigma-a\cos(\gamma-\sigma),\qquad 0\le\sigma\le\theta/2.$
+The inequality is strict when $b<Pa$. The paper gives necessary and sufficient conditions for equality, also on the boundary.
+
+For a fixed even power there is a pair of integer frequencies giving equality for every $R$ with suitably chosen weights. Prescribing the frequencies in advance can impose further constraints. Allowing $s=-1$ removes the threshold. The theorem concerns complex moduli. Both imaginary parts can vanish even for large $b/a$.
+
 ## A prescribed ordinary exponent
 
 [Paper in English](papers/exponents/en.pdf) · [中文论文](papers/exponents/zh.pdf) · [Lean coverage](FORMALIZATION.md)
