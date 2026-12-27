@@ -8,12 +8,15 @@ cd math-lean-proofs-1
 python3 -B scripts/check.py
 python3 -B scripts/generate_tents.py --check
 python3 -B verification/tents.py
+python3 -B scripts/generate_arcs.py --check
+python3 -B verification/arcs.py
+python3 -B verification/arc_search.py
 python3 -B -m unittest discover -s verification -v
 ```
 
 The manifest covers every tracked file except itself. It detects accidental changes. A checksum supplied with the files is not a signature. Compare against a trusted Git commit or tag before running code. For the source archive run `python3 -B scripts/check.py --no-git`. In an archive, a path is verified against the content manifest but there is no Git index to compare with.
 
-The [tent certificate guide](tents.md) explains the independent root, subdivision and return-walk checks. The verifier does not import the generator. Both programs and their tests run offline.
+The [tent certificate guide](tents.md) explains the independent root, subdivision and return-walk checks. The verifier does not import the generator. The [arc certificate guide](arcs.md) explains the endpoint, dual price and exhaustive checks. The generators, verifiers and tests run offline.
 
 ## Lean
 
@@ -58,11 +61,11 @@ Different engines and TeX releases may produce different bytes, page breaks and 
 ## Version archives
 
 ```sh
-python3 -B scripts/package.py --version v0.3.0
+python3 -B scripts/package.py --version v0.4.0
 ```
 
 The output directory must be empty. The package command uses the manifest, verifies the archive members by reading them back and creates a SHA-256 list for the named PDFs and source ZIP. Zip entries use a fixed timestamp, fixed Unix permissions and the stored method so that different compression libraries do not change the bytes. Auxiliary files and third-party checkouts are excluded.
 
 ## 中文复验提示
 
-在仓库根目录按顺序检查清单、再生并独立核算三角权证书、运行测试、构建 Lean 并打印公理。选用中文 PDF 时，构建器按锁定版本获取字体并校验哈希。已具备全部字体和本地 TeX 环境时可加 `--offline`。中英文正文共享数学公式，但页数可不同。PDF 审查比较引用和定位点，数学证明的审查范围另见[状态表](../FORMALIZATION.md)。
+在仓库根目录按顺序检查清单、再生并独立核算三角权与移动半圆证书、运行测试、构建 Lean 并打印公理。选用中文 PDF 时，构建器按锁定版本获取字体并校验哈希。已具备全部字体和本地 TeX 环境时可加 `--offline`。中英文正文共享数学公式，但页数可不同。PDF 审查比较引用和定位点，数学证明的审查范围另见[状态表](../FORMALIZATION.md)。

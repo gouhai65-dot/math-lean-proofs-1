@@ -43,6 +43,11 @@ class ProofAuditTests(unittest.TestCase):
         self.assertIn("ExactResults.Returns.critical_growth",names)
         self.assertIn("ExactResults.Chains.all_scales",names)
         self.assertIn("ExactResults.Escape.growth_ceiling",names)
+        self.assertIn("ExactResults.ArcWindows.sharp_circle",names)
+        self.assertIn("ExactResults.ArcBoundary.sharp_threshold",names)
+        self.assertIn("ExactResults.TolerantArcs.maximum",names)
+        self.assertIn("ExactResults.Coverage.full_iff",names)
+        self.assertIn("ExactResults.Binomial.low_iff",names)
 
     def test_wrapping(self):
         report = "'test' depends on axioms:\n [propext,\n Quot.sound]\n"

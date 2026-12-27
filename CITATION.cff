@@ -4,7 +4,7 @@ title: "Arithmetic and Fractals"
 type: software
 authors:
   - name: "Arithmetic and Fractals"
-version: 0.3.0
+version: 0.4.0
 date-released: 2026-12-27
 repository-code: "https://github.com/gouhai65-dot/math-lean-proofs-1"
 abstract: "Bilingual mathematical preprints with Lean proofs for selected results and reproducible verification scripts."
@@ -15,4 +15,6 @@ keywords:
   - Diophantine approximation
   - divisor sums
   - Lambert series
+  - symbolic dynamics
+  - combinatorics
   - Lean

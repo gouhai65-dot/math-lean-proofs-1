@@ -1,5 +1,21 @@
 # Results and limits
 
+## Moving semicircles
+
+[Paper in English](papers/arcs/en.pdf) · [中文论文](papers/arcs/zh.pdf) · [Lean coverage](FORMALIZATION.md) · [Verification](docs/arcs.md)
+
+Let $T(x)=2x\bmod 1$. At time $i=0,\ldots,L-1$ choose one closed arc of length less than $1/2+2^{i-L}$. A closed cell of order $L$ is hit at budget $r$ if it contains a single point $x$ for which $T^i(x)$ misses at most $r$ arcs. All cells use the same list of arcs, with a separate witness in each. A boundary point can witness two hits.
+
+| Paper | Conclusion |
+| --- | --- |
+| Theorem 1.1 | The maximum $A(L,r)$ is given by a vector algorithm using $O(L^2)$ integer operations for $L\ge1$. True semicircles attain it. The empty list gives one cell. |
+| Theorem 1.2 | The binomial expression uses a single maximum-cost trajectory for all budgets. For $L\ge2$ the simpler central expression is valid exactly when $L\ge 2r+2$. One freely placed miss gives $L(L-1)+4$ for $L\ge4$. The least budget hitting every cell is $L-\log_2\log L+O(1)$. |
+| Theorem 1.3 | Changing only the first width constraint to a strict bound of $1/2+2^{1-L}$ allows precisely one more cell unless every cell was already hit. The gain is attained at $1/2+2^{-L}$. |
+| Theorem 2.1 | For integer bases $b_i\ge1$, digits $0\le d_i\le b_i$ and suffix products $M_i$, widths below $d_i/b_i+1/M_i$ give maximum $n_0$ under all tests, with $n_L=1$ and $n_i=\min(b_i n_{i+1},d_i n_{i+1}+2)$. The aligned arcs of width $d_i/b_i$ attain it. |
+| Proposition 8.1 | The continuous optimization has a finite set of representatives. A direct search through six tests agrees with the exact counts. |
+
+With a single prescribed omission the binary maximum is at most $\max(2L,4L-4)$, and is equal to that value for the best choice of omitted index. The $2L$ aligned example already follows from the invariant set in [Brown, p. 6](https://arxiv.org/abs/2605.06962v1). The general upper bound treats lists with a different arc at each step. Hitting a whole collection of closed cells need not give a positive-length solution set.
+
 ## Radial samples of a Lambert series
 
 [Paper in English](papers/radial/en.pdf) · [中文论文](papers/radial/zh.pdf) · [Proofs in Lean](FORMALIZATION.md)
@@ -72,4 +88,4 @@ Absolute continuity implies the planar positive-length part of [Yu's earlier Con
 
 ## Citation
 
-Arithmetic and Fractals, *Radial returns and escape for a Lambert series* (2026), *Translated divisor sums and dyadic sign tests* (2026), or *Nonlinear images and slices of planar digit measures* (2026), as appropriate. Cite the repository version or a full commit hash together with the theorem number and language. The files carry a project attribution and disclose AI assistance. No journal acceptance or external peer review is claimed.
+Arithmetic and Fractals, *How many cells can moving semicircles hit?* (2026), *Radial returns and escape for a Lambert series* (2026), *Translated divisor sums and dyadic sign tests* (2026), or *Nonlinear images and slices of planar digit measures* (2026), as appropriate. Cite the repository version or a full commit hash together with the theorem number and language. The files carry a project attribution and disclose AI assistance. No journal acceptance or external peer review is claimed.

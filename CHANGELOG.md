@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 · 2026-12-27
+
+- Added *How many cells can moving semicircles hit?* in English and Chinese, with an exact solution for every failure budget and a mixed-base formula for prescribed omissions.
+- Added nine Lean modules for counting closed cells, optimizing binary trees, realizing equality on the circle and evaluating the resulting formula.
+- Added arc certificates, a generator, an independent verifier and a search over finite representatives of the continuous problem.
+
 ## 0.3.0 · 2026-12-27
 
 - Added *Radial returns and escape for a Lambert series* in English and Chinese. The preprint includes the critical order, a sharp growth bound and joint escape spectra.

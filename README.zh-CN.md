@@ -2,7 +2,15 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-在一些无理角处，三角和有很高的峰。稀疏采样会错过这些峰吗？即使把相邻峰之间的样本都算进来，绝对值也能趋于无穷吗？这些预印稿研究上述问题。平面数字测度的投影定理还给出了从平面反例构造到正长度参数集的一步。
+本项目收录有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## 移动半圆能命中多少个格子？
+
+[**中文论文**](papers/arcs/zh.pdf) · [英文论文](papers/arcs/en.pdf) · [双语源码](papers/arcs/article.inc) · [文献库](papers/arcs/references.bib) · [证书说明](docs/arcs.md)
+
+在倍角映射连续的 $L$ 个时刻各选一个闭半圆。一个闭二进格中只要有一点通过所需检验，就算该格命中。全检时至多命中 $2L$ 格（$L\ge1$）。若每格可以自行选择一次失误的位置，极值是 $L(L-1)+4$（$L\ge4$）。四步时就能命中全部十六格，统一漏检一项则至多命中十二格。
+
+论文给出任意预算的精确算法、全覆盖的最小预算和弧长放宽后的首次跳跃。[Lean 证明](lean/ExactResults/TolerantArcs.lean)涵盖最优值及闭半圆取等构造。全覆盖预算的渐近估计与正预算下的弧长跳跃有书面证明。
 
 ## 两次峰值之间会发生什么？
 
@@ -32,12 +40,15 @@
 
 ## 复验
 
-从仓库根目录执行。前四条只需 Python 3.11 或更高版本的标准库，最后一条还要有 [elan](https://github.com/leanprover/elan)、Git 和公开依赖的网络访问。Windows 可将 `python3` 换成 `python`。
+从仓库根目录执行。前七条只需 Python 3.11 或更高版本的标准库，最后一条还要有 [elan](https://github.com/leanprover/elan)、Git 和公开依赖的网络访问。Windows 可将 `python3` 换成 `python`。
 
 ```sh
 python3 -B scripts/check.py
 python3 -B scripts/generate_tents.py --check
 python3 -B verification/tents.py
+python3 -B scripts/generate_arcs.py --check
+python3 -B verification/arcs.py
+python3 -B verification/arc_search.py
 python3 -B -m unittest discover -s verification -v
 python3 -B scripts/check_lean.py --cache
 ```

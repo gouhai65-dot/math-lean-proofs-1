@@ -1,8 +1,24 @@
 # Proof status
 
-[Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Moving arcs
+
+The formal problem uses closed intervals with real endpoints on a circle. A cell is counted once when one point in that cell passes the required number of tests. The upper bound quantifies over all arc lists of the given length. Attainment gives one list for each length and budget.
+
+| Claim | Checked declaration or scope | Status |
+| --- | --- | --- |
+| Theorem 2.1 and the binary counts with prescribed omissions | [ArcWindows.sharp_circle, binary_sharp and one_omission](lean/ExactResults/ArcWindows.lean) | FORMALIZED |
+| Theorem 1.1, exact optimum and genuine semicircle witnesses, including the empty list | [TolerantArcs.maximum and empty](lean/ExactResults/TolerantArcs.lean) | FORMALIZED |
+| Theorem 1.2, full coverage criterion | [Coverage.full_iff](lean/ExactResults/Coverage.lean) | FORMALIZED |
+| Theorem 1.2, binomial sum, exact range of its shortcut, one free miss for four or more tests | [Binomial.formula, low_iff and one_free](lean/ExactResults/Binomial.lean) | FORMALIZED |
+| Theorem 1.3 at budget zero for at least three tests | [ArcBoundary.binary_cap and sharp_threshold](lean/ExactResults/ArcBoundary.lean) | FORMALIZED |
+| Theorem 1.3 for general budgets | The base-width problem and the zero-budget threshold above are verified. The extra three-point construction is in the paper. | PARTIAL |
+| Asymptotic growth, operation count, finite representative search and implementation checks | Written proofs and separate executable checks | PENDING |
+
+[Prices](lean/ExactResults/Prices.lean) proves a reflection comparison of marginal values. [Pairs](lean/ExactResults/Pairs.lean) gives an integer price certificate. [ArcCost](lean/ExactResults/ArcCost.lean) bounds the actual cell rewards. [ArcAttainment](lean/ExactResults/ArcAttainment.lean) builds the witnesses at even grid vertices. Nonnegative integer prices suffice. The recursion in Lean lists individual pairs. The implementation aggregates multiplicities. In the coverage and binomial modules the horizon parameter counts steps after the first.
 
 ## Planar projections
 

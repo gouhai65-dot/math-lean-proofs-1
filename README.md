@@ -2,7 +2,15 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-At some irrational angles a trigonometric sum has large peaks. Can sparse observations miss them? Can a whole sequence of samples escape to infinity in absolute value? These preprints study both questions. A projection theorem for planar digit measures gives the geometric step in a family of counterexamples.
+These bilingual preprints study finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## How many cells can moving semicircles hit?
+
+[**English paper**](papers/arcs/en.pdf) · [中文论文](papers/arcs/zh.pdf) · [Source](papers/arcs/article.inc) · [Bibliography](papers/arcs/references.bib) · [Certificate guide](docs/arcs.md)
+
+Choose a closed semicircle at each of $L$ steps of the doubling map. A closed dyadic cell counts if it contains a point that passes the required tests. With no misses the maximum is $2L$ for $L\ge1$. With one miss chosen separately in each cell it is $L(L-1)+4$ for $L\ge4$. At four steps this gives all sixteen cells, while omitting the same test everywhere gives at most twelve.
+
+The paper gives an exact algorithm for every budget, the minimum budget for full coverage and the first jump as the arcs widen. [Lean](lean/ExactResults/TolerantArcs.lean) verifies the optimum and constructs semicircles attaining it. The growth estimate for the full-coverage budget and the positive-budget width jump have written proofs.
 
 ## What happens between peaks?
 
@@ -32,12 +40,15 @@ In the plane, this answers the absolute continuity question in [Yu's Conjecture 
 
 ## Verify the files
 
-Use Python 3.11 or later. Run these commands at the repository root. The first four use only the standard library. The last requires [elan](https://github.com/leanprover/elan), Git and access to the public dependencies.
+Use Python 3.11 or later. Run these commands at the repository root. The first seven use only the standard library. The last requires [elan](https://github.com/leanprover/elan), Git and access to the public dependencies.
 
 ```sh
 python3 -B scripts/check.py
 python3 -B scripts/generate_tents.py --check
 python3 -B verification/tents.py
+python3 -B scripts/generate_arcs.py --check
+python3 -B verification/arcs.py
+python3 -B verification/arc_search.py
 python3 -B -m unittest discover -s verification -v
 python3 -B scripts/check_lean.py --cache
 ```
