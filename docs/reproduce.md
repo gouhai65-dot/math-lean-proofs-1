@@ -36,7 +36,7 @@ The [formalization table](../FORMALIZATION.md) describes what a successful audit
 
 ## Typesetting and PDF audit
 
-Use the English and Chinese entry points for [projections](../papers/projections) and [translated sums](../papers/tents). Each pair of `en.tex` and `zh.tex` files reads one bilingual source. A language switch selects the corresponding prose around common mathematical expressions. Bibliographic entries are typeset in that source. Each paper also has a BibTeX database. The compilation script stages the shared layout and the chosen files in a fresh temporary directory. Direct compilation from the article directory alone lacks these staged inputs.
+Use the English and Chinese entry points for [projections](../papers/projections), [translated sums](../papers/tents) and [radial returns](../papers/radial). Each pair of `en.tex` and `zh.tex` files reads one bilingual source. A language switch selects the corresponding prose around common mathematical expressions. Bibliographic entries are typeset in that source. Each paper also has a BibTeX database. The compilation script stages the shared layout and the chosen files in a fresh temporary directory. Direct compilation from the article directory alone lacks these staged inputs.
 
 For Debian or Ubuntu install the TeX packages below. Create the environment in `build` or another ignored directory. Each paper is compiled in both languages. XeLaTeX runs three times with shell escape disabled.
 
@@ -58,7 +58,7 @@ Different engines and TeX releases may produce different bytes, page breaks and 
 ## Version archives
 
 ```sh
-python3 -B scripts/package.py --version v0.2.0
+python3 -B scripts/package.py --version v0.3.0
 ```
 
 The output directory must be empty. The package command uses the manifest, verifies the archive members by reading them back and creates a SHA-256 list for the named PDFs and source ZIP. Zip entries use a fixed timestamp, fixed Unix permissions and the stored method so that different compression libraries do not change the bytes. Auxiliary files and third-party checkouts are excluded.

@@ -1,6 +1,6 @@
 # Proof status
 
-[Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
 
@@ -46,6 +46,21 @@ Propositions and theorems that combine a completed obstruction with an unformali
 | The two parameter families of Theorem 8.1, including the prefix, evaluated graph, concrete count, digit dimension and projection argument. | General return path and coding results above | PARTIAL |
 
 The phase predicates use turns and closed semicircles. The orbit criterion is defined by the displayed mathematical condition (4.1). Equivalence with the original arithmetic test requires a further argument in the paper. Each list representing a walk includes its starting cell and omits its separately fixed final cell. A zero-length walk is possible exactly for equal endpoints. The infinite-path statements take the edge rules and a strict bound throughout each source cell as explicit local hypotheses. The [separate certificate](docs/tents.md) supplies the concrete finite checks outside Lean.
+
+## Radial returns and escape
+
+[Radial paper](papers/radial/en.pdf) · [中文论文](papers/radial/zh.pdf)
+
+| Mathematical statement | Lean declaration or source | Status |
+| --- | --- | --- |
+| If the running maximum of $U$ starts at $E$, its jumps are at most $C\ge0$ and $X$ is nondecreasing with increments at least $U_i-E$, then $U_j\le E+C+\sqrt{2C(X_j-X_0)}$. | [Records.square_bound and sqrt_bound](lean/ExactResults/Records.lean) | FORMALIZED |
+| Given the four-term bound on the sampling window, unbounded digit costs imply bounded return for $15/14\le\gamma\le3/2$ and zero return for $15/14<\gamma\le3/2$. At $\gamma=15/14$, the absence of zero return bounds the jumps of the running maximum, without the unboundedness assumption. | [Returns.Envelope, bounded_return, above_threshold and critical_growth](lean/ExactResults/Returns.lean) | CONDITIONAL |
+| The cost inequality follows by induction from the existence of earlier indices as in Section 4.2. A sufficiently large future peak gives a predecessor strictly before any given late index, under the stated strict gap for the threshold. | [Chains.chain_bound and all_scales](lean/ExactResults/Chains.lean) | FORMALIZED |
+| With a gap in $X$ every two steps the sum of earlier exponential weights is uniformly bounded. The proof also bounds the contribution when no digit satisfies the predecessor inequality. | [Escape.tail_bound and missing_link](lean/ExactResults/Escape.lean) | FORMALIZED |
+| Given the summed upper bound in the earlier sampling window, escape forces predecessors for every cutoff and eventually $U_j<tX_j$ for every $t>5h-1$. | [Escape.Window, force_links and growth_ceiling](lean/ExactResults/Escape.lean) | CONDITIONAL |
+| Fourier expansion and reduction to the two explicit window bounds, signs, existence of the extremal examples, and Hausdorff and packing dimensions. | Written proof | PENDING |
+
+Here $X_j=\log q_j$, $U_j=\log(1/(q_j^2|\alpha-p_j/q_j|))$, $E=\log 2$, $Z_k=\log N_k$ and $Y_k=Y_r(N_k)$ in the application. The abstract results operate on real sequences. The grid gaps are bounded above on the logarithmic scale. The envelope for returns uses $0\le Z_k-2X_j\le U_j$. For escape the window starts at $2X_j+2U_j/5$, has width the upper log gap and uses $g=2\gamma$. The upper bounds in the two definitions are analytic inputs. The predecessor conclusion of `force_links` uses escape alone. For positive prescribed growth, the stronger predecessor relation is an explicit input to `Chains`. Coverage of the complete paper is **PARTIAL**.
 
 ## Trust and rerunning
 

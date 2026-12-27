@@ -39,6 +39,10 @@ class ProofAuditTests(unittest.TestCase):
         self.assertIn("ExactResults.NullObservers.good_area_zero",names)
         self.assertIn("ExactResults.Weight.minimum_spaced",names)
         self.assertIn("ExactResults.Concatenation.transfer_blocks",names)
+        self.assertIn("ExactResults.Records.sqrt_bound",names)
+        self.assertIn("ExactResults.Returns.critical_growth",names)
+        self.assertIn("ExactResults.Chains.all_scales",names)
+        self.assertIn("ExactResults.Escape.growth_ceiling",names)
 
     def test_wrapping(self):
         report = "'test' depends on axioms:\n [propext,\n Quot.sound]\n"

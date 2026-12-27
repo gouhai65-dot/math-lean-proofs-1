@@ -1,5 +1,5 @@
-This release adds *Translated divisor sums and dyadic sign tests*. It also includes *Nonlinear images and slices of planar digit measures*. Each preprint has an English and a Chinese PDF, bilingual LaTeX source and a bibliography.
+This release adds *Radial returns and escape for a Lambert series*. It gives the two thresholds for subsequential returns and joint Hausdorff and packing spectra in the escape range. New Lean modules prove the record and predecessor arguments and verify explicit conditional implications from bounds on the sampled sums.
 
-The new certificate covers the two root brackets, 62 rectangles and 800-step return counts. A separate verifier uses exact arithmetic. The Lean project proves the geometric position minimum, analytic phase bounds, a spacing counterexample, walk counts and the transfer to infinite paths under local cell hypotheses. These modules do not evaluate the specific graph in Lean. The observer construction from the first paper now also has a Lean proof of zero area.
+The archive contains all three preprints in English and Chinese, their LaTeX sources, the pinned Lean project and the exact tent certificate with a generator and separate verifier. See RESULTS.md and FORMALIZATION.md for the scope of each proof. These preprints disclose AI assistance and have no external peer review.
 
-Consult RESULTS.md and FORMALIZATION.md for the mathematical scope. Verify all downloads against SHA256SUMS.txt. Both papers are preprints with AI assistance and no external peer review. The source archive includes verification instructions and NOTICE.md.
+Check all downloads against SHA256SUMS.txt. The archive includes reproduction instructions and NOTICE.md.

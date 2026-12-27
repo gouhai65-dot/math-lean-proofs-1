@@ -1,5 +1,26 @@
 # Results and limits
 
+## Radial samples of a Lambert series
+
+[Paper in English](papers/radial/en.pdf) · [中文论文](papers/radial/zh.pdf) · [Proofs in Lean](FORMALIZATION.md)
+
+For an irrational angle $\alpha$ and $r>1/2$, define
+
+$
+Y_r(N)=N^{1/2-r}\sum_{m\ge1}m^r\sigma_{-2}(m)e^{-m/N}\sin(2\pi m\alpha).
+$
+
+Take $1<\rho\le N_{k+1}/N_k\le R<\infty$. Escape means $|Y_r(N_k)|\to\infty$. In particular, infinitely many high peaks alone are insufficient.
+
+| Paper | Statement | Evidence |
+| --- | --- | --- |
+| Theorem 1.1 | The orders forcing a bounded subsequence for every irrational angle are exactly $1$ and $r\ge11/7$. Those forcing a zero subsequential limit for all angles with unbounded partial quotients are $1$ and $r>11/7$. | Written proof. Lean verifies return estimates given a four-term analytic bound. |
+| Theorem 1.1, equation (1.4) | At $11/7$, failure of a zero subsequential limit forces $\log a_{j+1}=O(\sqrt{\log q_j})$. Every prescribed positive limiting ratio to this square root occurs with finite positive lower limit and infinite upper limit in modulus on a set of Hausdorff and packing dimensions $1/2$. | Written construction and dimension proof. The record estimate has a Lean proof. |
+| Theorem 1.2 | For all the indicated orders, unboundedness in modulus is equivalent to unbounded partial quotients. At order one, unboundedness with a specified sign is equivalent to unbounded digits on the corresponding side. For $1<r\le3$ both signs are unbounded whenever the digits are unbounded. | Written proof. These assertions need only a finite upper ratio and an unbounded grid. |
+| Theorem 1.3 | For $1/2<r<11/7$ other than one, put $\gamma=r-1/2$ and $\delta=(3/2-\gamma)/(2\gamma)-1/5$. Both dimensions of the escape set are $1-1/(2+2\delta)$, unchanged by requiring irrationality exponent two. Equations (1.7)–(1.9) give the joint spectra for higher exponent and prescribed lower power growth rate. | Written proof of both bounds, including the endpoint of the exponent range. Lean verifies an upper restriction under an exponential sum estimate. |
+
+All dimension assertions hold in each continued-fraction prefix. For $r<1$ the dimension assertions hold also for escape with either preassigned sign through all real scales. For $1<r<11/7$ sign changes can force zeros between grid samples. No numerical experiments enter these results.
+
 ## Translated sums and triangular weights
 
 [Paper in English](papers/tents/en.pdf) · [中文论文](papers/tents/zh.pdf) · [Exact data](certificates/tents.json) · [Verification](docs/tents.md)
@@ -51,4 +72,4 @@ Absolute continuity implies the planar positive-length part of [Yu's earlier Con
 
 ## Citation
 
-Arithmetic and Fractals, *Translated divisor sums and dyadic sign tests* (2026), or *Nonlinear images and slices of planar digit measures* (2026), as appropriate. Cite the repository version or a full commit hash together with the theorem number and language. The files carry a project attribution and disclose AI assistance. No journal acceptance or external peer review is claimed.
+Arithmetic and Fractals, *Radial returns and escape for a Lambert series* (2026), *Translated divisor sums and dyadic sign tests* (2026), or *Nonlinear images and slices of planar digit measures* (2026), as appropriate. Cite the repository version or a full commit hash together with the theorem number and language. The files carry a project attribution and disclose AI assistance. No journal acceptance or external peer review is claimed.

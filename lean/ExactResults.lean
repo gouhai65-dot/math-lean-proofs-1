@@ -13,3 +13,7 @@ public import ExactResults.BinaryGrid
 public import ExactResults.Concatenation
 public import ExactResults.Weight
 public import ExactResults.TwoPeaks
+public import ExactResults.Chains
+public import ExactResults.Records
+public import ExactResults.Returns
+public import ExactResults.Escape

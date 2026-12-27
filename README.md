@@ -2,7 +2,15 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-Two questions connect this collection. How can a sparse set of observations detect large values of a trigonometric sum? How large is the set of scales that an observation misses? A projection theorem for planar digit measures supplies the geometric step in a family of counterexamples.
+At some irrational angles a trigonometric sum has large peaks. Can sparse observations miss them? Can a whole sequence of samples escape to infinity in absolute value? These preprints study both questions. A projection theorem for planar digit measures gives the geometric step in a family of counterexamples.
+
+## What happens between peaks?
+
+[**Radial returns and escape for a Lambert series**](papers/radial/en.pdf) · [中文论文](papers/radial/zh.pdf) · [Source](papers/radial/article.inc) · [Bibliography](papers/radial/references.bib)
+
+Sample a normalized imaginary part at the radii $\exp(-1/N_k)$, where the successive ratios of the $N_k$ stay in a compact subinterval of $(1,\infty)$. Among derivative orders above one half, exactly order one and those at least $11/7$ guarantee a bounded subsequence for every irrational angle. For angles with unbounded partial quotients a universal return to zero requires the **strict** inequality above $11/7$ or the exceptional order one.
+
+At the threshold, failure of return to zero forces a sharp square-root bound on log partial quotients. In the escape ranges the paper gives both Hausdorff and packing dimensions at prescribed irrationality exponent and lower growth rate. [Example 1.4](papers/radial/en.pdf#page=3) shows how the two dimensions can differ even at the fastest possible lower rate.
 
 ## Which scales detect large sums?
 
@@ -38,6 +46,6 @@ The [reproduction guide](docs/reproduce.md) includes PDF compilation, offline in
 
 ## Evidence and citation
 
-The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean proofs cover specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. The full detection and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
+The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean proofs cover specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
 
 Arithmetic and Fractals is a project attribution. AI systems assisted in the mathematics, writing and verification. See [citation metadata](CITATION.cff), the [version history](CHANGELOG.md) and the [rights notice](NOTICE.md).

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 · 2026-12-27
+
+- Added *Radial returns and escape for a Lambert series* in English and Chinese. The preprint includes the critical order, a sharp growth bound and joint escape spectra.
+- Added four Lean modules for predecessor chains, records, radial returns and necessary conditions for escape. The analytic estimates supplied as assumptions are listed in the proof guide.
+
 ## 0.2.0 · 2026-12-26
 
 - Added *Translated divisor sums and dyadic sign tests* in English and Chinese, with the general position criterion, the strict grid threshold and the classification for triangular weights.
