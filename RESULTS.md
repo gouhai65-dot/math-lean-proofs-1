@@ -1,5 +1,20 @@
 # Results and limits
 
+## A prescribed ordinary exponent
+
+[Paper in English](papers/exponents/en.pdf) · [中文论文](papers/exponents/zh.pdf) · [Lean coverage](FORMALIZATION.md)
+
+For each family $i$, at denominator $q$ use every reduced numerator with radius $r_i(q)\ge 0$. A point must lie strictly in infinitely many balls of each family. Families may have disjoint supports. The ordinary irrationality exponent $\tau$ uses all reduced fractions.
+
+For finite $\tau\ge 2$, Theorem 1.1 gives infinite Hausdorff $f$-measure in each nonempty open interval precisely under the following two tests. The gauge is continuous and nondecreasing, vanishes at zero, and $f(l)/l$ increases weakly to infinity as $l$ decreases to zero.
+
+1. For each family and every $\epsilon>0$, the sum of $\varphi(q)f(r_i(q))$ over $r_i(q)\ge q^{-\tau-\epsilon}$ diverges.
+2. For every $2<t<\tau$, the sum of $q f(q^{-t})$ diverges.
+
+Failure of either test gives zero measure. The positive slack in the first test is essential. Theorem 1.1 also treats infinite exponent, where the untruncated test follows from large intersection theory. The proof for finite exponent uses [Duffin–Schaeffer](https://arxiv.org/abs/1907.04593v3) to cover at enlarged scales. Counting pairs of fractions then excludes excessively good approximations with any denominators, including ones absent from every prescribed family.
+
+Corollary 6.1 gives dimension $1/s$ for the [powers-of-three question](https://mathoverflow.net/questions/448890/diophantine-approximation-with-restricted-denominators-and-prescribed-irrational). Corollary 6.2 treats all integer bases together. The dimension at the endpoint $\tau=2s$ without the reduced liminf condition is due to [Amou and Bugeaud](https://doi.org/10.1112/jlms/jdp070). Section 7 computes the dimension and critical measure of the set in [Banica, Eceizabarrena, Nahmod and Vega, Remark 5.4](https://arxiv.org/pdf/2309.08114v4#page=23). Using their analytic estimates gives a lower bound for a single Hölder level in the stated range. The full spectrum remains outside that result.
+
 ## Moving semicircles
 
 [Paper in English](papers/arcs/en.pdf) · [中文论文](papers/arcs/zh.pdf) · [Lean coverage](FORMALIZATION.md) · [Verification](docs/arcs.md)
@@ -88,4 +103,4 @@ Absolute continuity implies the planar positive-length part of [Yu's earlier Con
 
 ## Citation
 
-Arithmetic and Fractals, *How many cells can moving semicircles hit?* (2026), *Radial returns and escape for a Lambert series* (2026), *Translated divisor sums and dyadic sign tests* (2026), or *Nonlinear images and slices of planar digit measures* (2026), as appropriate. Cite the repository version or a full commit hash together with the theorem number and language. The files carry a project attribution and disclose AI assistance. No journal acceptance or external peer review is claimed.
+Arithmetic and Fractals, *Restricted denominators and a prescribed irrationality exponent* (2026), *How many cells can moving semicircles hit?* (2026), *Radial returns and escape for a Lambert series* (2026), *Translated divisor sums and dyadic sign tests* (2026), or *Nonlinear images and slices of planar digit measures* (2026), as appropriate. Cite the repository version or a full commit hash together with the theorem number and language. The files carry a project attribution and disclose AI assistance. No journal acceptance or external peer review is claimed.

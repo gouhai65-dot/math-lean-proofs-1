@@ -2,7 +2,15 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-These bilingual preprints study finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+These bilingual preprints study rational approximation, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## Can the ordinary exponent be fixed in advance?
+
+[**Restricted denominators and a prescribed irrationality exponent**](papers/exponents/en.pdf) · [中文论文](papers/exponents/zh.pdf) · [Source](papers/exponents/article.inc) · [Bibliography](papers/exponents/references.bib)
+
+Take reduced fractions with denominators $3^n$. For finite $s\ge 2$, require infinitely many errors below $3^{-ns}$ and ordinary irrationality exponent exactly $s$. The set has dimension $1/s$ and infinite Hausdorff measure at that dimension in every open subinterval of $(0,1)$. This gives the value asked for in [Eceizabarrena's question](https://mathoverflow.net/questions/448890/diophantine-approximation-with-restricted-denominators-and-prescribed-irrational).
+
+The paper gives a zero–infinity law for countably many approximation conditions with arbitrary radii and all reduced numerators. A [Lean proof](lean/ExactResults/Determinants.lean) checks the finite count used to exclude excessively close approximations. The measure construction and Hölder application have written proofs.
 
 ## How many cells can moving semicircles hit?
 

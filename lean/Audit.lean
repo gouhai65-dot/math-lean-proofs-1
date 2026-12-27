@@ -316,3 +316,16 @@ import ExactResults
 #print axioms ExactResults.Binomial.low_iff
 #print axioms ExactResults.Binomial.first_one
 #print axioms ExactResults.Binomial.one_free
+#print axioms ExactResults.Determinants.gcd_positive
+#print axioms ExactResults.Determinants.det_divisible
+#print axioms ExactResults.Determinants.block
+#print axioms ExactResults.Determinants.identify
+#print axioms ExactResults.Determinants.bounds
+#print axioms ExactResults.Determinants.inject
+#print axioms ExactResults.Determinants.integer_count
+#print axioms ExactResults.Determinants.real_count
+#print axioms ExactResults.Determinants.distinct
+#print axioms ExactResults.Determinants.collision
+#print axioms ExactResults.Determinants.lost_numerators
+#print axioms ExactResults.Determinants.sharp_integer
+#print axioms ExactResults.Determinants.total_loss

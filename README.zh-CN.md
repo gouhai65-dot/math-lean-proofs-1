@@ -2,7 +2,15 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-本项目收录有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+本项目收录有理逼近、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## 限制分母时能否同时指定通常无理性指数？
+
+[**受限分母逼近与给定的无理性指数**](papers/exponents/zh.pdf) · [英文论文](papers/exponents/en.pdf) · [双语源码](papers/exponents/article.inc) · [参考文献](papers/exponents/references.bib)
+
+给定有限的 $s\ge 2$，要求有无穷多个分母为 $3^n$ 的既约分数使逼近误差小于 $3^{-ns}$，同时通常无理性指数恰好为 $s$。在 $(0,1)$ 中每个非空开子区间内，所得集合的维数均为 $1/s$，该维数下的豪斯多夫测度为无穷。这给出了 [Eceizabarrena 所问](https://mathoverflow.net/questions/448890/diophantine-approximation-with-restricted-denominators-and-prescribed-irrational)的维数值。
+
+论文对可数族逼近条件给出零或无穷判据，允许逐分母任意指定半径，每个分母保留所有既约分子。[Lean 证明](lean/ExactResults/Determinants.lean)验证了排除过强逼近时的有限计数。测度构造及霍尔德指数应用见论文中的数学证明。
 
 ## 移动半圆能命中多少个格子？
 

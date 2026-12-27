@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 · 2026-12-27
+
+- Added *Restricted denominators and a prescribed irrationality exponent* in English and Chinese, including the local gauge criterion, base powers and an application to a Hölder level.
+- Added a Lean proof of the finite numerator count with its extremal example and finite summation over competing denominators.
+
 ## 0.4.0 · 2026-12-27
 
 - Added *How many cells can moving semicircles hit?* in English and Chinese, with an exact solution for every failure budget and a mixed-base formula for prescribed omissions.

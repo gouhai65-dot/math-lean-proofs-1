@@ -1,8 +1,17 @@
 # Proof status
 
-[Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Restricted denominators
+
+[Determinants](lean/ExactResults/Determinants.lean) verifies the finite numerator count in Sections 3 and 8 of the paper.
+
+- For $q>0$ and integer $b$, take any set of distinct integers $0\le p<q$. If each has a witness $a$ with $0<|pb-aq|\le H$, then its cardinality is at most $2\lfloor H\rfloor$. The proof of `integer_count` is an injection using the gcd and a partition into blocks. The example `sharp_integer` attains the bound at every integer height in the unrestricted version.
+- Given $0<b<q$ and reduced $p/q$, a common point of the two closed approximation intervals forces a nonzero determinant. `lost_numerators` counts such numerators and `total_loss` sums over an arbitrary finite set of smaller denominators. The second numerator and the common point may depend on $p$.
+
+The zero–infinity test, the Hausdorff dimension and the application to the generalized Riemann function have mathematical proofs. Lean does not verify those conclusions or the analytic and measure-theoretic inputs.
 
 ## Moving arcs
 

@@ -48,6 +48,8 @@ class ProofAuditTests(unittest.TestCase):
         self.assertIn("ExactResults.TolerantArcs.maximum",names)
         self.assertIn("ExactResults.Coverage.full_iff",names)
         self.assertIn("ExactResults.Binomial.low_iff",names)
+        self.assertIn("ExactResults.Determinants.sharp_integer",names)
+        self.assertIn("ExactResults.Determinants.total_loss",names)
 
     def test_wrapping(self):
         report = "'test' depends on axioms:\n [propext,\n Quot.sound]\n"

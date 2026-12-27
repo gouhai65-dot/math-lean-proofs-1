@@ -26,3 +26,4 @@ public import ExactResults.ArcAttainment
 public import ExactResults.TolerantArcs
 public import ExactResults.Coverage
 public import ExactResults.Binomial
+public import ExactResults.Determinants
