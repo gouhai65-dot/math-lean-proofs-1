@@ -1,5 +1,5 @@
-This release adds *Sharp bounds for two samples of three rotating phases*. For a positive even power, the paper determines the maximum weight ratio at simultaneous cancellation and the least attainable gap for every ratio constraint. The new Lean proofs include the full classification of minimizers at and above the threshold, observations at arbitrary dyadic times and sharp integer-frequency examples.
+This release adds *An isolated exponent for rational approximation to moving targets*. Two Pell families produce exponent 14/3 for the specified drift. Lean proofs cover the integer classification, the exact side of the height bound, the second-order height coefficient and the two limits on each family. The full spectrum and the arguments outside the families remain paper proofs.
 
-The archive contains six preprints in English and Chinese, their LaTeX sources, the pinned Lean project and the tent and arc verification packages. The results and formalization guides describe the scope of each proof. The preprints disclose AI assistance and have no external peer review.
+The archive contains seven preprints in English and Chinese, their LaTeX sources, the pinned Lean project and the tent and arc verification packages. The results and formalization guides describe the scope of each proof. The preprints disclose AI assistance and have no external peer review.
 
 Check all downloads against SHA256SUMS.txt. The archive includes reproduction instructions and NOTICE.md.

@@ -1,8 +1,23 @@
 # Proof status
 
-[Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Moving quadratic targets
+
+The [paper](papers/quadratic/en.pdf) works with a variable integer index and reduced fractions. In Lean the Pell parameter starts at zero to handle the small solution. Both main families start at one.
+
+| Paper | Formal results |
+|---|---|
+| (2.9), Proposition 3.1 | [DriftTest](lean/ExactResults/DriftTest.lean) proves the integer identity, sign and prime restrictions. [PellIndex](lean/ExactResults/PellIndex.lean) proves existence and uniqueness of the negative Pell index by descent. [PellSquare](lean/ExactResults/PellSquare.lean) recovers both coefficients in the quadratic integer ring and fixes the sign. [DriftFamilies](lean/ExactResults/DriftFamilies.lean) proves the exact equivalence in both directions, including $(2,-1,3)$, and recovers the parameters from the fraction. |
+| (1.8), (1.10) | [DriftHeight](lean/ExactResults/DriftHeight.lean) gives the strict side for every term and the equivalent parity condition. [PellGrowth](lean/ExactResults/PellGrowth.lean) proves growth of the actual index and height. [HeightExpansion](lean/ExactResults/HeightExpansion.lean) proves the second coefficient $(8\sqrt2+1)/32$ by taking fourth powers. |
+| Leading term of (3.5), (1.9), (5.5) | [DriftCoordinate](lean/ExactResults/DriftCoordinate.lean) gives an exact signed residual. [MovingTarget](lean/ExactResults/MovingTarget.lean) handles the error hypothesis. [TargetDistance](lean/ExactResults/TargetDistance.lean) proves the signed distance limits via an exact divided difference. [HeightExcess](lean/ExactResults/HeightExcess.lean) proves eventual separation, the two additive constants and the exponents $14/3$ and $4$. |
+| Cutoffs in (1.6)–(1.10) and Theorem 5.3 | [ExceptionalCutoff](lean/ExactResults/ExceptionalCutoff.lean) proves a necessary and sufficient bound on $C$ for simultaneous attainment along each specified family. It constructs targets with the prescribed expansions as well. |
+
+Here $X$ tends to $\lambda$ and $Y$ tends to $\mu$. For the family limits it suffices to control the expansion at $Y$. The coefficient $\beta$ in the code is $\beta_\mu$. The little-o hypothesis says that $n\sqrt n$ times the residual tends to zero. A bound by $C/n^2$ implies it. The signed limit needed from (3.5) is proved. The sharper remainder there is a paper estimate. The two distances are eventually nonzero and the logarithm has a positive argument on the relevant tail.
+
+The uniform remainder bound and cubic term in Appendix A are paper estimates. The proof of exhaustiveness outside the two families, the interval constructions, the fourth-order closure and sharp outer bound, the applications of Siegel’s theorem and the arctangent recurrence are paper arguments. Neither the full spectral theorem nor the full perturbation theorem has been formalized.
 
 ## Three rotating phases
 

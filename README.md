@@ -4,6 +4,14 @@
 
 These bilingual preprints study rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
 
+## When does an isolated approximation exponent appear?
+
+[**An isolated exponent for rational approximation to moving targets**](papers/quadratic/en.pdf) · [中文论文](papers/quadratic/zh.pdf) · [Source](papers/quadratic/article.inc) · [Bibliography](papers/quadratic/references.bib)
+
+Two targets move toward $1\pm\sqrt2$ with the drift in (1.2). Choose a reduced fraction $p/q$ of height $H=\max(|p|,q)$ at each index $n$. Under $H=O(n)$ the limiting exponents fill $[0,4]$ and have one isolated value, $14/3$. Two Pell families account for that value. The paper gives the least height constant that admits it, and shows which change in the drift removes it at the critical scale.
+
+Lean checks the classification of the integer zero set, the exact height test, the second-order height coefficient, the error limits and attainment within each family. The full spectrum is a paper proof. Its linear-height upper bound uses Siegel’s theorem on integral points.
+
 ## How close can two three-term sums come to zero?
 
 [**Sharp bounds for two samples of three rotating phases**](papers/sector/en.pdf) · [中文论文](papers/sector/zh.pdf) · [Source](papers/sector/article.inc) · [Bibliography](papers/sector/references.bib)
@@ -73,6 +81,6 @@ The [reproduction guide](docs/reproduce.md) includes PDF compilation, offline in
 
 ## Evidence and citation
 
-The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean also verifies the phase minimum, its equality cases, specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
+The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean also verifies the exceptional Pell families and their limiting errors, the phase minimum, its equality cases, specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
 
 Arithmetic and Fractals is a project attribution. AI systems assisted in the mathematics, writing and verification. See [citation metadata](CITATION.cff), the [version history](CHANGELOG.md) and the [rights notice](NOTICE.md).

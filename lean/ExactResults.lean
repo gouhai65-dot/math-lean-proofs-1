@@ -47,3 +47,15 @@ public import ExactResults.DyadicPairs
 public import ExactResults.GapLimits
 public import ExactResults.CubicTable
 public import ExactResults.GlobalSupport
+public import ExactResults.DriftTest
+public import ExactResults.PellIndex
+public import ExactResults.PellSquare
+public import ExactResults.DriftFamilies
+public import ExactResults.DriftHeight
+public import ExactResults.PellGrowth
+public import ExactResults.DriftCoordinate
+public import ExactResults.MovingTarget
+public import ExactResults.TargetDistance
+public import ExactResults.HeightExcess
+public import ExactResults.HeightExpansion
+public import ExactResults.ExceptionalCutoff

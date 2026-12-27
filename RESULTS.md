@@ -1,5 +1,23 @@
 # Results and limits
 
+## Rational fractions near two moving targets
+
+[Paper in English](papers/quadratic/en.pdf) · [中文论文](papers/quadratic/zh.pdf) · [Lean coverage](FORMALIZATION.md)
+
+Let $\lambda=1+\sqrt2$, $\mu=1-\sqrt2$ and $M(x)=-(x+1)/(x^2-2x-1)$. For each root $\ell$, take $X_{\ell,n}\to\ell$ with $M(X_{\ell,n})=n+(3-\ell)/4+1/(8n)+O(n^{-2})$. For reduced $x=p/q$ with $q>0$, measure the absolute log of $w_n\lvert x-X_{\mu,n}\rvert/\lvert x-X_{\lambda,n}\rvert$ with positive $w_n\to\lambda$. Denote this quantity by $E$, with value $+\infty$ at either target.
+
+Let $n$ and $H=\max(\lvert p\rvert,q)$ tend to infinity with $H\le Cn^\alpha$, $C>0$. Write $B=1+1/\sqrt2$, $C_*=2^{1/8}\sqrt B$. The following are all limits of $E/\log H$.
+
+| Height range | Limits |
+|---|---|
+| $0<\alpha<1/2$, or $\alpha=1/2$ and $C<\sqrt B$ | $[0,2]$ |
+| $\alpha=1/2$ and $C\ge\sqrt B$, or $1/2<\alpha<3/4$, or $\alpha=3/4$ and $C<C_*$ | $[0,4]$ |
+| $\alpha=3/4$ and $C\ge C_*$, or $3/4<\alpha\le1$ | $[0,4]\cup\{14/3\}$ |
+
+The formulas in (1.6) give both exceptional families. For $\nu=1,2$ the cutoff $\sqrt\nu C_*$ includes exactly one parity of that family, starting with its first eligible term. No individual height equals its cutoff. Outside the two families and under $H=O(n)$, the sharp upper limit of $E-4\log H$ is $\log(32(\sqrt2-1))$.
+
+The classification at sublinear heights is elementary. The linear upper bound uses Siegel’s theorem on integral points. The drift perturbation result in Theorem 5.3 goes through height $O(n^{3/4})$. The arctangent example allows the initial integer pair to vary and gives no bound of this strength in its own height.
+
 ## Two observations of three rotating phases
 
 [Paper in English](papers/sector/en.pdf) · [中文论文](papers/sector/zh.pdf) · [Lean coverage](FORMALIZATION.md)

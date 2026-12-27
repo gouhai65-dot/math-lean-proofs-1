@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.0 · 2026-12-27
+
+- Add the bilingual preprint on the isolated approximation exponent for two moving targets.
+- Verify the integer classification, second-order height expansion, exact cutoffs, two drift regimes and attainment along each Pell family in Lean.
+
 ## 0.6.0 · 2026-12-27
 
 - Add the English and Chinese preprint on sharp bounds for two samples of three rotating phases.
