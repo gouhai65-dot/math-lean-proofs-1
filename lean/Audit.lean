@@ -742,3 +742,87 @@ import ExactResults
 #print axioms ExactResults.ExceptionalCutoff.step_top
 #print axioms ExactResults.ExceptionalCutoff.model_spec
 #print axioms ExactResults.ExceptionalCutoff.targets_exist
+
+#print axioms ExactResults.FHFinite.phase_transcendental
+#print axioms ExactResults.FHFinite.trig
+#print axioms ExactResults.FHFinite.den_zero
+#print axioms ExactResults.FHFinite.atom_mul_den
+#print axioms ExactResults.FHFinite.atom_linearIndependent
+#print axioms ExactResults.FHFinite.subsum_transcendental
+
+#print axioms ExactResults.FHOriginal.rest_sub
+#print axioms ExactResults.FHOriginal.rest_sub_transcendental
+#print axioms ExactResults.FHOriginal.algebraic_rest_subsingleton
+
+#print axioms ExactResults.FHPoles.res_le
+#print axioms ExactResults.FHPoles.res_nonneg
+#print axioms ExactResults.FHPoles.res_round
+#print axioms ExactResults.FHPoles.res_pos
+#print axioms ExactResults.FHPoles.round_bounds
+#print axioms ExactResults.FHPoles.small_residue
+#print axioms ExactResults.FHPoles.far_poles
+#print axioms ExactResults.FHPoles.closest
+
+#print axioms ExactResults.FHClipping.term_nonneg
+#print axioms ExactResults.FHClipping.sin_abs_shift
+#print axioms ExactResults.FHClipping.sine_bounds
+#print axioms ExactResults.FHClipping.sine_ne
+#print axioms ExactResults.FHClipping.cap_meas
+#print axioms ExactResults.FHClipping.cap_nonneg
+#print axioms ExactResults.FHClipping.cap_sublevel
+#print axioms ExactResults.FHClipping.power_integral
+#print axioms ExactResults.FHClipping.clipped_estimate
+
+#print axioms ExactResults.FHTail.value_bounds
+#print axioms ExactResults.FHTail.headSum_le_value
+#print axioms ExactResults.FHTail.clipped_meas
+#print axioms ExactResults.FHTail.beta_bound
+#print axioms ExactResults.FHTail.step_aux
+#print axioms ExactResults.FHTail.sum_beta
+#print axioms ExactResults.FHTail.clipped_sum
+#print axioms ExactResults.FHTail.chunk_le
+#print axioms ExactResults.FHTail.tail_estimate
+
+#print axioms ExactResults.FHConvex.sine_exact
+#print axioms ExactResults.FHConvex.sine_product
+#print axioms ExactResults.FHConvex.sine_sides
+#print axioms ExactResults.FHConvex.inv_pair
+#print axioms ExactResults.FHConvex.term_convex
+#print axioms ExactResults.FHConvex.small_side
+
+#print axioms ExactResults.FHPeak.big_side
+#print axioms ExactResults.FHPeak.center_est
+#print axioms ExactResults.FHPeak.single_peak
+#print axioms ExactResults.FHPeak.peak_bound
+
+#print axioms ExactResults.FHDensity.often_good
+#print axioms ExactResults.FHDensity.ae_finite_unit
+#print axioms ExactResults.FHDensity.common_center
+#print axioms ExactResults.FHDensity.tiny_complement
+#print axioms ExactResults.FHDensity.paired_window
+
+#print axioms ExactResults.FHContact.measurable_value
+#print axioms ExactResults.FHContact.epsilon_choice
+#print axioms ExactResults.FHContact.large_cutoff
+#print axioms ExactResults.FHContact.holder_null
+#print axioms ExactResults.FHContact.lipschitz_null
+
+#print axioms ExactResults.FHGlobal.term_periodic
+#print axioms ExactResults.FHGlobal.value_periodic
+#print axioms ExactResults.FHGlobal.unit_shift_null
+#print axioms ExactResults.FHGlobal.ae_finite
+#print axioms ExactResults.FHGlobal.global_lipschitz_null
+
+#print axioms ExactResults.FHSlopes.slopes_local
+#print axioms ExactResults.FHSlopes.ae_avoid_simple
+
+#print axioms ExactResults.FHSecants.univariate_secant
+#print axioms ExactResults.FHSecants.bivariate_secant
+#print axioms ExactResults.FHSecants.ae_polynomial
+
+#print axioms ExactResults.FHIndependence.countablePoly
+#print axioms ExactResults.FHIndependence.twoVar_inj
+#print axioms ExactResults.FHIndependence.twoVar_eval
+#print axioms ExactResults.FHIndependence.ae_independent
+#print axioms ExactResults.FHIndependence.ae_independent_rat
+#print axioms ExactResults.FHIndependence.ae_transcendental

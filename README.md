@@ -2,7 +2,15 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-These bilingual preprints study rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+These bilingual preprints study Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## Can a Flint–Hills value satisfy an algebraic relation with its argument?
+
+[**Algebraic independence and sharp regularity of Flint–Hills series**](papers/flint/en.pdf) · [中文论文](papers/flint/zh.pdf) · [Source](papers/flint/article.inc) · [Bibliography](papers/flint/references.bib) · [Certificate guide](docs/flint.md)
+
+For almost every real $x$, the series $F(x)=\sum_{n\ge1} n^{-3}\sin^{-2}(\pi n x)$ converges and $x,F(x)$ are algebraically independent. The [Lean proof](lean/ExactResults/FHIndependence.lean) works over any fixed countable subfield of the reals. A function with a local square-root bound cannot agree with $F$ on a set of positive measure. At every smaller positive Hölder exponent, agreement on almost the whole unit interval is possible up to an arbitrarily small loss of measure.
+
+The paper treats several distinct pairs of powers at once. A [continued fraction](scripts/binary_cf.py) with digits one and two also gives a computable example, using a [finite sign estimate](certificates/flint.json). These extensions have written proofs. Irrationality of the value at $1/\pi$ remains open.
 
 ## When does an isolated approximation exponent appear?
 
@@ -64,7 +72,7 @@ In the plane, this answers the absolute continuity question in [Yu's Conjecture 
 
 ## Verify the files
 
-Use Python 3.11 or later. Run these commands at the repository root. The first seven use only the standard library. The last requires [elan](https://github.com/leanprover/elan), Git and access to the public dependencies.
+Use Python 3.11 or later. Run these commands at the repository root. The first nine use only the standard library. The last requires [elan](https://github.com/leanprover/elan), Git and access to the public dependencies.
 
 ```sh
 python3 -B scripts/check.py
@@ -73,6 +81,8 @@ python3 -B verification/tents.py
 python3 -B scripts/generate_arcs.py --check
 python3 -B verification/arcs.py
 python3 -B verification/arc_search.py
+python3 -B scripts/generate_flint.py --check
+python3 -B verification/flint.py
 python3 -B -m unittest discover -s verification -v
 python3 -B scripts/check_lean.py --cache
 ```
@@ -81,6 +91,6 @@ The [reproduction guide](docs/reproduce.md) includes PDF compilation, offline in
 
 ## Evidence and citation
 
-The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean also verifies the exceptional Pell families and their limiting errors, the phase minimum, its equality cases, specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
+The Flint–Hills results distinguish a formal proof for the classical powers from the written joint theorem. The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean also verifies the exceptional Pell families and their limiting errors, the phase minimum, its equality cases, specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
 
 Arithmetic and Fractals is a project attribution. AI systems assisted in the mathematics, writing and verification. See [citation metadata](CITATION.cff), the [version history](CHANGELOG.md) and the [rights notice](NOTICE.md).

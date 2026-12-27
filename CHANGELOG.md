@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 · 2026-12-27
+
+- Add the bilingual preprint on joint algebraic independence and sharp regularity of Flint–Hills series, including a computable continued fraction.
+- Verify the classical metric theorem, finite linear independence and the at-most-one exception for convergent tails in Lean.
+- Add the integer recursion, a sign certificate and two arithmetic checks for the one-digit variation.
+
 ## 0.7.0 · 2026-12-27
 
 - Add the bilingual preprint on the isolated approximation exponent for two moving targets.

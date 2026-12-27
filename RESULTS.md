@@ -1,5 +1,18 @@
 # Results and limits
 
+## Flint–Hills values and the regularity threshold
+
+[Paper in English](papers/flint/en.pdf) · [中文论文](papers/flint/zh.pdf) · [Lean coverage](FORMALIZATION.md) · [Digit and sign checks](docs/flint.md)
+
+For $t>0$, let $F_{s,t}(x)=\sum_{n\ge1} n^{-s}|\sin(\pi n x)|^{-t}$ with infinite value at poles. The series is finite almost everywhere exactly when $s>\max(1,t)$. Outside this range it diverges everywhere.
+
+- **Theorem 1.1.** For any fixed finite list of distinct admissible pairs, their values together with $x$ are algebraically independent over any fixed countable subfield of the complex numbers for almost every real $x$. Even a fixed nonzero polynomial relation with analytic coefficients on an interval has a null finite-value set. A single countable list can be used simultaneously. The null sets may depend on the field and list.
+- **Theorem 1.2.** The threshold for agreement on large sets is $b=(s-t)/2$. For every positive nonintegral $\gamma<b$, a compactly supported $C^\gamma$ function agrees with the series outside a set of arbitrarily small measure in $[0,1]$. At $b$ even a polynomial of uniformly bounded degree chosen separately at each radius cannot approximate to order $O(r^b)$ at a density point in a finite-value set, allowing an additional loss of length $o(r)$. At integral $b$ this rules out $C^{b-1,1}$.
+- **Theorem 1.3.** A fixed integer recursion specifies a computable number $\alpha$ with partial quotients in $\{1,2\}$. The numbers $\alpha,\exp(2\pi i\alpha),F_{3,2}(\alpha)$ are algebraically independent over the field of complex numbers with primitive recursive approximations to precision $2^{-k}$. The recursion need not be efficient. The limiting sign in Lemma 5.1 is proved using two infinite tail bounds and fourteen explicit comparisons.
+- **Proposition 6.1.** The constant one and the individual terms at $1/\pi$ are linearly independent over the algebraic numbers. Assuming convergence, at most one infinite tail including the whole sum can be algebraic. Any two distinct tails have the same transcendence degree as the whole sum together with $\exp(2i)$.
+
+The single-pair polynomial assertion also follows from a classical angular boundary uniqueness theorem. The proof using symmetric differences treats rougher functions. The several-parameter argument separates equal orders $s-t$ by varying the window size at the same rational approximation. No result here decides whether $\sum_{n\ge1}1/(n^3\sin^2 n)$ is rational.
+
 ## Rational fractions near two moving targets
 
 [Paper in English](papers/quadratic/en.pdf) · [中文论文](papers/quadratic/zh.pdf) · [Lean coverage](FORMALIZATION.md)

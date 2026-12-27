@@ -2,7 +2,15 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-本项目收录有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+本项目收录 Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## Flint–Hills 级数值会与自变量有代数关系吗？
+
+[**Flint–Hills 级数的代数无关性与尖锐正则性**](papers/flint/zh.pdf) · [English paper](papers/flint/en.pdf) · [源码](papers/flint/article.inc) · [文献](papers/flint/references.bib) · [证书说明](docs/flint.md)
+
+对几乎所有实数 $x$，级数 $F(x)=\sum_{n\ge1} n^{-3}\sin^{-2}(\pi n x)$ 收敛，且 $x,F(x)$ 代数无关。[Lean 证明](lean/ExactResults/FHIndependence.lean)适用于预先固定的任意可数实数子域。满足局部平方根模估计的函数无法在正测集上与 $F$ 重合。换成任意更小的正 Hölder 指数，重合集的测度就可以任意接近一。
+
+论文同时处理多组互异的幂次，还用只含一和二的[连分数递推](scripts/binary_cf.py)给出可计算例子。[符号证书](certificates/flint.json)核对其中的有限不等式。这些推广为书面证明。$1/\pi$ 处函数值的无理性仍未解决。
 
 ## 什么样的高度限制会产生孤立的逼近指数？
 
@@ -64,7 +72,7 @@ Lean 验证了整值方程零点的完整分类、逐项高度界、高度展开
 
 ## 复验
 
-从仓库根目录执行。前七条只需 Python 3.11 或更高版本的标准库，最后一条还要有 [elan](https://github.com/leanprover/elan)、Git 和公开依赖的网络访问。Windows 可将 `python3` 换成 `python`。
+从仓库根目录执行。前九条只需 Python 3.11 或更高版本的标准库，最后一条还要有 [elan](https://github.com/leanprover/elan)、Git 和公开依赖的网络访问。Windows 可将 `python3` 换成 `python`。
 
 ```sh
 python3 -B scripts/check.py
@@ -73,12 +81,14 @@ python3 -B verification/tents.py
 python3 -B scripts/generate_arcs.py --check
 python3 -B verification/arcs.py
 python3 -B verification/arc_search.py
+python3 -B scripts/generate_flint.py --check
+python3 -B verification/flint.py
 python3 -B -m unittest discover -s verification -v
 python3 -B scripts/check_lean.py --cache
 ```
 
 [复现说明](docs/reproduce.md) 给出 PDF 构建、离线输入、文件校验和发行包的操作方法。[持续集成](.github/workflows/verify.yml) 重新构建证明和中英文论文。
 
-主投影与切片定理有书面证明，采用 Shmerkin 已发表的两条维数定理。Pell 例外族及其误差极限、三相的精确间隔与取等条件、位置几何最小数、闭路组合原理及部分反例论证有独立 Lean 证明。径向返回的序列估计在显式上界假设下完成了形式化。逐项范围见[形式化说明](FORMALIZATION.md)。正面投影定理不依赖数值实验。
+Flint–Hills 级数的经典幂次有完整的度量代数无关性形式证明，多参数情形有书面证明。主投影与切片定理有书面证明，采用 Shmerkin 已发表的两条维数定理。Pell 例外族及其误差极限、三相的精确间隔与取等条件、位置几何最小数、闭路组合原理及部分反例论证有独立 Lean 证明。径向返回的序列估计在显式上界假设下完成了形式化。逐项范围见[形式化说明](FORMALIZATION.md)。正面投影定理不依赖数值实验。
 
 本文以 Arithmetic and Fractals 为项目署名。人工智能参与了数学推导、写作和核验。另见[引用元数据](CITATION.cff)、[版本记录](CHANGELOG.md)及[权利说明](NOTICE.md)。

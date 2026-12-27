@@ -1,8 +1,24 @@
 # Proof status
 
-[Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Flint–Hills series
+
+[English paper](papers/flint/en.pdf) · [中文论文](papers/flint/zh.pdf) · [Finite checks](docs/flint.md)
+
+| Paper | Formal results |
+|---|---|
+| Section 2, Lemma 2.1 | [FHPoles](lean/ExactResults/FHPoles.lean), [FHClipping](lean/ExactResults/FHClipping.lean) and [FHTail](lean/ExactResults/FHTail.lean) prove the nearest-pole estimate with $4/C$ and the weak tail estimate with $16/\sqrt K$. The tail bound at $K=a^2$ requires all finite chunks past $N$ to be at most $a^2/N$ off the exceptional set. |
+| Lemma 2.2 | [FHConvex](lean/ExactResults/FHConvex.lean) and [FHPeak](lean/ExactResults/FHPeak.lean) prove nonnegative symmetric differences and the peak bound for $\pi\varepsilon\le1$ by trigonometric identities. The paper uses partial fractions and $\varepsilon\le1/2$. |
+| Proposition 2.3 | [FHDensity](lean/ExactResults/FHDensity.lean) finds a fixed density point at unboundedly many cutoffs and simultaneous shifts. [FHContact](lean/ExactResults/FHContact.lean) rules out positive-measure contact with point-dependent square-root bounds on the unit interval. [FHGlobal](lean/ExactResults/FHGlobal.lean) gives periodicity, almost-everywhere finiteness on the line and global Lipschitz null contact. |
+| Corollary 2.4 and Theorem 1.1 for $(3,2)$ | [FHSlopes](lean/ExactResults/FHSlopes.lean) covers simple zeros by a countable basis. [FHSecants](lean/ExactResults/FHSecants.lean) proves polynomial slope identities and removes multiple zeros by degree induction. [FHIndependence](lean/ExactResults/FHIndependence.lean) proves almost-everywhere algebraic independence over a fixed countable field with a real embedding, its rational specialization and almost-everywhere transcendence. |
+| Proposition 6.1 | [FHFinite](lean/ExactResults/FHFinite.lean) uses Mathlib's Lindemann theorem for the phase and proves linear independence over all algebraic complex numbers. [FHOriginal](lean/ExactResults/FHOriginal.lean) proves that differences of distinct tails are transcendental and at most one tail is algebraic, assuming summability. |
+
+The statement `ae_independent` includes irrationality of $x$ and summability of the actual sequence at the same $x$. In the metric modules the index-zero term vanishes by the conventions of real division. Real division gives zero at poles as well, and `tsum` has a default at divergent series. The explicit hypotheses exclude both cases whenever values are used. For the tail estimate the rational poles form a countable null set. In the separate linear-independence module `atom 0` denotes the constant one. The tail `rest 0` is the full sum.
+
+The several-parameter theorem, complex analytic argument, extension below the threshold, computable point, pairwise transcendence-degree identity and convergence of the original series are outside this Lean proof. In particular the finite sign checks do not formalize the underlying infinite limit.
 
 ## Moving quadratic targets
 

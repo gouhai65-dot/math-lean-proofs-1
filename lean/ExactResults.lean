@@ -59,3 +59,16 @@ public import ExactResults.TargetDistance
 public import ExactResults.HeightExcess
 public import ExactResults.HeightExpansion
 public import ExactResults.ExceptionalCutoff
+public import ExactResults.FHFinite
+public import ExactResults.FHOriginal
+public import ExactResults.FHPoles
+public import ExactResults.FHClipping
+public import ExactResults.FHTail
+public import ExactResults.FHConvex
+public import ExactResults.FHPeak
+public import ExactResults.FHDensity
+public import ExactResults.FHContact
+public import ExactResults.FHGlobal
+public import ExactResults.FHSlopes
+public import ExactResults.FHSecants
+public import ExactResults.FHIndependence
