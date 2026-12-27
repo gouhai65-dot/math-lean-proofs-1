@@ -1,5 +1,25 @@
 # Results and limits
 
+## Signed growth of divisor sums
+
+[English paper](papers/directions/en.pdf) · [中文论文](papers/directions/zh.pdf) · [Proof guide](FORMALIZATION.md) · [Thresholds](docs/ratio.md) · [Finite signs](docs/signs.md)
+
+For an irrational $\alpha$ of irrationality exponent $m$ and an unbounded set $E$ of positive integers let
+
+$$
+S_\alpha(N)=N^{-1/2}\sum_{1\le n<N} n\sqrt{1-n/N}\,\sigma_{-2}(n)\sin(2\pi n\alpha),\qquad
+G_s^E=\limsup_{N\in E,\ N\to\infty}\frac{\log(1+\max(0,sS_\alpha(N)))}{\log N}.
+$$
+
+Here $s=\pm1$, $\sigma_{-2}(n)=\sum_{d\mid n,\ d>0}d^{-2}$ and $R(m)=3(1-2/m)/2$ with $1/\infty=0$. Both exponents are at most $R(m)$. At $m=2$ this says nothing about boundedness.
+
+- **Theorems 1.1–1.3 and Corollary 1.4.** Along powers of two the maximum is $R(m)$. For $2<m\le\infty$ and $0\le b<1$ either sign can have exponent $bR(m)$. In every open interval the corresponding exact level has packing dimension one and Hausdorff dimension at least $2b/m$. The upper bound for finite $m$ is $\max\{2b/m,2/(7m-8),(4-m)_+/(7m-12)\}$. Equality with the lower bound follows whenever the first term is largest. The general case below that range remains open. The lower construction allows countably many gauges and common windows of consecutive integer lengths on which the two signs dominate in turn.
+- **Theorem 1.5.** On any fixed level $2<m\le\infty$, equality for the maximum at every angle is equivalent to meeting every sufficiently late $[x^{1-\varepsilon},x^{1+\varepsilon}]$ for each $\varepsilon>0$. Equality for a prescribed sign at every angle is equivalent to finding in each such window a sample $N$ with $K(N/x)\le-x^{-\varepsilon}$, using the kernel in (2.2). Each failure set has the full level dimensions $2/m$ and one when its test fails. Simultaneous equality also has those dimensions on every unbounded grid.
+- **Theorems 1.6–1.7.** An eventual upper bound $B>1$ on consecutive ratios guarantees both exponents for every grid and every angle exactly when $B<A$. At $B=A$, the additional eventual lower bound $1<c<A$ gives that guarantee exactly when $c>C$. Here $A=b_0/a_0$ and $C=a_1/b_0$ from the first two negative components $(a_i,b_i)$ of $K$. One critical grid attains all pairs $(R(m),\lambda)$ and their reversals, $0\le\lambda\le R(m)$, on compact perfect sets in every open interval. Its excess over $\log_A Y$ samples up to $Y$ tends to infinity but can grow arbitrarily slowly.
+- **Proposition 6.1.** A single-convergent formula gives normalized one-sided amplitudes for every unbounded grid in the stated strict power range. On dyadic samples at a fixed finite $m>2$, the same two maximal growth exponents can coexist with zero, positive finite or infinite critical amplitudes.
+
+The sharp thresholds follow from analytic inequalities. Appendix B gives separately checkable decimal bounds and a computer-assisted example reaching $N=2^{95850}$. The five sign computations hold on closed intervals including rational endpoints. They do not determine a limiting growth exponent.
+
 ## Flint–Hills values and the regularity threshold
 
 [Paper in English](papers/flint/en.pdf) · [中文论文](papers/flint/zh.pdf) · [Lean coverage](FORMALIZATION.md) · [Digit and sign checks](docs/flint.md)

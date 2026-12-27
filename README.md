@@ -2,7 +2,15 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-These bilingual preprints study Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+These bilingual preprints study signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## Do the positive and negative parts grow at the same rate?
+
+[**Signed growth of half-order divisor sums on dyadic and irregular samples**](papers/directions/en.pdf) · [中文论文](papers/directions/zh.pdf) · [Source](papers/directions/article.inc) · [Bibliography](papers/directions/references.bib)
+
+For a half-order Riesz sum with coefficients $n\sigma_{-2}(n)$, the larger growth exponent along powers of two is $R(m)=3(1-2/m)/2$, where $m$ is the irrationality exponent of the angle. At $m=3$, for example, one sign can have exponent $1/2$ and the other zero. For any prescribed subexponential threshold in the dyadic index, one can choose the angle so that the side with exponent zero still exceeds that threshold infinitely often.
+
+Which samples force both exponents to equal $R(m)$ for every irrational angle? The paper gives an exact test, including what happens when consecutive sample ratios reach the critical value $A\approx1.58606$. One critical grid realizes every possible exponent pair. [Lean](FORMALIZATION.md) proves the larger-exponent formula and the sufficient sampling tests. The dimension and sharpness results have written proofs. Independent rational calculations check [the two thresholds](docs/ratio.md) and [five finite sign patterns](docs/signs.md).
 
 ## What can we say about Flint–Hills values at almost every point?
 
@@ -72,7 +80,7 @@ In the plane, this answers the absolute continuity question in [Yu's Conjecture 
 
 ## Verify the files
 
-Use Python 3.11 or later. Run these commands at the repository root. The first nine use only the standard library. The last requires [elan](https://github.com/leanprover/elan), Git and access to the public dependencies.
+Use Python 3.11 or later. Run these commands at the repository root. The first thirteen use only the standard library. The last requires [elan](https://github.com/leanprover/elan), Git and access to the public dependencies.
 
 ```sh
 python3 -B scripts/check.py
@@ -83,6 +91,10 @@ python3 -B verification/arcs.py
 python3 -B verification/arc_search.py
 python3 -B scripts/generate_flint.py --check
 python3 -B verification/flint.py
+python3 -B scripts/generate_ratio.py --check
+python3 -B verification/ratio.py
+python3 -B scripts/generate_signs.py --check
+python3 -B verification/verify_signs.py
 python3 -B -m unittest discover -s verification -v
 python3 -B scripts/check_lean.py --cache
 ```
@@ -91,6 +103,6 @@ The [reproduction guide](docs/reproduce.md) includes PDF compilation, offline in
 
 ## Evidence and citation
 
-The Flint–Hills results distinguish a formal proof for the classical powers from the written joint theorem. The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean also verifies the exceptional Pell families and their limiting errors, the phase minimum, its equality cases, specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
+Lean proves the larger signed exponent on powers of two and two sufficient sampling tests. The Flint–Hills results distinguish a formal proof for the classical powers from the written joint theorem. The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean also verifies the exceptional Pell families and their limiting errors, the phase minimum, its equality cases, specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
 
 Arithmetic and Fractals is a project attribution. AI systems assisted in the mathematics, writing and verification. See [citation metadata](CITATION.cff), the [version history](CHANGELOG.md) and the [rights notice](NOTICE.md).

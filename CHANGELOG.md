@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0 · 2026-12-27
+
+- Add the bilingual preprint on signed growth of half-order divisor sums, including exact tests for arbitrary sampling sets and two sharp ratio thresholds.
+- Verify the larger dyadic exponent and sufficient sampling tests in Lean.
+- Supply rational certificates and independent checkers for three kernel zeros and five finite sign patterns.
+
 ## 0.8.0 · 2026-12-27
 
 - Add the bilingual preprint on joint algebraic independence and sharp regularity of Flint–Hills series, including a computable continued fraction.

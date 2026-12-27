@@ -2,7 +2,15 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-本项目收录 Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+本项目收录半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## 正部和负部的增长率一定相同吗？
+
+[**二进与不规则取样下半阶约数和的正负增长**](papers/directions/zh.pdf) · [English paper](papers/directions/en.pdf) · [源码](papers/directions/article.inc) · [文献](papers/directions/references.bib)
+
+对正弦系数为 $n\sigma_{-2}(n)$ 的半阶 Riesz 和，沿二幂取样时两个增长指数的较大者为 $R(m)=3(1-2/m)/2$，其中 $m$ 是角的无理性指数。例如 $m=3$ 时，一侧可为 $1/2$，另一侧可为零。对任意预给的 $2^{o(k)}$ 阈值，都可以选取这样的角，使零指数的一侧仍在无穷多个二幂下标 $k$ 处超过阈值。
+
+哪些取样能保证每个无理角的正负两侧都达到 $R(m)$？论文给出充要条件，包含相邻比上界恰好达到临界值 $A\approx1.58606$ 的情形。一个临界取样集就能实现所有可能的指数对。[Lean](FORMALIZATION.md) 已证明较大指数公式和取样判据的充分性。维数及最优性有书面证明。独立有理数计算核验了[两个阈值](docs/ratio.md)及[五个闭区间内的有限符号](docs/signs.zh-CN.md)。
 
 ## 在几乎所有点，Flint–Hills 级数值与自变量有什么关系？
 
@@ -72,7 +80,7 @@ Lean 验证了整值方程零点的完整分类、逐项高度界、高度展开
 
 ## 复验
 
-从仓库根目录执行。前九条只需 Python 3.11 或更高版本的标准库，最后一条还要有 [elan](https://github.com/leanprover/elan)、Git 和公开依赖的网络访问。Windows 可将 `python3` 换成 `python`。
+从仓库根目录执行。前十三条只需 Python 3.11 或更高版本的标准库，最后一条还要有 [elan](https://github.com/leanprover/elan)、Git 和公开依赖的网络访问。Windows 可将 `python3` 换成 `python`。
 
 ```sh
 python3 -B scripts/check.py
@@ -83,12 +91,16 @@ python3 -B verification/arcs.py
 python3 -B verification/arc_search.py
 python3 -B scripts/generate_flint.py --check
 python3 -B verification/flint.py
+python3 -B scripts/generate_ratio.py --check
+python3 -B verification/ratio.py
+python3 -B scripts/generate_signs.py --check
+python3 -B verification/verify_signs.py
 python3 -B -m unittest discover -s verification -v
 python3 -B scripts/check_lean.py --cache
 ```
 
 [复现说明](docs/reproduce.md) 给出 PDF 构建、离线输入、文件校验和发行包的操作方法。[持续集成](.github/workflows/verify.yml) 重新构建证明和中英文论文。
 
-Flint–Hills 级数的经典幂次有完整的度量代数无关性形式证明，多参数情形有书面证明。主投影与切片定理有书面证明，采用 Shmerkin 已发表的两条维数定理。Pell 例外族及其误差极限、三相的精确间隔与取等条件、位置几何最小数、闭路组合原理及部分反例论证有独立 Lean 证明。径向返回的序列估计在显式上界假设下完成了形式化。逐项范围见[形式化说明](FORMALIZATION.md)。正面投影定理不依赖数值实验。
+二幂长度上两侧较大指数的公式和两个取样判据的充分性均有 Lean 证明。Flint–Hills 级数的经典幂次有完整的度量代数无关性形式证明，多参数情形有书面证明。主投影与切片定理有书面证明，采用 Shmerkin 已发表的两条维数定理。Pell 例外族及其误差极限、三相的精确间隔与取等条件、位置几何最小数、闭路组合原理及部分反例论证有独立 Lean 证明。径向返回的序列估计在显式上界假设下完成了形式化。逐项范围见[形式化说明](FORMALIZATION.md)。正面投影定理不依赖数值实验。
 
 本文以 Arithmetic and Fractals 为项目署名。人工智能参与了数学推导、写作和核验。另见[引用元数据](CITATION.cff)、[版本记录](CHANGELOG.md)及[权利说明](NOTICE.md)。

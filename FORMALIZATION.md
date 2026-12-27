@@ -1,8 +1,29 @@
 # Proof status
 
-[Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Signed half-order sums
+
+[Paper in English](papers/directions/en.pdf) · [中文论文](papers/directions/zh.pdf) · [Kernel certificates](docs/ratio.md) · [Five sign examples](docs/signs.md)
+
+The proofs begin at the finite sum in (1.1). The term at $n=N$ vanishes. The logarithm is natural in Lean, and the quotient is independent of the base. A zero denominator in the initial logarithmic quotient has no effect on the limsup. The reciprocal irrationality exponent `rho` is defined using arbitrary integer numerators and unbounded positive denominators, with zero for unbounded orders.
+
+| Scope | Lean statements and hypotheses |
+|---|---|
+| Theorem 1.1, complete | [DirectionalGrowth](lean/ExactResults/DirectionalGrowth.lean), `larger_exponent`, takes the maximum of two signed real limsups for every irrational angle. `finite_exponent` and `infinite_exponent` distinguish bounded and unbounded sets of orders. No extra approximation or sign hypothesis is used. |
+| Theorem 1.5, upper bounds and sufficiency | [GridGrowth](lean/ExactResults/GridGrowth.lean), `growth_upper`, works along any nontrivial sampling filter. [LogDense](lean/ExactResults/LogDense.lean), `larger_of_dense`, proves the maximum formula from (D). [PowerWindows](lean/ExactResults/PowerWindows.lean), `growth_of_negative`, proves the formula for each prescribed sign from (T). Both sampling hypotheses quantify over real scales. They imply the required nontriviality. |
+| Equivalent tests | `PowerWindows.detects_iff_negative` proves that (T) is equivalent to finding both signed integral tests in [SampleTests](lean/ExactResults/SampleTests.lean). The latter require arbitrarily small power losses and arbitrarily late samples. `positive_of_dense` derives a positive kernel test from (D). The kernel uses the integral of the actual weight. |
+| Integer lengths and a concrete grid | `GridGrowth.signed_growth` applies to sets meeting all sufficiently late $[(1-2^{-24})x,x]$. `all_integers` covers the whole sequence. [IntegralSigns](lean/ExactResults/IntegralSigns.lean) separately checks explicit positive and negative intervals for the sine integral. |
+| Section 7, implications from negative intervals | [RatioCriterion](lean/ExactResults/RatioCriterion.lean), `below_ratio`, needs a negative interval $(a,b)$ and coverage with ratio $1<R<b/a$. [TwoIntervals](lean/ExactResults/TwoIntervals.lean), `growth_next`, uses two negative intervals $(a,b),(d,e)$ with $aR\le b$, $d<cb$, $Rb<e$. It assumes coverage and, for every late sample $N$, another sample in $[cN,RN]$. These lemmas do not locate the zeros. |
+| Section 9, closed arcs | [ArcWindows](lean/ExactResults/ArcWindows.lean) proves the counting bound under the stated width constraints, including an omitted test. The application to the actual phases uses the written argument. |
+
+Appendix C describes the finite approach. [RieszBump](lean/ExactResults/RieszBump.lean) and [StrideEstimate](lean/ExactResults/StrideEstimate.lean) bound a shifted second difference. [DivisorBlocks](lean/ExactResults/DivisorBlocks.lean) interchanges the finite sums. [BlockBound](lean/ExactResults/BlockBound.lean), [FractionBins](lean/ExactResults/FractionBins.lean) and [BlockSum](lean/ExactResults/BlockSum.lean) prove the bound (C.1) for subsets of denominators, keeping repeated representations of a reduced fraction. [ResonantBlock](lean/ExactResults/ResonantBlock.lean) isolates one large group. [ApproximationOrder](lean/ExactResults/ApproximationOrder.lean), [PowerEnvelope](lean/ExactResults/PowerEnvelope.lean), [ResonantScales](lean/ExactResults/ResonantScales.lean) and [GrowthParameters](lean/ExactResults/GrowthParameters.lean) supply the power estimates and limiting argument.
+
+For the signed bounds, [ReflectedBump](lean/ExactResults/ReflectedBump.lean) pairs reflected indices on a complete mesh. [PhaseRounding](lean/ExactResults/PhaseRounding.lean) estimates the cost of replacing the original phase. [FractionCopies](lean/ExactResults/FractionCopies.lean), [SignedGroups](lean/ExactResults/SignedGroups.lean) and [DenseSamples](lean/ExactResults/DenseSamples.lean) control all copies and the sample sequence. The second route uses [KernelIntegral](lean/ExactResults/KernelIntegral.lean) and [IntegralCopies](lean/ExactResults/IntegralCopies.lean) to compare blocks to the sine integral with a quantitative error.
+
+The converse implications of Theorem 1.5, the dimension results, Proposition 6.1, the zero locations and optimality of the ratios, Theorem 1.7 and the numerical certificates have written or computer-assisted proofs outside Lean. The finite argument for Theorem 1.1 does not require formalizing the Fourier expansion in Section 2.
 
 ## Flint–Hills series
 

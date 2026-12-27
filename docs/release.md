@@ -1,7 +1,7 @@
-This release adds *Almost-everywhere algebraic independence of Flint–Hills series values*. For almost every real argument, any prescribed finite list of distinct admissible parameter pairs gives values jointly algebraically independent with the argument. The contact threshold for the classical powers is exactly one half.
+This release adds *Signed growth of half-order divisor sums on dyadic and irregular samples*. The paper gives the larger signed exponent on powers of two, a dimension formula in an explicit range and two exact tests for arbitrary integer samples. At the critical ratio a single sample set realizes every admissible exponent pair.
 
-Lean verifies the classical almost-everywhere theorem, linear independence of the individual terms at $1/\pi$ together with one, and the at-most-one algebraic exception among tails assuming convergence. The general joint theorem and the computable continued fraction have written proofs. Two exact checks reproduce the finite inequalities used in the continued fraction argument. Irrationality of the original constant remains open.
+Lean verifies the larger dyadic exponent for every irrational angle, both sufficient sampling tests and the implications from one or two negative intervals of the actual kernel. The sharpness and dimension arguments have written proofs. Two pairs of independent programs check rational bounds for three zeros and the signs on five closed intervals.
 
-The archive contains eight preprints in English and Chinese, their LaTeX sources, the pinned Lean project and the verification packages. The results and formalization guides describe what is proved. The preprints disclose AI assistance and have no external peer review.
+The archive contains nine preprints in English and Chinese, their LaTeX sources, the pinned Lean project and the verification packages. The results and formalization guides describe the scope of each proof. The preprints disclose AI assistance and have no external peer review.
 
-Check all downloads against SHA256SUMS.txt. The archive includes reproduction instructions and NOTICE.md.
+Check the ZIP and all 18 PDFs against SHA256SUMS.txt. The archive includes reproduction instructions and NOTICE.md.
