@@ -1,4 +1,4 @@
-This release adds *Algebraic independence and sharp regularity of Flint–Hills series*. For almost every real argument, any prescribed finite list of distinct admissible parameter pairs gives values jointly algebraically independent with the argument. The contact threshold for the classical powers is exactly one half.
+This release adds *Almost-everywhere algebraic independence of Flint–Hills series values*. For almost every real argument, any prescribed finite list of distinct admissible parameter pairs gives values jointly algebraically independent with the argument. The contact threshold for the classical powers is exactly one half.
 
 Lean verifies the classical almost-everywhere theorem, linear independence of the individual terms at $1/\pi$ together with one, and the at-most-one algebraic exception among tails assuming convergence. The general joint theorem and the computable continued fraction have written proofs. Two exact checks reproduce the finite inequalities used in the continued fraction argument. Irrationality of the original constant remains open.
 

@@ -4,9 +4,9 @@
 
 These bilingual preprints study Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
 
-## Can a Flint–Hills value satisfy an algebraic relation with its argument?
+## What can we say about Flint–Hills values at almost every point?
 
-[**Algebraic independence and sharp regularity of Flint–Hills series**](papers/flint/en.pdf) · [中文论文](papers/flint/zh.pdf) · [Source](papers/flint/article.inc) · [Bibliography](papers/flint/references.bib) · [Certificate guide](docs/flint.md)
+[**Almost-everywhere algebraic independence of Flint–Hills series values**](papers/flint/en.pdf) · [中文论文](papers/flint/zh.pdf) · [Source](papers/flint/article.inc) · [Bibliography](papers/flint/references.bib) · [Certificate guide](docs/flint.md)
 
 For almost every real $x$, the series $F(x)=\sum_{n\ge1} n^{-3}\sin^{-2}(\pi n x)$ converges and $x,F(x)$ are algebraically independent. The [Lean proof](lean/ExactResults/FHIndependence.lean) works over any fixed countable subfield of the reals. A function with a local square-root bound cannot agree with $F$ on a set of positive measure. At every smaller positive Hölder exponent, agreement on almost the whole unit interval is possible up to an arbitrarily small loss of measure.
 

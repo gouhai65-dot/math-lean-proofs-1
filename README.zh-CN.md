@@ -4,9 +4,9 @@
 
 本项目收录 Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
 
-## Flint–Hills 级数值会与自变量有代数关系吗？
+## 在几乎所有点，Flint–Hills 级数值与自变量有什么关系？
 
-[**Flint–Hills 级数的代数无关性与尖锐正则性**](papers/flint/zh.pdf) · [English paper](papers/flint/en.pdf) · [源码](papers/flint/article.inc) · [文献](papers/flint/references.bib) · [证书说明](docs/flint.md)
+[**Flint–Hills 级数值的几乎处处代数无关性**](papers/flint/zh.pdf) · [English paper](papers/flint/en.pdf) · [源码](papers/flint/article.inc) · [文献](papers/flint/references.bib) · [证书说明](docs/flint.md)
 
 对几乎所有实数 $x$，级数 $F(x)=\sum_{n\ge1} n^{-3}\sin^{-2}(\pi n x)$ 收敛，且 $x,F(x)$ 代数无关。[Lean 证明](lean/ExactResults/FHIndependence.lean)适用于预先固定的任意可数实数子域。满足局部平方根模估计的函数无法在正测集上与 $F$ 重合。换成任意更小的正 Hölder 指数，重合集的测度就可以任意接近一。
 

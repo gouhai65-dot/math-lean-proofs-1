@@ -1,7 +1,7 @@
 \def\VersionDate{2026-12-27}
-\def\PaperName{\Bi{Algebraic independence and sharp regularity of Flint--Hills series}{Flint–Hills 级数的代数无关性与尖锐正则性}}
-\ifzh\else\def\DisplayTitle{Algebraic independence and sharp\\regularity of Flint--Hills series}\fi
-\def\ShortName{\Bi{Algebraic independence of Flint--Hills series}{Flint–Hills 级数的代数无关性}}
+\def\PaperName{\Bi{Almost-everywhere algebraic independence of Flint--Hills series values}{Flint–Hills 级数值的几乎处处代数无关性}}
+\ifzh\else\def\DisplayTitle{Almost-everywhere algebraic\\independence of Flint--Hills series values}\fi
+\def\ShortName{\Bi{Flint--Hills values at almost every point}{Flint–Hills 级数值的几乎处处代数无关性}}
 \def\FieldName{\Bi{METRIC NUMBER THEORY}{度量数论}}
 \newcommand{\td}{\operatorname{trdeg}}
 \newcommand{\dst}{\operatorname{dist}}
@@ -11,8 +11,8 @@
 \newcommand{\ph}{\varphi}
 
 \begin{document}
-\Front{\Bi{We study the finite values of the series with summands $n^{-s}|\sin(\pi nx)|^{-t}$ for $t>0$. Throughout the almost-everywhere convergence range, any finite list of distinct parameter pairs gives values jointly algebraically independent with the argument at almost every real point. A local expansion at reduced fractions separates parameters even when their orders $s-t$ agree. It also gives the optimal regularity for agreement with a smooth function on sets of positive measure. For the classical powers $(3,2)$ we give a separate proof by convexity and density, formalized in Lean. An explicit recursion using just the partial quotients one and two yields a computable point where the argument, its exponential phase and the series value are algebraically independent. The arithmetic nature of the value at $1/\pi$ remains open.}%
-{本文研究正项 $n^{-s}|\sin(\pi nx)|^{-t}$ 所成级数的有限值，其中 $t>0$。在几乎处处收敛的整个参数区域内，任取有限组互异参数，则对几乎所有实数，函数值与自变量联合代数无关。既约分数附近的局部展开能分开 $s-t$ 相同的参数，并给出在正测集上与光滑函数重合的最优正则性门槛。对于经典参数 $(3,2)$，另给出基于凸性与密度点的证明，并在 Lean 中形式化。用部分商仅为一和二的明确递推构造一个可计算点，使自变量、相应的指数相位和级数值代数无关。$1/\pi$ 处函数值的算术性质仍未解决。}}%
+\Front{\Bi{We study the series with terms $n^{-s}|\sin(\pi nx)|^{-t}$ for positive $t$. For any fixed finite list of distinct pairs with $s>\max(1,t)$, the series values and the argument are jointly algebraically independent at almost every real point. A local expansion at reduced fractions separates parameters even when their orders $s-t$ agree. The sharp threshold for agreement with a function of H\"older class on large sets is $(s-t)/2$. Below it, agreement is possible on sets of measure arbitrarily close to one in $[0,1]$. At the threshold every coincidence set is null. For the classical powers $(3,2)$ we give a separate proof by convexity and density, formalized in Lean. An explicit recursion using just the partial quotients one and two yields a computable point where the argument, its exponential phase and the series value are algebraically independent. The arithmetic nature of the value at $1/\pi$ remains open.}%
+{本文研究正项 $n^{-s}|\sin(\pi nx)|^{-t}$ 所成级数的有限值，其中 $t>0$。固定满足 $s>\max(1,t)$ 的有限组互异参数，则对几乎所有实数，函数值与自变量联合代数无关。既约分数附近的局部展开能分开 $s-t$ 相同的参数，并给出大测度集上与 Hölder 类函数重合的精确门槛 $(s-t)/2$。低于门槛时，重合集在 $[0,1]$ 内的测度可任意接近一。达到门槛时，重合集必为零测集。对于经典参数 $(3,2)$，另给出基于凸性与密度点的证明，并在 Lean 中形式化。用部分商仅为一和二的明确递推构造一个可计算点，使自变量、相应的指数相位和级数值代数无关。$1/\pi$ 处函数值的算术性质仍未解决。}}%
 {\Bi{singular series, continued fractions, algebraic independence, H\"older regularity}{奇异级数，连分数，代数无关性，Hölder 正则性}}
 
 \section{\Bi{Values at typical and prescribed points}{典型点与指定点的函数值}}
