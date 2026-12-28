@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.0 · 2026-12-28
+
+- Prove a two-parameter quadratic identity for four ellipse perimeters and eliminate the common factor of π between any two quartets.
+- Classify the linear relations for algebraic semiaxes. Give the full polynomial ideal under a stated joint period bound and isolate the classical results that do not use it.
+- Add 17 Lean modules, 137 audited statements, exact rational shape and equation calculators, and independent tests of the integral formulas.
+
 ## 0.10.0 · 2026-12-28
 
 - Classify all equality cases of the integer density bound for [k]-Roman domination on cylinders in a bilingual preprint.

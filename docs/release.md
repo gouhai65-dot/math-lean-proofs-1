@@ -1,9 +1,7 @@
-This edition adds *When is the integer bound for Roman domination on cylinders sharp?* It answers the [equality question of Brezovnik and Žerovnik](https://arxiv.org/html/2603.25191v3#S5). Among all strengths, circumferences and positive lengths, the integer density bound gives the minimum exactly on the triangle and the square prism, both at strength one.
+This edition adds *Linear and quadratic relations among ellipse perimeters*. Four ellipses with semiaxes $(4,1),(5,4),(5,3),(9,1)$ have perimeters satisfying $41AC-25BC+17BD-25AD=576\pi$. A second quartet eliminates $\pi$. Lean proves both a general two-parameter identity and its elimination from actual speed integrals.
 
-Lean verifies the two cases from the local labeling rule and proves the best real coefficients for the correction $c m(k+1)$ to the density bound $(k+1)mn/5$. These coefficients are 1/10 over all lengths and 6/55 from length three onward. The fixed-length formula and the extension to regular factors have written proofs. The best additive improvement at every individual triple remains open.
+The paper determines all linear relations for algebraic semiaxes. Under the joint period bound H it computes the full polynomial ideal. In particular the eight-shape example is unconditional, while its minimality among noncircular rational shapes uses H. The proof guide lists the hypotheses of the 137 additional audited Lean statements.
 
-本版新增圆柱图的取等分类与两个最优常数。中英文论文的定理 1.1 和 1.2 均有 Lean 证明。第 4 节给出固定长度系数及正则因子推广的书面证明。
+本版新增《椭圆周长的线性与二次关系》。四个椭圆周长的二参数公式和两组消去 $\pi$ 后的等式已经 Lean 验证。互不相似、有理轴比的非圆椭圆周长线性无关。完整多项式分类和八个形状的最小性保留联合周期下界假设。附有理半轴与有理平方轴比的计算程序及独立区间检验。
 
-The archive contains ten preprints in English and Chinese, their LaTeX sources, the pinned Lean project and the verification programs. The preprints disclose AI assistance and have no external peer review.
-
-Check the ZIP and all 20 PDFs against SHA256SUMS.txt. Reproduction instructions, proof coverage and NOTICE.md are included in the archive.
+The archive contains eleven preprints in English and Chinese, LaTeX sources, the pinned Lean project and verification programs. The papers disclose AI assistance and have no external peer review. Check the 22 PDFs and the source ZIP against SHA256SUMS.txt. Reproduction instructions, proof coverage and the rights notice are included.

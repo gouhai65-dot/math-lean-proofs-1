@@ -1,8 +1,27 @@
 # Proof status
 
-[Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Ellipse perimeters
+
+[Paper in English](papers/ellipses/en.pdf) · [中文论文](papers/ellipses/zh.pdf) · [Computations](docs/ellipses.md) · [Independent tests](verification/test_ellipses.py)
+
+The 17 modules below export 137 audited declarations. Each namespace is `ExactResults.` followed by the module name. The formal perimeter is the integral of Euclidean speed over a full turn. The area is the oriented integral of the parametrization. Equivalence to length by polygonal approximation and area by planar measure is outside this development.
+
+| Scope | Lean statements and hypotheses |
+|---|---|
+| Theorem 1.1, complete | [EllipseFamily](lean/ExactResults/EllipseFamily.lean) defines `familyQuadric` with the four actual lengths. `perimeter_family` assumes only real $p>q>0$. `perimeter_two_families` eliminates $\pi$ for any two admissible pairs. Neither uses a period hypothesis. |
+| Section 1, integral formulas | [EllipseAnalysis](lean/ExactResults/EllipseAnalysis.lean) proves both Landen formulas and the orbit recurrence. [EllipseGeometry](lean/ExactResults/EllipseGeometry.lean) proves the measurement formulas and `perimeter_example`. [EllipseLegendre](lean/ExactResults/EllipseLegendre.lean) proves Lemma 1.2 by iteration and an error bound, without evaluating the singular endpoint. |
+| Integer and self-complementary examples | [EllipseInteger](lean/ExactResults/EllipseInteger.lean) and [EllipseEight](lean/ExactResults/EllipseEight.lean) prove both numerical specializations and `perimeter_eight`, a homogeneous identity among the eight integrals. |
+| Section 2, analytic and algebraic components | [EllipseRelations](lean/ExactResults/EllipseRelations.lean) verifies the cubic, discriminant and elimination identities. [EllipseLattice](lean/ExactResults/EllipseLattice.lean) assumes a primitive of $-\wp$ off the given lattice and proves base point independence, uniqueness and additivity of its increments. `increment_half` also requires oddness and a half-point off the lattice. |
+| Circle and noncircle | [EllipseCircle](lean/ExactResults/EllipseCircle.lean) proves `circle_trdeg` for every positive real algebraic radius. `trdeg_classification` is conditional on `PeriodInput` in the noncircular case. [EllipseBridge](lean/ExactResults/EllipseBridge.lean) records the full period and quasi-period identities in `PeriodData`. One branch needs four independent entries. The other needs two independent entries and explicit CM character equations. |
+| Five-value and integer kernels | [EllipseCMKernel](lean/ExactResults/EllipseCMKernel.lean) proves the substitution lemma and primality. [EllipsePeriodKernel](lean/ExactResults/EllipsePeriodKernel.lean) identifies the actual kernels under the corresponding period inputs. [EllipseIntegralKernel](lean/ExactResults/EllipseIntegralKernel.lean) uses the four-entry input for the complementary triple and the first integer quartet's exact kernel. |
+| Sections 3 and 4, partial | [EllipseShape](lean/ExactResults/EllipseShape.lean) proves strict decrease of $E(k)K(k')$. [EllipseTransport](lean/ExactResults/EllipseTransport.lean) assumes the transport equations, and for the exceptional-shape bound also ratio independence at one reference modulus. [EllipseShear](lean/ExactResults/EllipseShear.lean) proves `shear_step_four` with one-step stability, a transcendental determinant and a nonzero step as inputs. |
+| Joint algebraic reductions | [EllipseAlgebra](lean/ExactResults/EllipseAlgebra.lean) proves recovery and independence lemmas. `product_independent` assumes joint independence of the coordinates, shared $p=yu-xv$ and nondegenerate rows. In the paper $p=\pi/2$, so the CM coefficient of $p/x$ must be doubled. The arbitrary-index implication uses finite restrictions. |
+
+The geometric comparison, isogeny transport, classical transcendence inputs, Hypothesis H, general projected ideal, exceptional-pair bounds, rational classification and oval results have no end-to-end Lean verification here. The axiom list does not display theorem parameters. Theorem 4.2 and the lower bound of eight in Section 6 are conditional in the paper itself.
 
 ## Roman domination on cylinders
 

@@ -2,7 +2,19 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-本项目收录圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+本项目收录椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## 八个椭圆的周长能否满足二次关系？
+
+[**椭圆周长的线性与二次关系**](papers/ellipses/zh.pdf) · [English paper](papers/ellipses/en.pdf) · [双语源稿](papers/ellipses/article.inc) · [参考文献](papers/ellipses/references.bib) · [Lean 证明](lean/ExactResults/EllipseFamily.lean) · [计算程序](docs/ellipses.md)
+
+取半轴依次为 $(4,1),(5,4),(5,3),(9,1)$ 的四个椭圆，记周长为 $A,B,C,D$。它们满足
+
+$$
+41AC-25BC+17BD-25AD=576\pi .
+$$
+
+再取一组就能消去 $\pi$。Lean 从整圈速度积分出发，证明了整个二参数族的等式。这八个例子的形状互异，由文中的有理轴比定理，八个周长在代数数域上线性无关。对于互不相似、有理轴比的非圆椭圆，八是产生多项式关系的最小个数，这一最小性和一般关系理想的完备性均以文中列明的联合周期下界为前提。
 
 ## 圆柱图的整数下界何时等于最小权重？
 

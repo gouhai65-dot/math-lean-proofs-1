@@ -2,7 +2,19 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-These bilingual preprints study Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+These bilingual preprints study ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## Can eight ellipse perimeters satisfy a quadratic relation?
+
+[**Linear and quadratic relations among ellipse perimeters**](papers/ellipses/en.pdf) · [中文论文](papers/ellipses/zh.pdf) · [Source](papers/ellipses/article.inc) · [Bibliography](papers/ellipses/references.bib) · [Lean](lean/ExactResults/EllipseFamily.lean) · [Calculators](docs/ellipses.md)
+
+Let $A,B,C,D$ be the perimeters of ellipses with semiaxes $(4,1),(5,4),(5,3),(9,1)$. Then
+
+$$
+41AC-25BC+17BD-25AD=576\pi .
+$$
+
+A second quartet eliminates $\pi$. Lean proves the identity for an entire two-parameter family from the speed integrals. The eight examples have different shapes, so their perimeters admit no linear relation over the algebraic numbers by the paper's rational-shape theorem. The full polynomial classification and the minimality of eight for distinct rational axis ratios of noncircles use an explicit joint period hypothesis.
 
 ## When does the integer lower bound on a cylinder give the exact answer?
 
@@ -111,6 +123,6 @@ The [reproduction guide](docs/reproduce.md) includes PDF compilation, offline in
 
 ## Evidence and citation
 
-Lean proves the larger signed exponent on powers of two and two sufficient sampling tests. The Flint–Hills results distinguish a formal proof for the classical powers from the written joint theorem. The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean also verifies the exceptional Pell families and their limiting errors, the phase minimum, its equality cases, specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
+Lean proves the two-parameter perimeter identity and the elimination of $\pi$ between any two quartets. Lean also proves the larger signed exponent on powers of two and two sufficient sampling tests. The Flint–Hills results distinguish a formal proof for the classical powers from the written joint theorem. The main projection and slicing theorems have written proofs using two published dimension theorems of Shmerkin. Lean also verifies the exceptional Pell families and their limiting errors, the phase minimum, its equality cases, specific counterexamples, the phase criterion's position minimum and the combinatorics of the return construction. For radial returns, Lean proves sequence estimates under explicit upper bounds. The full detection, escape and projection theorems have written proofs. Consult [FORMALIZATION.md](FORMALIZATION.md) for the precise boundary. No numerical experiment is used to prove absolute continuity.
 
 Arithmetic and Fractals is a project attribution. AI systems assisted in the mathematics, writing and verification. See [citation metadata](CITATION.cff), the [version history](CHANGELOG.md) and the [rights notice](NOTICE.md).
