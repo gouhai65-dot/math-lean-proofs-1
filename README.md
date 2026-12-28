@@ -2,7 +2,15 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-These bilingual preprints study ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+These bilingual preprints study palindromic Dirichlet series, ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## What can residues tell us about distant digits?
+
+[**Palindromic Dirichlet series and recovery of digit couplings**](papers/palindromes/en.pdf) · [中文论文](papers/palindromes/zh.pdf) · [Source](papers/palindromes/article.inc) · [Bibliography](papers/palindromes/references.bib) · [Lean](lean/ExactResults/Palindrome.lean) · [Examples and checks](docs/palindromes.md)
+
+For positive base-$b$ palindromes the poles on the line of real part $1/2-r$ have order $r+1$. When a fixed joint law couples opposite digits with uniform marginals, ordinary residues on $b-1$ lines recover that law. One line suffices for a permutation. If we instead swap two symbols at sparsely chosen mirror positions, the count changes by at most one at every threshold, yet a natural boundary appears.
+
+**Topic paused at v0.13.0.** The paper gives two continuation proofs. The formal development verifies selected finite and local steps.
 
 ## Why are eight ellipse perimeters needed?
 

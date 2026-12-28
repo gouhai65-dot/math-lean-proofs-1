@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.13.0 · 2026-12-28
+
+- Determine the poles of palindromic Dirichlet series by two proofs and derive the planar limiting zero density.
+- Recover a doubly stochastic digit table from ordinary residues with a sharp depth bound and identify the role of mixed cumulants.
+- Construct a sparse permutation rule with a natural boundary. Give rational special values, local measures and individual transcendence of the leading coefficients.
+- Add 14 audited Lean declarations and five exact tests. Record the pause of this research topic.
+
 ## 0.12.0 · 2026-12-28
 
 - Derive the seven-perimeter lower bound for distinct rational shapes from a named external theorem on modular derivatives. Identify all minimal dependent sets in that setting.

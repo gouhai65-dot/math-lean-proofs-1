@@ -118,3 +118,4 @@ public import ExactResults.EllipseSeven
 public import ExactResults.EllipseShape
 public import ExactResults.EllipseShear
 public import ExactResults.EllipseTransport
+public import ExactResults.Palindrome

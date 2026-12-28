@@ -1,5 +1,13 @@
 # Results and limits
 
+## Palindromic Dirichlet series and recovery of digit couplings
+
+[English paper](papers/palindromes/en.pdf) · [中文论文](papers/palindromes/zh.pdf) · [Model and limits](docs/palindromes.md)
+
+**Fixed pairs.** A doubly stochastic table describes the law of the right digit given the left. Theorem 1.1 recovers it from ordinary residues under a mean error condition, with optimal depth. Theorem 5.1 determines a progression of exact orders from the first nonzero diagonal mixed cumulant. A sparse position-dependent change in Theorem 6.1 gives a natural boundary even with a counting discrepancy at most one.
+
+**Palindromes.** For $L=\log b$, the poles are exactly $1/2-r+\pi i k/L$, $r\ge0$ integral and $k\in\mathbb Z$, of order $r+1$. The zeros scaled by $1/R$ and counted with mass $R^{-3}$ per multiplicity converge locally to planar density $L\max(0,-\Re z)/\pi$. Each highest Laurent coefficient is transcendental. Joint independence results in Section 8 use an external logarithm theorem. No claim is made on irrationality of the sum of reciprocals at a fixed base.
+
 ## Seven ellipse perimeters and modular derivatives
 
 [English paper](papers/seven/en.pdf) · [中文论文](papers/seven/zh.pdf) · [External statement and evidence](docs/seven.md)

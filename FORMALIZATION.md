@@ -1,14 +1,25 @@
 # Proof status
 
-[Seven perimeters](papers/seven/en.pdf) · [Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Palindromes](papers/palindromes/en.pdf) · [Seven perimeters](papers/seven/en.pdf) · [Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Palindromic Dirichlet series
+
+[Paper](papers/palindromes/en.pdf) · [中文论文](papers/palindromes/zh.pdf) · [Palindrome module](lean/ExactResults/Palindrome.lean) · [Finite checks](docs/palindromes.md)
+
+Version 0.13.0 adds 14 declarations, bringing the audit to 1,294.
+
+- **Finite recovery.** `endpoint_recovery` proves equality of the two real tables from equal margins and the endpoint equations in Section 4 at orders 1 through $b-1$. It includes the finite moment argument in `table_recovery`. The deduction of these equations from residue data is a written proof.
+- **Nonvanishing and order.** `leading_ne_zero` proves nonvanishing of the explicit expression for all bases and all indices. For an arbitrary meromorphic germ, `pole_order_of_limit` assumes the specified normalised limit and proves the order. The existence of the continuation and the limit are outside this module. `ContinuationTarget` is a proposition definition only.
+- **Centred moments.** `padded_quadratic` and `normalized_second_moment` evaluate recursive finite digit averages for every length, including zero. Equivalence to a digit-list implementation is outside this argument.
+- **Other results.** The cumulant classification, natural boundary, zero distribution, smoothing, special values and transcendence results are written proofs. The project does not require an upstream independence proof to build.
 
 ## Seven ellipse perimeters
 
 [Paper](papers/seven/en.pdf) · [中文论文](papers/seven/zh.pdf) · [Independent tests](verification/test_seven.py) · [Upstream evidence and limitations](docs/seven.md)
 
-This edition adds 16 declarations to the local audit, bringing it to 1,280. The following are distinct claims.
+Version 0.12.0 added 16 declarations to the local audit, bringing it to 1,280. The following are distinct claims.
 
 - **Complete local proof of Proposition 2.1.** [EllipseSeven](lean/ExactResults/EllipseSeven.lean) proves `measured_seven_field` and `measured_seven_iff` for the full speed integrals. The input consists of two positive scales, two positive complementary pairs in the base real subfield and the index of the omitted length. `measuredFour_parameters` identifies these with the parameter family. All four missing coefficients are proved nonzero using actual inequalities. No non-CM or independence hypothesis occurs in the equivalence.
 - **Algebraic deduction.** [EllipseModular](lean/ExactResults/EllipseModular.lean) proves `modular_projection`, `modular_to_periods`, `replace_common_period` and `modular_full_and_triples`. They keep the input independence tuple, the three value equations, the determinant equations and the appropriate row and quadratic data as explicit arguments. The coordinates use $u=2E$ and $v=2(K_c-E_c)$.

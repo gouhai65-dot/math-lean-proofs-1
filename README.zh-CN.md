@@ -2,7 +2,15 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-本项目收录椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+本项目收录回文数狄利克雷级数、椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## 从留数能看出远处两个数字怎样配对吗？
+
+[**回文数狄利克雷级数与数字配对律的恢复**](papers/palindromes/zh.pdf) · [English paper](papers/palindromes/en.pdf) · [双语源稿](papers/palindromes/article.inc) · [书目](papers/palindromes/references.bib) · [Lean](lean/ExactResults/Palindrome.lean) · [示例与核验](docs/palindromes.md)
+
+对正回文数，实部为 $1/2-r$ 的极点恰为 $r+1$ 阶。允许镜像数字按固定联合分布配对、两侧各自均匀时，只用 $b-1$ 条竖线上的普通留数就能恢复联合分布，置换只需一条。若在稀疏的位置交换两个数字，计数在每个阈值处变化至多一，级数却会出现自然边界。
+
+**本专题在 v0.13.0 暂停。** 论文给出两种延拓证明。Lean 覆盖若干有限步骤和局部结论。
 
 ## 为什么至少需要八个椭圆周长？
 

@@ -1319,3 +1319,17 @@ import ExactResults
 #print axioms ExactResults.EllipseTransport.SameDirection.ratios_from_reference
 #print axioms ExactResults.EllipseTransport.at_most_one_from_reference
 #print axioms ExactResults.EllipseTransport.at_most_one_measured_from_reference
+#print axioms ExactResults.Palindrome.separate
+#print axioms ExactResults.Palindrome.table_recovery
+#print axioms ExactResults.Palindrome.difference_kernel
+#print axioms ExactResults.Palindrome.coupling_recovery
+#print axioms ExactResults.Palindrome.endpoint_step
+#print axioms ExactResults.Palindrome.endpoint_recovery
+#print axioms ExactResults.Palindrome.shift_ne_zero
+#print axioms ExactResults.Palindrome.endpoint_ne_zero
+#print axioms ExactResults.Palindrome.leading_ne_zero
+#print axioms ExactResults.Palindrome.pole_order_of_limit
+#print axioms ExactResults.Palindrome.digit_quadratic
+#print axioms ExactResults.Palindrome.variance_step
+#print axioms ExactResults.Palindrome.padded_quadratic
+#print axioms ExactResults.Palindrome.normalized_second_moment

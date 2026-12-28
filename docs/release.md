@@ -1,7 +1,7 @@
-This edition adds *Seven ellipse perimeters and modular derivatives*. For noncircular ellipses with algebraic semiaxes and distinct rational axis ratios, every seven perimeters are algebraically independent over the algebraic numbers. The proof cites OpenAI's external `Combined.assembled` theorem. The paper and guide document its proof term, independent build records and the limits of the local audit.
+This edition adds *Palindromic Dirichlet series and recovery of digit couplings*. Two proofs give the exact pole orders. Ordinary residues recover a doubly stochastic digit table from an optimal number of vertical lines. Sparse changes of the mirror rule can create a natural boundary while changing the count by at most one.
 
-Independently of this citation, Lean proves that any seven lengths from two quartets recover the complete integral field. For functions along a common translation, the smallest identities involve eight entries with variable coefficients and twelve with constant algebraic coefficients.
+The new Lean module verifies the finite recovery argument, second moments and nonvanishing. The analytic continuation and the passage from residues to endpoint equations have written proofs. Joint transcendence degrees use a separate external input. Research on this topic is paused at this version.
 
-本版新增《七个椭圆周长与模函数导数》。通过引用上游模函数联合独立定理，推出有理轴比、代数半轴、互不相似的非圆椭圆至少需要八个周长才可能代数相关。新稿不另设 H。该点值下界依赖外部定理，本地未重放整个上游证明。任删一项的域恢复等价已直接对积分完成 Lean 验证。平移族的八项与十二项门槛有独立的书面证明。
+本版新增《回文数狄利克雷级数与数字配对律的恢复》。两种证明确定全部极点的阶数。普通留数可在最优列数内恢复双随机数字表。稀疏交换可以使计数至多相差一，同时产生自然边界。Lean 新增十四项声明，完整解析论证为书面证明。本专题在此版暂停。
 
-The archive contains twelve bilingual preprints, sources, a pinned Lean project and verification programs. The papers disclose AI assistance and have no external peer review. Check the 24 PDFs and the source ZIP against SHA256SUMS.txt.
+The archive contains thirteen bilingual preprints, sources, a pinned Lean project and verification programs. The papers disclose AI assistance and have no external peer review. Check the 26 PDFs and source ZIP against SHA256SUMS.txt.
