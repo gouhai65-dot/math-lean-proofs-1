@@ -4,6 +4,14 @@
 
 These bilingual preprints study ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
 
+## Why are eight ellipse perimeters needed?
+
+[**Seven ellipse perimeters and modular derivatives**](papers/seven/en.pdf) · [中文论文](papers/seven/zh.pdf) · [Source](papers/seven/article.inc) · [Bibliography](papers/seven/references.bib) · [Recovery proof](lean/ExactResults/EllipseSeven.lean) · [External theorem and checks](docs/seven.md)
+
+For noncircular ellipses with positive algebraic semiaxes and distinct rational axis ratios, every seven perimeters are algebraically independent over the algebraic numbers. The smallest dependent families consist of two complete quartets. The argument uses OpenAI's external `Combined.assembled` theorem about the modular invariant and its first two derivatives. It does not require a separate joint period hypothesis. The paper records what the independent builds checked and which steps remain outside this repository's Lean project.
+
+Without using that theorem, Lean proves that any seven of the eight lengths in two quartets recover all eight complete elliptic integrals. Along a common translation the smallest identities involve eight lengths over the rational function field and twelve over the constant field of algebraic numbers.
+
 ## Can eight ellipse perimeters satisfy a quadratic relation?
 
 [**Linear and quadratic relations among ellipse perimeters**](papers/ellipses/en.pdf) · [中文论文](papers/ellipses/zh.pdf) · [Source](papers/ellipses/article.inc) · [Bibliography](papers/ellipses/references.bib) · [Lean](lean/ExactResults/EllipseFamily.lean) · [Calculators](docs/ellipses.md)
@@ -14,7 +22,7 @@ $$
 41AC-25BC+17BD-25AD=576\pi .
 $$
 
-A second quartet eliminates $\pi$. Lean proves the identity for an entire two-parameter family from the speed integrals. The eight examples have different shapes, so their perimeters admit no linear relation over the algebraic numbers by the paper's rational-shape theorem. The full polynomial classification and the minimality of eight for distinct rational axis ratios of noncircles use an explicit joint period hypothesis.
+A second quartet eliminates $\pi$. Lean proves the identity for an entire two-parameter family from the speed integrals. The eight examples have different shapes, so their perimeters admit no linear relation over the algebraic numbers by the paper's rational-shape theorem. The first paper states a joint period hypothesis for its general polynomial classification. The new paper above handles minimality for rational shapes separately.
 
 ## When does the integer lower bound on a cylinder give the exact answer?
 

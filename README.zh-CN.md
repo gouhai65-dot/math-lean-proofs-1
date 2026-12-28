@@ -4,6 +4,14 @@
 
 本项目收录椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
 
+## 为什么至少需要八个椭圆周长？
+
+[**七个椭圆周长与模函数导数**](papers/seven/zh.pdf) · [English paper](papers/seven/en.pdf) · [双语源稿](papers/seven/article.inc) · [书目](papers/seven/references.bib) · [恢复定理](lean/ExactResults/EllipseSeven.lean) · [外部定理与核查](docs/seven.md)
+
+设半轴为正实代数数，短长轴比有理、互异且小于一。任意七个这样的周长在代数数域上代数无关。极小相关族恰为两个完整四元类的并。证明引用 OpenAI 关于模不变量和前两阶导数的外部定理 `Combined.assembled`，无须另设联合周期下界。文中说明两份外部构建记录的范围和本地形式化的边界。
+
+不依赖该外部定理，Lean 证明了两组八个周长任删一项仍能恢复全部八个完全积分。对于共同平移的函数族，系数允许依赖参数时最少需八项，固定为代数数时最少需十二项。
+
 ## 八个椭圆的周长能否满足二次关系？
 
 [**椭圆周长的线性与二次关系**](papers/ellipses/zh.pdf) · [English paper](papers/ellipses/en.pdf) · [双语源稿](papers/ellipses/article.inc) · [参考文献](papers/ellipses/references.bib) · [Lean 证明](lean/ExactResults/EllipseFamily.lean) · [计算程序](docs/ellipses.md)
@@ -14,7 +22,7 @@ $$
 41AC-25BC+17BD-25AD=576\pi .
 $$
 
-再取一组就能消去 $\pi$。Lean 从整圈速度积分出发，证明了整个二参数族的等式。这八个例子的形状互异，由文中的有理轴比定理，八个周长在代数数域上线性无关。对于互不相似、有理轴比的非圆椭圆，八是产生多项式关系的最小个数，这一最小性和一般关系理想的完备性均以文中列明的联合周期下界为前提。
+再取一组就能消去 $\pi$。Lean 从整圈速度积分出发，证明了整个二参数族的等式。这八个例子的形状互异，由文中的有理轴比定理，八个周长在代数数域上线性无关。前稿把一般多项式分类表述为联合周期下界的推论。上方的新稿单独处理有理形状的最小性。
 
 ## 圆柱图的整数下界何时等于最小权重？
 

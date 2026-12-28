@@ -3,7 +3,7 @@
 These instructions start at the root of an anonymous clone. Python 3.11 or later is required. The commands below use a POSIX shell. In PowerShell use `python` for the interpreter and `.venv/Scripts/python.exe` for the virtual environment.
 
 ```sh
-git clone --branch v0.11.0 https://github.com/gouhai65-dot/math-lean-proofs-1.git
+git clone --branch v0.12.0 https://github.com/gouhai65-dot/math-lean-proofs-1.git
 cd math-lean-proofs-1
 python3 -B scripts/check.py
 python3 -B scripts/generate_tents.py --check
@@ -23,6 +23,10 @@ python3 -B -m unittest discover -s verification -v
 The manifest covers every tracked file except itself. It detects accidental changes. A checksum supplied with the files is not a signature. Compare against a trusted Git commit or tag before running code. For the source archive run `python3 -B scripts/check.py --no-git`. In an archive, a path is verified against the content manifest but there is no Git index to compare with.
 
 The [tent certificate guide](tents.md) explains the independent root, subdivision and return-walk checks. The verifier does not import the generator. The [arc certificate guide](arcs.md) explains the endpoint, dual price and exhaustive checks. The [Flint–Hills guide](flint.md) describes the continued fraction, exact quadratic arithmetic and independent rational intervals. The [two ratio bounds](ratio.md) use three root brackets, and [five sign patterns](signs.md) have a separate [Chinese proof](signs.zh-CN.md). The test discovery step runs both generators and both independent checkers for these new data sets, including in CI. All generators, verifiers and tests run offline.
+
+## Seven perimeters
+
+Run `python3 -B -m unittest discover -s verification -p 'test_seven.py' -v` for the four new tests. See the [external evidence guide](seven.md) for the optional offline comparison against the original Lean sources and two independent build records.
 
 ## Ellipse checks
 
@@ -53,7 +57,7 @@ The [formalization table](../FORMALIZATION.md) describes what a successful audit
 
 ## Typesetting and PDF audit
 
-Use the English and Chinese entry points for [ellipses](../papers/ellipses), [cylinders](../papers/cylinders), [signed growth](../papers/directions), [Flint–Hills series](../papers/flint), [projections](../papers/projections), [translated sums](../papers/tents), [radial returns](../papers/radial), [moving semicircles](../papers/arcs), [prescribed exponents](../papers/exponents), [three rotating phases](../papers/sector) and [moving quadratic targets](../papers/quadratic). Each pair of `en.tex` and `zh.tex` files reads one bilingual source. A language switch selects the corresponding prose around common mathematical expressions. Bibliographic entries are typeset in that source. Each paper also has a BibTeX database. The compilation script stages the shared layout and the chosen files in a fresh temporary directory. Direct compilation from the article directory alone lacks these staged inputs.
+Use the English and Chinese entry points for [seven perimeters](../papers/seven), [ellipses](../papers/ellipses), [cylinders](../papers/cylinders), [signed growth](../papers/directions), [Flint–Hills series](../papers/flint), [projections](../papers/projections), [translated sums](../papers/tents), [radial returns](../papers/radial), [moving semicircles](../papers/arcs), [prescribed exponents](../papers/exponents), [three rotating phases](../papers/sector) and [moving quadratic targets](../papers/quadratic). Each pair of `en.tex` and `zh.tex` files reads one bilingual source. A language switch selects the corresponding prose around common mathematical expressions. Bibliographic entries are typeset in that source. Each paper also has a BibTeX database. The compilation script stages the shared layout and the chosen files in a fresh temporary directory. Direct compilation from the article directory alone lacks these staged inputs.
 
 For Debian or Ubuntu install the TeX packages below. Create the environment in `build` or another ignored directory. Each paper is compiled in both languages. XeLaTeX runs three times with shell escape disabled.
 
@@ -75,7 +79,7 @@ Different engines and TeX releases may produce different bytes, page breaks and 
 ## Version archives
 
 ```sh
-python3 -B scripts/package.py --version v0.11.0
+python3 -B scripts/package.py --version v0.12.0
 ```
 
 The output directory must be empty. The package command uses the manifest, verifies the archive members by reading them back and creates a SHA-256 list for the named PDFs and source ZIP. Zip entries use a fixed timestamp, fixed Unix permissions and the stored method so that different compression libraries do not change the bytes. Auxiliary files and third-party checkouts are excluded.

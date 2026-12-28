@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.0 · 2026-12-28
+
+- Derive the seven-perimeter lower bound for distinct rational shapes from a named external theorem on modular derivatives. Identify all minimal dependent sets in that setting.
+- Prove in Lean that deleting any one length from two quartets preserves the full integral field. Give the analytic input to the formal algebraic deduction explicitly.
+- Prove thresholds of eight and twelve for translated functions with variable and constant coefficients, respectively, without using special-value independence.
+- Add four tests and an optional comparison of the fixed sources and two public build records.
+
 ## 0.11.0 · 2026-12-28
 
 - Prove a two-parameter quadratic identity for four ellipse perimeters and eliminate the common factor of π between any two quartets.

@@ -1,0 +1,149 @@
+{
+  "comment_occurrences": [
+    [
+      "OAI.NumberTheory.Transcendence.Curves.RCost.Bridges",
+      17
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Deep.Relative.Aura",
+      193
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Exponential.CM.Values",
+      257
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Exponential.Fields.EPBasic",
+      18
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Exponential.Peak.Paired",
+      90
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Deligne.Comparison",
+      20
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Geo.QC.Comparison",
+      16
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Geo.QC.Comparison",
+      18
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Geo.RET.Branch",
+      197
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Resolution.Contact",
+      13
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.MixedTate.AV.LineChow",
+      12
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.MixedTate.Actor.Reflection",
+      14
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.MixedTate.Elliptic.Weighted",
+      10
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.MixedTate.KTheory.ConstructionRealize",
+      343
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.MixedTate.KTheory.RingsTransfer",
+      219
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Modularity.Aut.JLQuatTube",
+      392
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Modularity.CNL.Coproduct",
+      10
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Modularity.Classicality.DetectionNorm",
+      156
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Modularity.Volume.GrowthSpec",
+      49
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.MumfordTate.B.PacketLift",
+      13
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.MumfordTate.L.Engine",
+      340
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.MumfordTate.Realization.WeightReduction",
+      12
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Schanuel.Calibration.Existence",
+      11
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Schanuel.GridAction.Displacements",
+      9
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Schanuel.Microstates.Tightness",
+      9
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Schanuel.ModeTests.Sectors",
+      36
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Schanuel.PathTransport.Twists",
+      11
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Schanuel.PhaseTest.Bounds",
+      12
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Tensor.Price.Width",
+      14
+    ]
+  ],
+  "evidence_sha256": {
+    "FreshAll.lean": "5b8aaf542652fe8fadb6fefff64040d0faa4dd335cca6184c7c86465e251f717",
+    "axioms.log": "1d609286628fc255f5a85c94a9e0b7725d8c6e02a2769a8b42b5c84b0ed2ede7",
+    "build.log": "22da24debdc1d76dc4cbab80932c51d1ddf3eaaf23dad6383bb928f4529cfa55",
+    "built-blobs.txt": "536961ef6bc2b40082cecc310bc8deb5ac7f6f1870ddaf6f2c891a60a52de4c2",
+    "fresh-lean4lean.log": "1305785fda03d73d6e04bf023fa2436ba57906a2882fb5f70e84a9020f4073c0",
+    "modules.txt": "1b2490c88109e0bf40f0b903493f4859f4783bfa7f769084292470d180387eba",
+    "oai-oleans.sha256": "b07c69bf141edc023bd47482b261a399d4c1c348538a379f9d95e8f255264260",
+    "scan.txt": "9f51bc2a4986b6655016e3f4d158ac2ecbafd6ad82f5c918a04ceaa47b4b05e5"
+  },
+  "independent_build": "173cc6dcbe62c13e4202412795857f39599769fc",
+  "joint_periods_import_closure": 4806,
+  "joint_periods_recorded_olean": "90d2b94e21ec2182db0daaa17ade09c1e907a09ac83e2bed47581eb9ea4ca28c",
+  "mit": "https://math.mit.edu/~drew/schanuel/logs/",
+  "mit_modules": 5993,
+  "openai_math": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "reported_replay_declarations": 1060487,
+  "scope": "Static source and log comparison only. No local upstream kernel replay or targeted axiom check.",
+  "second_modules": 5984,
+  "selected_blobs": {
+    "OAI.NumberTheory.Transcendence.Basic": "6afae6acbc0a372154a184641f64b5c116980cfa",
+    "OAI.NumberTheory.Transcendence.MixedTate.Elliptic.Capstone": "9b229a9c5c759da6e44a1eb88cc2796f39f0595e",
+    "OAI.NumberTheory.Transcendence.MixedTate.Elliptic.CombinedSpec": "ad174294babc4a237165c6641e73f3c4dcf47d40",
+    "OAI.NumberTheory.Transcendence.MixedTate.Elliptic.Independence": "b23c26e849a37948089bc25a0061f77f034aeafd",
+    "OAI.NumberTheory.Transcendence.MixedTate.Elliptic.J": "1ff773a41b1366e17e385aed25a1d1c447203dae",
+    "OAI.NumberTheory.Transcendence.Proofs.JointPeriods": "723a7bec37a85ffd63b1d95b9ae62a80581d2da6",
+    "OAI.NumberTheory.Transcendence.Proofs.MixedTateExponentials": "7c3a0590e83a29b105e80248b82805a28b740f2c"
+  },
+  "sources_sha256": "f2eabf6a9113efc84b55d4713460ab23580bc142884ba06b6fa7da569335be1a"
+}

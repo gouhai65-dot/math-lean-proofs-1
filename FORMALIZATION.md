@@ -1,8 +1,18 @@
 # Proof status
 
-[Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Seven perimeters](papers/seven/en.pdf) · [Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Seven ellipse perimeters
+
+[Paper](papers/seven/en.pdf) · [中文论文](papers/seven/zh.pdf) · [Independent tests](verification/test_seven.py) · [Upstream evidence and limitations](docs/seven.md)
+
+This edition adds 16 declarations to the local audit, bringing it to 1,280. The following are distinct claims.
+
+- **Complete local proof of Proposition 2.1.** [EllipseSeven](lean/ExactResults/EllipseSeven.lean) proves `measured_seven_field` and `measured_seven_iff` for the full speed integrals. The input consists of two positive scales, two positive complementary pairs in the base real subfield and the index of the omitted length. `measuredFour_parameters` identifies these with the parameter family. All four missing coefficients are proved nonzero using actual inequalities. No non-CM or independence hypothesis occurs in the equivalence.
+- **Algebraic deduction.** [EllipseModular](lean/ExactResults/EllipseModular.lean) proves `modular_projection`, `modular_to_periods`, `replace_common_period` and `modular_full_and_triples`. They keep the input independence tuple, the three value equations, the determinant equations and the appropriate row and quadratic data as explicit arguments. The coordinates use $u=2E$ and $v=2(K_c-E_c)$.
+- **Written and external steps.** Theorem 1.1 cites the upstream mathematical theorem. Its analytic application, the rational isogeny classification, the construction and restriction of the measured blocks, the field-extension degree and Section 4 on translated functions are written proofs. The local project does not import the upstream library. No targeted upstream axiom audit or end-to-end Lean proof of Theorem 1.1 is claimed.
 
 ## Ellipse perimeters
 

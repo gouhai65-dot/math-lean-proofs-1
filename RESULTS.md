@@ -1,5 +1,13 @@
 # Results and limits
 
+## Seven ellipse perimeters and modular derivatives
+
+[English paper](papers/seven/en.pdf) · [中文论文](papers/seven/zh.pdf) · [External statement and evidence](docs/seven.md)
+
+**Fixed values.** For $n$ noncircles with distinct rational ratios and algebraic semiaxes, let $f$ count complete quartets. The transcendence degree of their perimeters is $n-\max(0,f-1)$ over the algebraic numbers, even after adjoining logarithms of primes and odd zeta values from $\zeta(3)$ on. In particular every inclusion-minimal dependent set has eight members. This uses the external analytic result `Combined.assembled`. Its proof term has no conjectural period input. We have checked the source statement and build records without a local upstream replay. This deduction concerns non-CM curves. The older mixed-product discussion below keeps H explicit.
+
+**Independent of that input.** On any two quartets, the field of any seven lengths is the entire integral field over a real subfield containing their parameters. For translated quartets $p_j=t+c_j,q=1$ with distinct nonnegative integral shifts, the same degree formula holds over $\overline{\mathbb Q}(t)$ and becomes $n-\max(0,f-2)$ over $\overline{\mathbb Q}$. A fixed nonzero polynomial in at most seven lengths with algebraic polynomial coefficients in $t$ can vanish at only finitely many integer translates. The exceptional set depends on the polynomial.
+
 ## Linear and quadratic relations among ellipse perimeters
 
 [English paper](papers/ellipses/en.pdf) · [中文论文](papers/ellipses/zh.pdf) · [Proof guide](FORMALIZATION.md) · [Two-parameter identity](lean/ExactResults/EllipseFamily.lean) · [Exact calculators](docs/ellipses.md)

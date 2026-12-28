@@ -111,8 +111,10 @@ public import ExactResults.EllipseInteger
 public import ExactResults.EllipseIntegralKernel
 public import ExactResults.EllipseLattice
 public import ExactResults.EllipseLegendre
+public import ExactResults.EllipseModular
 public import ExactResults.EllipsePeriodKernel
 public import ExactResults.EllipseRelations
+public import ExactResults.EllipseSeven
 public import ExactResults.EllipseShape
 public import ExactResults.EllipseShear
 public import ExactResults.EllipseTransport

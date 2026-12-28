@@ -1,7 +1,7 @@
-This edition adds *Linear and quadratic relations among ellipse perimeters*. Four ellipses with semiaxes $(4,1),(5,4),(5,3),(9,1)$ have perimeters satisfying $41AC-25BC+17BD-25AD=576\pi$. A second quartet eliminates $\pi$. Lean proves both a general two-parameter identity and its elimination from actual speed integrals.
+This edition adds *Seven ellipse perimeters and modular derivatives*. For noncircular ellipses with algebraic semiaxes and distinct rational axis ratios, every seven perimeters are algebraically independent over the algebraic numbers. The proof cites OpenAI's external `Combined.assembled` theorem. The paper and guide document its proof term, independent build records and the limits of the local audit.
 
-The paper determines all linear relations for algebraic semiaxes. Under the joint period bound H it computes the full polynomial ideal. In particular the eight-shape example is unconditional, while its minimality among noncircular rational shapes uses H. The proof guide lists the hypotheses of the 137 additional audited Lean statements.
+Independently of this citation, Lean proves that any seven lengths from two quartets recover the complete integral field. For functions along a common translation, the smallest identities involve eight entries with variable coefficients and twelve with constant algebraic coefficients.
 
-本版新增《椭圆周长的线性与二次关系》。四个椭圆周长的二参数公式和两组消去 $\pi$ 后的等式已经 Lean 验证。互不相似、有理轴比的非圆椭圆周长线性无关。完整多项式分类和八个形状的最小性保留联合周期下界假设。附有理半轴与有理平方轴比的计算程序及独立区间检验。
+本版新增《七个椭圆周长与模函数导数》。通过引用上游模函数联合独立定理，推出有理轴比、代数半轴、互不相似的非圆椭圆至少需要八个周长才可能代数相关。新稿不另设 H。该点值下界依赖外部定理，本地未重放整个上游证明。任删一项的域恢复等价已直接对积分完成 Lean 验证。平移族的八项与十二项门槛有独立的书面证明。
 
-The archive contains eleven preprints in English and Chinese, LaTeX sources, the pinned Lean project and verification programs. The papers disclose AI assistance and have no external peer review. Check the 22 PDFs and the source ZIP against SHA256SUMS.txt. Reproduction instructions, proof coverage and the rights notice are included.
+The archive contains twelve bilingual preprints, sources, a pinned Lean project and verification programs. The papers disclose AI assistance and have no external peer review. Check the 24 PDFs and the source ZIP against SHA256SUMS.txt.

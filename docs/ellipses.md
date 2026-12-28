@@ -4,6 +4,8 @@
 
 These programs use Python 3.11 or later, with assertions enabled. No additional packages are needed. Run from the repository root. Enter integers or fractions for exact input.
 
+The [follow-up paper](../papers/seven/en.pdf) supplies the rational-shape minimum using a cited external analytic theorem. The output key `conditional_on_H` below remains unchanged for compatibility with the earlier calculators and their larger input domain.
+
 ## Two conventions
 
 For rational semiaxes supply `a,b` to the [perimeter calculator](../scripts/ellipses/rational_ideal.py). It sorts each pair and retains the order of the ellipses. For the more general [squared-ratio calculator](../scripts/ellipses/square_ideal.py) supply `a,m` where $a$ is the larger semiaxis and $m=(b/a)^2$. Here $m$ is the square of the axis ratio. The elliptic integral parameter $k^2$ then equals $1-m$.
