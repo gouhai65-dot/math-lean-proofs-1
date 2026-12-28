@@ -5,14 +5,14 @@
 - Prove a finiteness criterion on complex curves from the phase polar parts. Classify simultaneous projective hits in the two-block commensurable case.
 - Prove sharp cubic separation for rational affine comparisons. Exclude consecutive integer phase ratios for two adjacent orders, count pairs at algebraic slopes and compute transcendence degrees of Riccati values at algebraic arguments.
 - Separate the numerical Bessel conjecture from the unconditional results.
-- Add 48 audited Lean declarations and eight exact tests. Pause the Riccati topic at this edition.
+- Add 48 audited Lean declarations and eight exact tests.
 
 ## 0.13.0 · 2026-12-28
 
 - Determine the poles of palindromic Dirichlet series by two proofs and derive the planar limiting zero density.
 - Recover a doubly stochastic digit table from ordinary residues with a sharp depth bound and identify the role of mixed cumulants.
 - Construct a sparse permutation rule with a natural boundary. Give rational special values, local measures and individual transcendence of the leading coefficients.
-- Add 14 audited Lean declarations and five exact tests. Record the pause of this research topic.
+- Add 14 audited Lean declarations and five exact tests.
 
 ## 0.12.0 · 2026-12-28
 

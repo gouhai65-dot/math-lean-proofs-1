@@ -6,21 +6,21 @@
 
 ## 一个正零点能否恰好是某个正极点的 $\sqrt2$ 倍？
 
-[**单项式 Riccati 方程的特殊点与贝塞尔零点之比**](papers/bessel/zh.pdf) · [English paper](papers/bessel/en.pdf) · [双语源稿](papers/bessel/article.inc) · [书目](papers/bessel/references.bib) · [定理与复验](docs/bessel.md)
+[**单项式 Riccati 方程的特殊点与贝塞尔零点之比**](papers/bessel/zh.pdf) · [English paper](papers/bessel/en.pdf) · [双语源稿](papers/bessel/article.inc) · [书目](papers/bessel/references.bib) · [相位比的 Lean 证明](lean/ExactResults/BesselLattice.lean) · [定理与复验](docs/bessel.md)
 
 对 $f'=x^2+f^2$、$f(0)=0$，答案是否定的。更一般地，设 $d\ge3$ 为整数，取 $f'=x^{d-2}+f^2$ 同一零初值解的任意两个正零点或正极点 $u,v$，则对每个正整数 $q$ 都有 $q^2v^d\ne(q+1)^2u^d$。每个固定的正有理比 $v^d/u^d\ne1$ 至多出现有限次。
 
-在复代数曲线上，论文用相位主部的有理秩判定一类同时相交的有限性，并计算代数横坐标处函数值的超越次数。一般特殊横坐标的代数无关性仍以数值贝塞尔猜想为前提。
+论文用相位主部的有理秩给出复代数曲线上的有限性判据，并计算代数横坐标处函数值的超越次数。固定 $d$，若第 9 节的贝塞尔数值猜想成立，则一组有限的特殊横坐标代数无关，当且仅当它们的 $d$ 次幂两两不同。
 
-**本专题在 v0.14.0 暂停。** 四个 [Lean 模块](FORMALIZATION.md) 新增 48 项声明，[八项精确测试](verification/test_bessel.py)包括八个正根的有理区间核验。
+[四个 Lean 模块](FORMALIZATION.md#monomial-riccati-equations-and-bessel-zeros)中的相位比证明以根的位置界和相位误差估计等为前提。[八项精确测试](verification/test_bessel.py)包括八个正根的有理区间核验。
 
 ## 从留数能看出远处两个数字怎样配对吗？
 
 [**回文数狄利克雷级数与数字配对律的恢复**](papers/palindromes/zh.pdf) · [English paper](papers/palindromes/en.pdf) · [双语源稿](papers/palindromes/article.inc) · [书目](papers/palindromes/references.bib) · [Lean](lean/ExactResults/Palindrome.lean) · [示例与核验](docs/palindromes.md)
 
-对正回文数，实部为 $1/2-r$ 的极点恰为 $r+1$ 阶。允许镜像数字按固定联合分布配对、两侧各自均匀时，只用 $b-1$ 条竖线上的普通留数就能恢复联合分布，置换只需一条。若在稀疏的位置交换两个数字，计数在每个阈值处变化至多一，级数却会出现自然边界。
+设进制 $b\ge2$ 为整数。正回文数的狄利克雷级数恰在 $1/2-r+\pi i k/\log b$ 处有 $r+1$ 阶极点，其中 $r\ge0$ 和 $k$ 均为整数。从外向内给镜像数字对编号，把左侧数字复制到右侧，只在第 $2,4,8,\ldots$ 对复制时把零写成一、一写成零。这样一改，每个阈值处的计数最多相差一，直线 $\Re s=-1/2$ 却成了自然边界。
 
-**本专题在 v0.13.0 暂停。** 论文给出两种延拓证明。Lean 覆盖若干有限步骤和局部结论。
+若各镜像对独立地按同一联合分布抽取，两侧边缘分布均匀，落单的中心位独立均匀，则 $\Re s=1/2-q$ 上的普通留数在 $q=1,\ldots,b-1$ 时足以恢复联合分布。若右侧数字由左侧数字经置换得到，只需第一条线。Lean 验证了从端点方程恢复配对表、二阶矩公式以及在给定首项极限下确定极点阶数的步骤。论文给出两种延拓证明。
 
 ## 为什么至少需要八个椭圆周长？
 

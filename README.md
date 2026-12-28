@@ -6,21 +6,21 @@ These bilingual preprints study Riccati equations and Bessel zeros, palindromic 
 
 ## Can a positive zero be $\sqrt2$ times a positive pole?
 
-[**Special points of monomial Riccati equations and ratios of Bessel zeros**](papers/bessel/en.pdf) · [中文论文](papers/bessel/zh.pdf) · [Source](papers/bessel/article.inc) · [Bibliography](papers/bessel/references.bib) · [Guide and checks](docs/bessel.md)
+[**Special points of monomial Riccati equations and ratios of Bessel zeros**](papers/bessel/en.pdf) · [中文论文](papers/bessel/zh.pdf) · [Source](papers/bessel/article.inc) · [Bibliography](papers/bessel/references.bib) · [Phase ratios in Lean](lean/ExactResults/BesselLattice.lean) · [Guide and checks](docs/bessel.md)
 
 For $f'=x^2+f^2$ with $f(0)=0$ the answer is no. For every integer $d\ge3$, let $u,v$ be positive zeros or poles of the solution of $f'=x^{d-2}+f^2$ with this initial value. Then $q^2v^d\ne(q+1)^2u^d$ for every integer $q\ge1$. Each fixed positive rational ratio $v^d/u^d\ne1$ occurs only finitely often.
 
-On a complex algebraic curve, the paper relates finiteness to the rational rank of the polar parts of the phases. It also determines the transcendence degree of values at algebraic arguments. Independence of arbitrary special arguments remains conditional on a numerical Bessel conjecture.
+On complex algebraic curves, the polar parts of the phases give a rank criterion for finiteness. The paper also determines the transcendence degree of values at algebraic arguments. For fixed $d$, the Bessel conjecture in Section 9 implies that a finite family of special arguments is algebraically independent exactly when their $d$th powers are distinct.
 
-**Topic paused at v0.14.0.** Four [Lean modules](FORMALIZATION.md) check 48 declarations. The [eight exact tests](verification/test_bessel.py) include rational brackets for eight positive roots.
+The [four Lean modules](FORMALIZATION.md#monomial-riccati-equations-and-bessel-zeros) include a proof of the phase exclusion from explicit bounds on the roots and phase errors. The [eight exact tests](verification/test_bessel.py) include rational brackets for eight positive roots.
 
 ## What can residues tell us about distant digits?
 
 [**Palindromic Dirichlet series and recovery of digit couplings**](papers/palindromes/en.pdf) · [中文论文](papers/palindromes/zh.pdf) · [Source](papers/palindromes/article.inc) · [Bibliography](papers/palindromes/references.bib) · [Lean](lean/ExactResults/Palindrome.lean) · [Examples and checks](docs/palindromes.md)
 
-For positive base-$b$ palindromes the poles on the line of real part $1/2-r$ have order $r+1$. When a fixed joint law couples opposite digits with uniform marginals, ordinary residues on $b-1$ lines recover that law. One line suffices for a permutation. If we instead swap two symbols at sparsely chosen mirror positions, the count changes by at most one at every threshold, yet a natural boundary appears.
+For any integer base $b\ge2$, the Dirichlet series of positive palindromes has poles exactly at $1/2-r+\pi i k/\log b$ for $r=0,1,2,\ldots$ and $k\in\mathbb Z$. Each has order $r+1$. Now copy each left digit to the right, interchanging zero and one only in pairs $2,4,8,\ldots$ counted from the outside. The count changes by at most one at every threshold, yet $\Re s=-1/2$ becomes a natural boundary.
 
-**Topic paused at v0.13.0.** The paper gives two continuation proofs. The formal development verifies selected finite and local steps.
+To study dependence between digits, draw mirror pairs independently from a common law with uniform marginals and draw any centre digit independently and uniformly. Ordinary residues on the lines $\Re s=1/2-q$ for $q=1,\ldots,b-1$ determine the law. The first line suffices when a permutation sends the left digit to the right digit. Lean checks the recovery from endpoint equations, second moments and the local pole order given the leading limit. The paper gives two proofs of continuation.
 
 ## Why are eight ellipse perimeters needed?
 
