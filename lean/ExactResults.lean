@@ -119,3 +119,7 @@ public import ExactResults.EllipseShape
 public import ExactResults.EllipseShear
 public import ExactResults.EllipseTransport
 public import ExactResults.Palindrome
+public import ExactResults.BesselLattice
+public import ExactResults.BesselODE
+public import ExactResults.BesselPhase
+public import ExactResults.BesselRank

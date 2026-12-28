@@ -2,7 +2,17 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-本项目收录回文数狄利克雷级数、椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+本项目收录 Riccati 方程与贝塞尔零点、回文数狄利克雷级数、椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## 一个正零点能否恰好是某个正极点的 $\sqrt2$ 倍？
+
+[**单项式 Riccati 方程的特殊点与贝塞尔零点之比**](papers/bessel/zh.pdf) · [English paper](papers/bessel/en.pdf) · [双语源稿](papers/bessel/article.inc) · [书目](papers/bessel/references.bib) · [定理与复验](docs/bessel.md)
+
+对 $f'=x^2+f^2$、$f(0)=0$，答案是否定的。更一般地，设 $d\ge3$ 为整数，取 $f'=x^{d-2}+f^2$ 同一零初值解的任意两个正零点或正极点 $u,v$，则对每个正整数 $q$ 都有 $q^2v^d\ne(q+1)^2u^d$。每个固定的正有理比 $v^d/u^d\ne1$ 至多出现有限次。
+
+在复代数曲线上，论文用相位主部的有理秩判定一类同时相交的有限性，并计算代数横坐标处函数值的超越次数。一般特殊横坐标的代数无关性仍以数值贝塞尔猜想为前提。
+
+**本专题在 v0.14.0 暂停。** 四个 [Lean 模块](FORMALIZATION.md) 新增 48 项声明，[八项精确测试](verification/test_bessel.py)包括八个正根的有理区间核验。
 
 ## 从留数能看出远处两个数字怎样配对吗？
 

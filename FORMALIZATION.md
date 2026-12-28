@@ -1,14 +1,29 @@
 # Proof status
 
-[Palindromes](papers/palindromes/en.pdf) · [Seven perimeters](papers/seven/en.pdf) · [Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Riccati and Bessel](papers/bessel/en.pdf) · [Palindromes](papers/palindromes/en.pdf) · [Seven perimeters](papers/seven/en.pdf) · [Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Monomial Riccati equations and Bessel zeros
+
+[Paper](papers/bessel/en.pdf) · [中文论文](papers/bessel/zh.pdf) · [Guide](docs/bessel.md) · [Tests](verification/test_bessel.py)
+
+Version 0.14.0 adds 48 declarations, bringing the audit to 1,342.
+
+| Module | Lean statement and inputs |
+| --- | --- |
+| [BesselODE](lean/ExactResults/BesselODE.lean) | Twenty declarations about complex solutions of the first-order system. They include the logarithmic derivative, constant Wronskian, pole limit, transfer, rotation and cross-ratio. The normalized existence and uniqueness result starts with a fundamental frame. |
+| [BesselRank](lean/ExactResults/BesselRank.lean) | Eleven declarations. `rank_obstruction` proves the field inequality $3r+\ell\le s+m$ for character rescaling under the explicit independence and parameter hypotheses. `simultaneous_rank` handles adapted triangular blocks. `numerical_transfer` and `independent_abscissae` use an independent tuple of the required size algebraic over the observations. |
+| [BesselLattice](lean/ExactResults/BesselLattice.lean) | Eleven declarations. `consecutive_excluded` handles both orders and both mixed directions, given the grid conditions, root cutoffs, error estimates and same-order difference bound of Section 6. The predicates and `disjoint` specify the cases precisely. |
+| [BesselPhase](lean/ExactResults/BesselPhase.lean) | Six declarations. `quadratic_finite` proves finiteness for integer pairs satisfying the two limits and a quadratic irrational slope. The proof uses Mathlib's transcendence of $\pi$. The module also proves the three-determinant identity and correction cancellation. |
+
+The construction of the fundamental functions, Hankel and Prüfer estimates, joint differential group, geometric specialization, logarithm approximation and the full analytic theorems have written proofs. The numerical lower bound in Section 9 is a conjecture. No Lean proof of that lower bound or of the complete Bessel statements is claimed.
 
 ## Palindromic Dirichlet series
 
 [Paper](papers/palindromes/en.pdf) · [中文论文](papers/palindromes/zh.pdf) · [Palindrome module](lean/ExactResults/Palindrome.lean) · [Finite checks](docs/palindromes.md)
 
-Version 0.13.0 adds 14 declarations, bringing the audit to 1,294.
+Version 0.13.0 added 14 declarations, bringing the audit to 1,294.
 
 - **Finite recovery.** `endpoint_recovery` proves equality of the two real tables from equal margins and the endpoint equations in Section 4 at orders 1 through $b-1$. It includes the finite moment argument in `table_recovery`. The deduction of these equations from residue data is a written proof.
 - **Nonvanishing and order.** `leading_ne_zero` proves nonvanishing of the explicit expression for all bases and all indices. For an arbitrary meromorphic germ, `pole_order_of_limit` assumes the specified normalised limit and proves the order. The existence of the continuation and the limit are outside this module. `ContinuationTarget` is a proposition definition only.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.0 · 2026-12-28
+
+- Prove a finiteness criterion on complex curves from the phase polar parts. Classify simultaneous projective hits in the two-block commensurable case.
+- Prove sharp cubic separation for rational affine comparisons. Exclude consecutive integer phase ratios for two adjacent orders, count pairs at algebraic slopes and compute transcendence degrees of Riccati values at algebraic arguments.
+- Separate the numerical Bessel conjecture from the unconditional results.
+- Add 48 audited Lean declarations and eight exact tests. Pause the Riccati topic at this edition.
+
 ## 0.13.0 · 2026-12-28
 
 - Determine the poles of palindromic Dirichlet series by two proofs and derive the planar limiting zero density.

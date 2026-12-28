@@ -2,7 +2,17 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-These bilingual preprints study palindromic Dirichlet series, ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+These bilingual preprints study Riccati equations and Bessel zeros, palindromic Dirichlet series, ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## Can a positive zero be $\sqrt2$ times a positive pole?
+
+[**Special points of monomial Riccati equations and ratios of Bessel zeros**](papers/bessel/en.pdf) · [中文论文](papers/bessel/zh.pdf) · [Source](papers/bessel/article.inc) · [Bibliography](papers/bessel/references.bib) · [Guide and checks](docs/bessel.md)
+
+For $f'=x^2+f^2$ with $f(0)=0$ the answer is no. For every integer $d\ge3$, let $u,v$ be positive zeros or poles of the solution of $f'=x^{d-2}+f^2$ with this initial value. Then $q^2v^d\ne(q+1)^2u^d$ for every integer $q\ge1$. Each fixed positive rational ratio $v^d/u^d\ne1$ occurs only finitely often.
+
+On a complex algebraic curve, the paper relates finiteness to the rational rank of the polar parts of the phases. It also determines the transcendence degree of values at algebraic arguments. Independence of arbitrary special arguments remains conditional on a numerical Bessel conjecture.
+
+**Topic paused at v0.14.0.** Four [Lean modules](FORMALIZATION.md) check 48 declarations. The [eight exact tests](verification/test_bessel.py) include rational brackets for eight positive roots.
 
 ## What can residues tell us about distant digits?
 
