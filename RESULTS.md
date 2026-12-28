@@ -1,5 +1,23 @@
 # Results and limits
 
+## Integer sharpness on cylindrical grids
+
+[English paper](papers/cylinders/en.pdf) · [中文论文](papers/cylinders/zh.pdf) · [Proof guide](FORMALIZATION.md) · [Lean module](lean/ExactResults/Cylinders.lean) · [Open question](https://arxiv.org/html/2603.25191v3#S5)
+
+Let $k\ge1$, $m\ge3$ and $n\ge1$ be integers. On $C_m\square P_n$ assign integers from $0$ to $k+1$. At each vertex labeled below $k$ the closed-neighborhood sum must be at least $k$ plus the number of positive neighbors. Denote the minimum weight by $\gamma_{[kR]}$ and set $M=m(k+1)$.
+
+$$
+\gamma_{[kR]}=\lfloor nM/5\rfloor+1
+\quad\Longleftrightarrow\quad
+(k,m,n)\in\{(1,3,1),(1,4,2)\}.
+$$
+
+A closed-neighborhood sum below $k+1$ has deficit one. Its two neighbors on the same cycle can each pay half. If $w_i$ is the weight of layer $i$, the resulting inequalities $3w_i+w_{i-1}+w_{i+1}\ge M$ include both ends by taking the missing weights to be zero. The boundary weights plus the total slack equal $5\sum_i w_i-nM$. An integer obstruction in the first four layers then excludes equality at every length from three onward.
+
+The largest uniform $c$ with $\gamma_{[kR]}\ge M(n/5+c)$ is $1/10$. On restricting to $n\ge3$ it becomes $6/55$. For example at $k=2$, $m=10$, $n\ge3$, rounding the latter estimate gives at least $6n+4$. Both real maxima and the equality classification have Lean proofs.
+
+For a prescribed length the best coefficient uniform in $k$ is $2(1-z)(1-z^n)/(25(1+z^{n+1}))$, where $z=(-3+\sqrt5)/2$. This remains true with any one circumference fixed. The proof uses fractional domination and also gives an estimate for products with a regular factor of degree at least two. These extensions have written proofs. The exact additive excess at every individual triple remains open.
+
 ## Signed growth of divisor sums
 
 [English paper](papers/directions/en.pdf) · [中文论文](papers/directions/zh.pdf) · [Proof guide](FORMALIZATION.md) · [Thresholds](docs/ratio.md) · [Finite signs](docs/signs.md)

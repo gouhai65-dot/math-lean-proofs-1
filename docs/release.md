@@ -1,7 +1,9 @@
-This release adds *Signed growth of half-order divisor sums on dyadic and irregular samples*. The paper gives the larger signed exponent on powers of two, a dimension formula in an explicit range and two exact tests for arbitrary integer samples. At the critical ratio a single sample set realizes every admissible exponent pair.
+This edition adds *When is the integer bound for Roman domination on cylinders sharp?* It answers the [equality question of Brezovnik and Žerovnik](https://arxiv.org/html/2603.25191v3#S5). Among all strengths, circumferences and positive lengths, the integer density bound gives the minimum exactly on the triangle and the square prism, both at strength one.
 
-Lean verifies the larger dyadic exponent for every irrational angle, both sufficient sampling tests and the implications from one or two negative intervals of the actual kernel. The sharpness and dimension arguments have written proofs. Two pairs of independent programs check rational bounds for three zeros and the signs on five closed intervals.
+Lean verifies the two cases from the local labeling rule and proves the best real coefficients for the correction $c m(k+1)$ to the density bound $(k+1)mn/5$. These coefficients are 1/10 over all lengths and 6/55 from length three onward. The fixed-length formula and the extension to regular factors have written proofs. The best additive improvement at every individual triple remains open.
 
-The archive contains nine preprints in English and Chinese, their LaTeX sources, the pinned Lean project and the verification packages. The results and formalization guides describe the scope of each proof. The preprints disclose AI assistance and have no external peer review.
+本版新增圆柱图的取等分类与两个最优常数。中英文论文的定理 1.1 和 1.2 均有 Lean 证明。第 4 节给出固定长度系数及正则因子推广的书面证明。
 
-Check the ZIP and all 18 PDFs against SHA256SUMS.txt. The archive includes reproduction instructions and NOTICE.md.
+The archive contains ten preprints in English and Chinese, their LaTeX sources, the pinned Lean project and the verification programs. The preprints disclose AI assistance and have no external peer review.
+
+Check the ZIP and all 20 PDFs against SHA256SUMS.txt. Reproduction instructions, proof coverage and NOTICE.md are included in the archive.

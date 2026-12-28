@@ -2,7 +2,15 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-These bilingual preprints study signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+These bilingual preprints study Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## When does the integer lower bound on a cylinder give the exact answer?
+
+[**When is the integer bound for Roman domination on cylinders sharp?**](papers/cylinders/en.pdf) · [中文论文](papers/cylinders/zh.pdf) · [Source](papers/cylinders/article.inc) · [Bibliography](papers/cylinders/references.bib) · [Lean](lean/ExactResults/Cylinders.lean)
+
+On a cylinder of circumference $m$ and length $n$, the minimum weight of a $[k]$-Roman labeling equals $\lfloor (k+1)mn/5\rfloor+1$ for precisely two triples $(k,m,n)$, namely $(1,3,1)$ and $(1,4,2)$. In particular double Roman domination always costs at least one more. This answers the equality question in [Section 5 of Brezovnik and Žerovnik](https://arxiv.org/html/2603.25191v3#S5).
+
+The best constant $c$ in the lower bound $(k+1)m(n/5+c)$ is $1/10$ over all lengths and $6/55$ for $n\ge3$. A four-layer family forces the second constant as $k$ increases. Lean verifies the classification and both optimal constants. Section 4 gives written proofs for fixed lengths and products with a regular factor.
 
 ## Do the positive and negative parts grow at the same rate?
 

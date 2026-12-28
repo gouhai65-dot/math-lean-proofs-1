@@ -1,8 +1,23 @@
 # Proof status
 
-[Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Roman domination on cylinders
+
+[Paper in English](papers/cylinders/en.pdf) · [中文论文](papers/cylinders/zh.pdf) · [Cylinders.lean](lean/ExactResults/Cylinders.lean) · [Independent tests](verification/test_cylinders.py)
+
+The namespace `ExactResults.Cylinders` uses a cyclic row in `Fin m` and layers 1 through n. At circumference at least three the two cyclic neighbors are distinct. Zero layers at 0 and n+1 contribute neither weight nor positive neighbors. Other coordinates outside the cylinder are unused. Every finite labeling extends by zero and every legal grid restricts to a labeling of the same weight.
+
+| Scope | Lean statements and hypotheses |
+|---|---|
+| Local rule (1.1) and Lemma 2.1 | `legalAt` and `Legal` allow each integer from 0 through k+1 and count positive open neighbors when the label is below k. `local_charge` and `layer_cover` prove the layer inequality. `total_identity` sums its slack with the two boundary weights. |
+| Theorem 1.1, complete | For k ≥ 1, m ≥ 3, n ≥ 1, `sharp_iff` proves both directions. `IsMinimum` includes attainment and a lower bound on every legal labeling. `triangle_ok`, `prism_ok` and their cost lemmas supply the witnesses. `higher_strength` improves the lower bound for k ≥ 2. |
+| Theorem 1.2, complete | `best_uniform` and `best_longer` prove real maxima of `coefficients 1` and `coefficients 3`. The lower estimates use `cylinder_boundary` and `longer_boundary`. The prism and `four_legal`, `four_cost` rule out larger coefficients. `uniform_optimal` and `longer_optimal` also give integer tests for rational proposals. |
+| Section 4 | The product estimate, the fixed-length formula and the finite-strength equality discussion have written proofs only. |
+
+The optional graph enumeration uses explicit adjacency sets. No enumeration result is assumed by the Lean development.
 
 ## Signed half-order sums
 

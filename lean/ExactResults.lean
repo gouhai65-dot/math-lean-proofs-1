@@ -98,3 +98,4 @@ public import ExactResults.RatioCriterion
 public import ExactResults.PowerWindows
 public import ExactResults.LogDense
 public import ExactResults.TwoIntervals
+public import ExactResults.Cylinders

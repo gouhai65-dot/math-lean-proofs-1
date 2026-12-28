@@ -4,8 +4,8 @@ title: "Arithmetic and Fractals"
 type: software
 authors:
   - name: "Arithmetic and Fractals"
-version: 0.9.0
-date-released: 2026-12-27
+version: 0.10.0
+date-released: 2026-12-28
 repository-code: "https://github.com/gouhai65-dot/math-lean-proofs-1"
 abstract: "Bilingual mathematical preprints with Lean proofs for selected results and reproducible verification scripts."
 keywords:
@@ -22,4 +22,6 @@ keywords:
   - Flint Hills series
   - algebraic independence
   - Riesz sums
+  - graph theory
+  - Roman domination
   - Lean

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.0 · 2026-12-28
+
+- Classify all equality cases of the integer density bound for [k]-Roman domination on cylinders in a bilingual preprint.
+- Prove the classification, two optimal real boundary constants and the extremal constructions in Lean.
+- Add independent small-graph tests and written proofs for fixed lengths and Cartesian products with a regular factor.
+
 ## 0.9.0 · 2026-12-27
 
 - Add the bilingual preprint on signed growth of half-order divisor sums, including exact tests for arbitrary sampling sets and two sharp ratio thresholds.

@@ -2,7 +2,15 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-本项目收录半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+本项目收录圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## 圆柱图的整数下界何时等于最小权重？
+
+[**圆柱图的罗马支配整数下界何时取等？**](papers/cylinders/zh.pdf) · [English paper](papers/cylinders/en.pdf) · [双语源稿](papers/cylinders/article.inc) · [参考文献](papers/cylinders/references.bib) · [Lean 证明](lean/ExactResults/Cylinders.lean)
+
+设圆柱图周长为 $m$，长度为 $n$。恰有两组三元组 $(k,m,n)$ 使 $[k]$ 型罗马支配数等于 $\lfloor (k+1)mn/5\rfloor+1$，即 $(1,3,1)$ 和 $(1,4,2)$。因此双罗马支配数总比这个下界至少大一。这回答了 [Brezovnik 和 Žerovnik 第 5 节的取等问题](https://arxiv.org/html/2603.25191v3#S5)。
+
+在下界 $(k+1)m(n/5+c)$ 中，对所有长度都成立的最优常数是 $1/10$。若只考虑 $n\ge3$，最优常数为 $6/55$。一族四层圆柱的标号随 $k$ 增大逼近第二个常数。Lean 验证了取等分类和两个常数的最优性。第 4 节用书面证明讨论固定长度和带正则因子的笛卡尔积。
 
 ## 正部和负部的增长率一定相同吗？
 
