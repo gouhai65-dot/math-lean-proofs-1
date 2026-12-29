@@ -1,5 +1,36 @@
 # Results and limits
 
+## Independence over Liouvillian numbers and the cost of exponential systems
+
+[English paper](papers/liouvillian/en.pdf) · [中文论文](papers/liouvillian/zh.pdf) · [Reading guide](docs/liouvillian.md) · [Statement index](docs/liouvillian/INDEX.md) · [Inventory](docs/liouvillian/RESULTS.json)
+
+**Ordinary closure and rank.** Let $\mathcal L(A)$ be the smallest algebraically closed subfield of $\mathbb C$ containing $A$ and closed under exponential and all logarithms of nonzero elements. Put $L=\mathcal L(\varnothing)$. An argument is paired if it and its exponential are algebraic over each other over the algebraic numbers. For rational spans $U,W$ of paired families, the numerical Schanuel inequality gives
+
+$$
+\operatorname{trdeg}_{\mathcal L(W)}\mathcal L(W)(U)=\dim_{\mathbb Q}((U+W)/W),\qquad
+\mathcal L(U)\cap\mathcal L(W)=\mathcal L(U\cap W).
+$$
+
+The closures are linearly disjoint over this intersection. The mixed-curve rank and tower statements have a direct predecessor in [Henriksson, Theorem 1 and Lemma 4](https://zenodo.org/records/25138081/files/Roots-v1.pdf). All positive tangent fixed points are algebraically independent over $L$. Theorem 41.4 further limits what one can obtain with rational inversion. Corollaries 41.5 and 41.6 treat ordinary Lambert $W$, powers in the tangent equation and spherical Bessel zeros.
+
+**Cost of a system.** Under the same numerical input, Theorem 1.1 describes strong subfields inside the exponential algebraic closure of the empty set, closed under the ordinary operations above. They correspond to lower sets. On a finite lower set $P$, one common rational block matrix $M$ and positive integers $n_i$ give the minimum number of unknowns in a single isolated system for target $A$ starting from $B$,
+
+$$
+\sum_{i\in A\setminus B}n_i+\operatorname{rank}_{\mathbb Q}M[A,P\setminus B].
+$$
+
+Only blocks with column strictly below row can be nonzero. Conversely every such table is realized. Sections 9 and 10 distinguish a schedule of parallel rounds from an unrestricted serial construction.
+
+**Counting and interpolation.** Theorems 4.1 and 17.1 give the isolated count and a sharp single-strip error, respectively, without the numerical input. The latter treats [Problem 2 of Heittokangas et al.](https://arxiv.org/pdf/2202.01574#page=17) with multiplicities. Sections 34–39 give a dimension bound for moving powers and eventual quasipolynomial common-root counts. Corollary 41.2 gives two asymptotic families of [Bolognesi–Pirola, Conjecture 1.2](https://arxiv.org/pdf/0711.1487#page=5), including arbitrary torsion twists, with no effective starting index. The result does not settle all exponent tuples.
+
+**Two exponential sums.** If $x,y,P,Q$ are rationally independent modulo constants for complex polynomials $P,Q$ of maximum degree $D\ge2$, and all four coefficients are nonzero, Corollary 40.5 gives $\gg R^{1+1/D}$ distinct simple solutions of
+
+$$
+\alpha e^x+\beta e^y=1,\qquad \gamma e^{P(x,y)}+\delta e^{Q(x,y)}=1
+$$
+
+at the scales of Theorem 40.4. The lower bound requires no numerical transcendence input. The further genericity assertion for $P=x^D,Q=y^D$ does. See [scope and remaining questions](docs/liouvillian/OPEN_PROBLEMS.md).
+
 ## Special points of monomial Riccati equations and ratios of Bessel zeros
 
 [English paper](papers/bessel/en.pdf) · [中文论文](papers/bessel/zh.pdf) · [Assumptions and exact checks](docs/bessel.md)

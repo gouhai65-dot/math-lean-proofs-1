@@ -2,7 +2,17 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
-本项目收录 Riccati 方程与贝塞尔零点、回文数狄利克雷级数、椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+本项目收录指数方程组与 Liouvillian 闭包、Riccati 方程与贝塞尔零点、回文数狄利克雷级数、椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
+
+## 已知其余正根，能用普通 Lambert $W$ 找回 $\tan x=x$ 的一个正根吗？
+
+[**Liouvillian 数域上的代数无关性与指数方程组的求解成本**](papers/liouvillian/zh.pdf) · [English paper](papers/liouvillian/en.pdf) · [双语源稿](papers/liouvillian/article.inc) · [书目](papers/liouvillian/references.bib) · [正切根的 Lean 证明](lean/ExactResults/LiouvillianTangentRoots.lean) · [专题指南](docs/liouvillian.md)
+
+给出其余所有正根，允许四则运算、代数邻接、指数、所有对数支以及任意有限次普通 Lambert $W$ 求值。在数值 Schanuel 不等式下，缺失的正根在这样得到的域上仍然超越。进一步允许解 $e^w=S(w)$，论文给出每步所需有理函数 $S$ 的不同有限零极点总数的精确门槛。
+
+无需上述数值输入，论文还证明了指数多项式在一条临界带中的最优余项，给出 Bolognesi–Pirola 插值猜想的两族渐近解答。例如，对所有充分大的正整数 $m$，若一个次数至多二的多项式在 $0,1,m,m^2,m^2+1$ 上与 $z^t$ 相同，且复数 $z$ 非零，则 $z=1$。
+
+[原证明复核](docs/liouvillian/AUDIT.md)与[文献对照](docs/liouvillian/ORIGINALITY.md)列明根问题的先例。普通闭包上的独立性等命题已有 Lean 证明，数值输入由[第二环境](scripts/liouvillian/README.md)接入。普通 $W$ 的加强、临界带估计和插值结论均为书面证明。
 
 ## 一个正零点能否恰好是某个正极点的 $\sqrt2$ 倍？
 

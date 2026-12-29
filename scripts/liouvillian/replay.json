@@ -1,0 +1,4132 @@
+{
+  "axioms": {
+    "Liouvillian.L_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.above_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.abs_trdeg_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.absolute_logs_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additiveField_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additiveField_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additiveField_in_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additiveField_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additiveField_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additive_adjoin_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additive_graph_of_exp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additive_join": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additive_subfield": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additive_submem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.additive_subrank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.adjoin_injective_of_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.adjoin_map_alg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.adjoin_of_span_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.adjoin_rank_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.admissible_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.aevalAeval_as_eval\u2082": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.algClosed_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.alg_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.alg_of_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.algebraic_iff_mem_span_of_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.algebraic_of_nonconstant_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.algebraic_of_primitive_curve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.algebraic_of_translation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.allPowerValues_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.assemble_past": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.avoidWord_avoids": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.avoidWord_cofinal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.avoidWord_mono": [],
+    "Liouvillian.avoidWord_small": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.avoid_finite_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.avoid_membership": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.avoid_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balancedField_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balanced_bot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balanced_fields_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balanced_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balanced_grow_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balanced_relative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balanced_sSup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balanced_saturate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balanced_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.balanced_sum_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.base_le_hull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.batch_closed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.batch_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.batch_merge": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.batch_mono": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.batch_run_mono": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.below_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.bidegree_power_comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.blockRank_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.block_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.block_isLUB": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.block_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.block_modular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.block_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.block_rank_modular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.block_sSup_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.block_supSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.both_algebraic_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.cast_mul_mem_cancel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.cayley_algebraicIndependent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.cayley_eq_of_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.cayley_eq_or_neg_of_mem_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.cayley_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.cayley_paired": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.characterCompatible_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.characterCompatible_of_solution": [
+      "propext"
+    ],
+    "Liouvillian.characterCompatible_stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.characterCount_quasipolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.characterSystem_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.characterSystem_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.character_zpow_of_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.chargePlan_empty_iff": [
+      "propext"
+    ],
+    "Liouvillian.chargePlan_optimal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.chargePlan_tests": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.clearIntegerPolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.clearIntegerPolynomials": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closed_Qbar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closed_acl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closed_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closed_comap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closed_eq_of_trdeg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closed_hull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closed_iff_isAlgClosed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closed_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closure_eq_sInf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closure_exp_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closure_minimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closure_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closure_of_coordinate_choice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closure_of_span_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.closure_of_span_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.commonBase_inf": [
+      "propext"
+    ],
+    "Liouvillian.commonBase_le": [],
+    "Liouvillian.commonBase_pair": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.common_powers_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.complete_in_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.complex_unit_power_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.concrete_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.constant_of_translation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.countable_positive_tangent_roots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.coupled_of_paired": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.coupled_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_graphClosure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_graph_ranks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_inter_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_inter_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_le_balancedField": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_meet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_ranks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_strong": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.covered_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.curve_family_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.curve_generic_point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.curve_mod_sign_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.curve_neg_iff_dvd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.curve_proportional_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.curve_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.curves_iff_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.degree_curve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.degree_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.descend_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.detects_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.diagonal_joins": [
+      "propext"
+    ],
+    "Liouvillian.dimQ_grow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.dimQ_modular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.dimQ_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.dimQ_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.directed_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.directions_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.disjoint_of_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.disjoint_of_ranks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_compact_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_contains": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_distrib": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_frame": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_intersections": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_isLUB": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_join_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_local": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_meet_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_strong": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_supSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.domain_top_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.el_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.el_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.endpoint_grow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.endpoint_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.endpoint_project": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.endpoint_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.eval_clear_integer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.eval_rationalFormMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exchange_hull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exclude_diagonal": [
+      "propext"
+    ],
+    "Liouvillian.excludes_another": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.execute_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.existsUnique_sub_arctan": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.existsUnique_tan_eq_on_branch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exists_linear_substitution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exists_rationalForm_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exists_tangentRoot_of_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exists_translation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.expLogClosed_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exp_natWeight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exp_of_tan_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exp_rat_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exp_rational_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.exp_span_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.extend_from_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.extend_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.familyField_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.family_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.family_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.family_eq_join": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.family_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.family_inclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.field_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.finite_L_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.finite_below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.finite_directions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.finite_paired_balanced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.finite_past": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.finite_seed_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.finite_successor_loop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.finite_tower_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.fitsTest_iff": [
+      "propext"
+    ],
+    "Liouvillian.fits_cancel": [
+      "propext"
+    ],
+    "Liouvillian.fits_cons_iff": [],
+    "Liouvillian.fits_head_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.fits_join": [],
+    "Liouvillian.fits_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.fits_prepend": [],
+    "Liouvillian.fits_refl": [],
+    "Liouvillian.fits_skip_small": [
+      "propext"
+    ],
+    "Liouvillian.fits_tail": [],
+    "Liouvillian.fits_trans": [],
+    "Liouvillian.free_graph_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.free_iff_independent_of_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.free_iff_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.free_iff_preservesRank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.free_of_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.free_projected_words": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.free_step_not_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.free_triangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.generated_join": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.generated_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.generated_principal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.generated_tracked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.generates_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.generates_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphClosure_bot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphClosure_inf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphClosure_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphClosure_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphClosure_ranks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphCost_admissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphCost_anti": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphCost_from_past": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphCost_restrict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphCost_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphField_arg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphField_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphField_exp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphField_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphField_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphField_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphJoin_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphJoin_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphJoin_project": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphOf_bot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphOf_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphOf_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphOf_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphOf_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphOf_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphOf_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graphOf_sup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.graph_lift_dual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.grow_field_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.grow_field_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.grow_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.grow_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.hull_finite_coefficients": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.hull_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.hull_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.hull_trdeg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_action_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_antisymm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_block": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_closure_idem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_closure_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_complement_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_cost_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_envelope_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_envelope_stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_hull_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_hull_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_hull_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_hull_stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_image_corner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_image_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_image_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_inf_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_inf_stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_input_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_label_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_labels_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_labels_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_labels_space": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_le_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_map_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_matrix_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_matrix_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_mem_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_nil_fixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_nil_iff_antisymm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_nil_left_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_observed_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_order_is_lower_sets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_output_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_power_entry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_power_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_refl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_self_past": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_single": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_space_finrank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_space_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_space_labels": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_space_stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_split_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_strict_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_strict_past": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_three_ranks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_trans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_transfer_entry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_transfer_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.incidence_two_costs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.independent_of_coordinate_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.independent_of_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.independent_of_finite_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.independent_of_towers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.independent_of_trdeg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.independent_of_words": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.independent_ratFunc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.infinite_positive_tangent_roots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.initial_uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.inside_complement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.integer_eval_eventually_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.intersection_of_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.irreducible_rationalGraph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.isRationalSequence_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.isRationalSequence_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.isRationalSequence_polyDiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.isRationalSequence_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.isRationalSequence_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.joined_cover_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_against_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_excludes_peer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_excludes_smaller": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_least": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_node": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_observed_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_of_simple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_ranks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_trace_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.layer_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.le_batch": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.le_batch_of_cost": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.le_familyField": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.le_graphJoin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.le_round": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.le_runSchedule": [],
+    "Liouvillian.least_graph_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.least_le_generating": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.least_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.least_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.least_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.liftDual_of_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.lift_coordinate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.local_field_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.locally_finite_nodes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.logAlgebraic_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.logAlgebraic_le_L": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.logAlgebraic_tracked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.log_inter_hull_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.log_parameters_tracked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.lower_erase": [],
+    "Liouvillian.map_mixedPower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.map_mul_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.map_shift_next": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.map_shift_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.map_shift_top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.map_smul_subfield": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.map_span_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.maximal_avoiding_state": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mem_acl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mem_hull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mem_liouvillianClosure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mem_relationIdeal_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.minimum_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.minimum_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixedPower_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixedPower_insert": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixedPower_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixedPower_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixedPower_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixedPower_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixed_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixed_power_quotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixed_power_relative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixed_power_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.mixed_power_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.natWeight_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.natWeight_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.no_diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.no_extra_coordinate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.node_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.node_exact_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.node_irreducible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.node_one_system": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.node_prime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.node_separates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.nonconstant_equation_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.nonsymmetric_curve_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.nonsymmetric_rational_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.nonzero_specialization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.normalized_system_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.observed_completion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.observed_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.observed_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.oneSystem_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.one_round_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.oppositeCurve_eval_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.order_is_downsets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.ordinary_diamond": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.ordinary_distrib": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.ordinary_joins": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.ordinary_meet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.ordinary_projects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.outside_deleted_hull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_algebraic_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_both_transcendental": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_closure_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_closures_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_closures_inf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_closures_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_family_inf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_family_ranks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_iff_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_iff_separated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_in_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_linearIndependent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_of_curve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_of_primitive_curve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_of_ratFunc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_of_rational": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_over_all_power_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_over_logs_of_paired": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_over_logs_of_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_relations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_relative_of_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_separated_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_transcendental": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.paired_trdeg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.parallel_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.passesBudget_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.passesBudget_of_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.past_assemble": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.past_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.payRound_plan": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.payRound_too_small": [
+      "propext"
+    ],
+    "Liouvillian.phaseComparison_stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.phaseValue_eq_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.phaseValue_zpow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.polynomialInt_pos_atTop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.polynomialIntegral_period": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_affine_rigidity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_branch_dichotomy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_branch_family_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_branch_log_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_branch_mem_L_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_branch_nonzero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_branch_shift_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_branch_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_closures_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_in_offset_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_log_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_mem_log_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_mod_offsets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_not_in_logOffsets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_over_all_other_logs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_over_all_other_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_quotient_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_quotient_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_quotient_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_quotient_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_relative_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_relative_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_transcendental": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_unique_branch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_value_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.power_value_excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.preservesRank_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.primitiveColumn_of_gcd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.primitive_fiber_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.principal_below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.principal_bot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.principal_compact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.principal_join": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.principal_maximum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.principal_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.principal_power_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.principal_separate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_admissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_batch": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_batch_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_binary": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_closure_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_external_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_meet": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_merge": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_run": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_success": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.project_tower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.projected_weights": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.projectsJoins_of_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.projectsJoins_of_noClosedDiamond": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.properFraction_not_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.qbar_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.qbar_le_L": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.range_tangentRoot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rankIndependent_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rank_inside_hull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rank_lower_hull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rank_project": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rank_union_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.ratFunc_nonproportional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rat_eq_one_or_neg_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.ratio_bezout": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rationalDegree_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rationalEmbedding_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rationalEmbedding_scale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rationalGraph_degreeX": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rationalGraph_degreeY": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rationalGraph_point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rationalIntegral_period": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_branch_exists_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_branch_iff_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_branch_period": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_branch_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_branch_target_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_compatibility_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_complement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_family_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_mod_sign_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_neg_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_pair_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_power_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_power_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rational_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.reach_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.reach_directed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.reach_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.reach_nonempty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.reach_saturated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.reach_start": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.reach_tracked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.readings_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.real_power_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.recover_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relationIdeal_comap_rename": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relationIdeal_eq_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relationIdeal_finite_generators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relationIdeal_quotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relation_iff_substitute_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relations_eq_span_of_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relations_eq_span_of_linear_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relations_eq_span_of_rational_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relations_eq_span_of_rational_generators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relativeRank_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relativeRank_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relative_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relative_completion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relative_coordinates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relative_logs_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relative_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.relative_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.rename_rationalForm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.restrict_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.restricted_dim": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.restricted_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.round_all_costs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.round_as_join": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.round_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.round_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.round_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.round_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_below_ideal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_below_subset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_columns_eval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_component_entry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_domain_cases": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_domain_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_domain_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_domain_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_domain_past": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_domain_recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_domain_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_domain_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_earlier_ideal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_earlier_max": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_hit_path": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_le_window": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_matrix_component": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_missing_cycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_missing_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_node": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_node_cases": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_node_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_node_le_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_node_round": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_observation_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_observed_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_parallel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_past_ideal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_past_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_past_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_path_last": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_path_next": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_price_graphCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_price_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_saturation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_serial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_serial_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_balanced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_hit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_le_self": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_least": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_minimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_past": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_source_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_strict_past": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_system_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_system_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_width_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_width_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_window_balanced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_window_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_window_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_window_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_window_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_window_past": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_window_past_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.row_window_saturated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.runSchedule_cons": [],
+    "Liouvillian.runSchedule_mono": [],
+    "Liouvillian.runSchedule_nil": [],
+    "Liouvillian.run_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.same_curve_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.same_rational_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.saturate_isFixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.saturate_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.saturated_iff_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.saturated_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.saturated_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.saturated_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.sc_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.sc_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.sc_space": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.scaleRatFunc_comp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.schedule_block_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.schedule_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.schedule_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.schedule_mem_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.schedule_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.schedule_properties": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.seed_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.seed_tracked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.self_mem_grow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.serial_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.serial_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.serial_necessary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.serial_sufficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simpleFamily_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simpleFamily_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_execute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_family_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_family_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_field_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_field_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_in_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_insert": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_joint_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_least": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_node": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_not_bottom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_round": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.simple_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.space_graphClosure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.span_image_inf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.span_le_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.span_mem_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.span_zero_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.stableResidues_all": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.stableResidues_and": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.stableResidues_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.stableResidues_imp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.stableResidues_of_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.start_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.step_into_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.step_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.step_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.step_not_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.step_outside": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.strictMonoOn_sub_arctan": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.strictMono_tangentRoot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.strict_trdeg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.strict_trdeg_abs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.strong_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.strong_graph_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.strong_iff_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.subset_hull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.substitution_fixes_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.supportDim_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.supportDim_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.supportDim_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.support_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.system_to_round": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.table_additive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.table_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.table_saturated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tan_tangentRoot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangentArgument_linear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangentArgument_paired": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangentField_arguments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangentField_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangentRoot_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangentRoot_phase": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangentRoot_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_all": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_all_trdeg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_arguments_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_fields_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_fields_inf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_fields_ranks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_linearIndependent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_no_polynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tangent_relative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensorLeft_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensorLeft_tmul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensor_adjoin_alg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensor_coord_map": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensor_enlarge": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensor_fg_noZeroDivisors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensor_finite_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensor_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensor_noZeroDivisors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tensor_some_coord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tests_minSupport": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tests_no_merge": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tests_rank_inside": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tests_rank_jump": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tests_tail": [
+      "propext"
+    ],
+    "Liouvillian.thicken_pair": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.totalCharge_plan": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tower_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tower_into_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tower_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tower_replay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trace_field_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trace_graphClosure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trace_project": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_Qbar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_above_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_above_tower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_add_seeds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_free_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_free_tower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_preserves_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.tracked_tower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trdeg_acl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trdeg_add_finrank_relations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trdeg_add_rank_relations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trdeg_compositum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trdeg_eq_rank_of_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trdeg_eq_rank_of_linear_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trdeg_generated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.trdeg_submodular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.two_I_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.uniform_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.uniform_execute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_dvd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_dvd_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_dvd_of_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_factor_on_class": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_period_of_coprime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_periodic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.valueGCD_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.weight_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.word_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.word_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.word_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Liouvillian.zpow_product_mem_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OAI.NumberTheory.Transcendence.schanuel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.curve_family_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.curves_iff_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.field_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.lower_set_representation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.numerical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.observed_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.one_round_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.paired_over_all_power_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.paired_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.paired_relations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.paired_relative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.paired_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.power_over_all_other_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.rational_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.readings_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.round_all_costs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.row_domain_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.row_observed_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.row_parallel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.row_saturation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.row_serial_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.row_source_least": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.row_system_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.serial_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.serial_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.simple_family_inter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.simple_field_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.simple_joint_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.strong_iff_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.tangent_all": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.tangent_all_trdeg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.tangent_excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "VerifiedComplex.tangent_relative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "inputs_sha256": "942065c1c3303c33cae45cfbb69b7e187a8903de0c90e97308a6e36bebe189a7",
+  "local_count": 804,
+  "local_sources_sha256": "1e420fc7c602ec2e672c20ef20b2b685fdb72cabbef9c97af55c18b7651c728e",
+  "module_count": 82,
+  "source_closure": "197a79c81b2aeb5f3d2f1047303fb81a85255d61f578032b12af21a239a82cda",
+  "toolchain": "v4.34.1",
+  "upstream": "OAI.NumberTheory.Transcendence.schanuel",
+  "wrappers": [
+    "VerifiedComplex.numerical",
+    "VerifiedComplex.rational_transfer",
+    "VerifiedComplex.paired_transfer",
+    "VerifiedComplex.paired_relative",
+    "VerifiedComplex.paired_rank",
+    "VerifiedComplex.paired_relations",
+    "VerifiedComplex.curves_iff_independent",
+    "VerifiedComplex.curve_family_criterion",
+    "VerifiedComplex.tangent_relative",
+    "VerifiedComplex.tangent_all",
+    "VerifiedComplex.tangent_all_trdeg",
+    "VerifiedComplex.tangent_excluded",
+    "VerifiedComplex.power_over_all_other_values",
+    "VerifiedComplex.paired_over_all_power_values",
+    "VerifiedComplex.field_threshold",
+    "VerifiedComplex.one_round_lower",
+    "VerifiedComplex.lower_set_representation",
+    "VerifiedComplex.round_all_costs",
+    "VerifiedComplex.strong_iff_covered",
+    "VerifiedComplex.simple_field_cost",
+    "VerifiedComplex.simple_family_inter",
+    "VerifiedComplex.simple_joint_bounded",
+    "VerifiedComplex.observed_rank",
+    "VerifiedComplex.readings_add",
+    "VerifiedComplex.serial_exact",
+    "VerifiedComplex.serial_finite",
+    "VerifiedComplex.row_saturation",
+    "VerifiedComplex.row_domain_order",
+    "VerifiedComplex.row_source_least",
+    "VerifiedComplex.row_observed_rank",
+    "VerifiedComplex.row_parallel",
+    "VerifiedComplex.row_system_matrix",
+    "VerifiedComplex.row_serial_matrix"
+  ]
+}

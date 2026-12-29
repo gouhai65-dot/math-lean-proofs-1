@@ -2,7 +2,17 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
-These bilingual preprints study Riccati equations and Bessel zeros, palindromic Dirichlet series, ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+These bilingual preprints study exponential systems and Liouvillian closure, Riccati equations and Bessel zeros, palindromic Dirichlet series, ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
+
+## Can ordinary Lambert $W$ recover a missing root of $\tan x=x$?
+
+[**Independence over Liouvillian numbers and the cost of exponential systems**](papers/liouvillian/en.pdf) · [中文论文](papers/liouvillian/zh.pdf) · [Source](papers/liouvillian/article.inc) · [Bibliography](papers/liouvillian/references.bib) · [Tangent roots in Lean](lean/ExactResults/LiouvillianTangentRoots.lean) · [Guide](docs/liouvillian.md)
+
+Give all the other positive roots, field operations, algebraic adjunctions, exponentials, all logarithm branches and any finite number of ordinary Lambert $W$ evaluations. Under the numerical Schanuel inequality the missing positive root is still transcendental over the field so obtained. The paper determines a sharp threshold for the more general operation of solving $e^w=S(w)$ with a rational function $S$.
+
+Without that numerical input, the paper also obtains the sharp remainder in a single critical strip for exponential polynomials and proves two asymptotic families of the Bolognesi–Pirola interpolation conjecture. For example, for every sufficiently large integer $m$, a quadratic polynomial can agree with $z^t$ at $0,1,m,m^2,m^2+1$ for nonzero complex $z$ only when $z=1$.
+
+The [proof audit](docs/liouvillian/AUDIT.md) credits earlier root results. Lean checks the ordinary-closure theorem and other selected statements. A [separate replay](scripts/liouvillian/README.md) supplies the numerical input. The $W$ threshold, strip estimates and interpolation result have written proofs.
 
 ## Can a positive zero be $\sqrt2$ times a positive pole?
 

@@ -1,14 +1,33 @@
 # Proof status
 
-[Riccati and Bessel](papers/bessel/en.pdf) · [Palindromes](papers/palindromes/en.pdf) · [Seven perimeters](papers/seven/en.pdf) · [Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
+[Liouvillian closure](papers/liouvillian/en.pdf) · [Riccati and Bessel](papers/bessel/en.pdf) · [Palindromes](papers/palindromes/en.pdf) · [Seven perimeters](papers/seven/en.pdf) · [Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.
+
+## Liouvillian closure and exponential systems
+
+[Paper](papers/liouvillian/en.pdf) · [中文论文](papers/liouvillian/zh.pdf) · [Guide](docs/liouvillian.md) · [Full inventory](docs/liouvillian/RESULTS.json) · [Tests](verification/test_liouvillian.py)
+
+Version 0.15.0 adds 804 named declarations in 82 modules, bringing the main audit to 2,146. Every declaration is listed in [Audit.lean](lean/Audit.lean). In this build `SC` is a statement about finite rationally independent families in the ordinary complex exponential field. Where needed it is a theorem argument. An axiom report alone cannot detect such an argument.
+
+|Selected modules|What to look for|
+|---|---|
+|[Basic](lean/ExactResults/LiouvillianBasic.lean), [Tower](lean/ExactResults/LiouvillianTower.lean), [Closure](lean/ExactResults/LiouvillianClosure.lean)|Numerical statement, all logarithm branches, finite tower coverage and the rank increment in a strict step.|
+|[Main](lean/ExactResults/LiouvillianMain.lean), [Applications](lean/ExactResults/LiouvillianApplications.lean), [CurveDegree](lean/ExactResults/LiouvillianCurveDegree.lean)|Transfer, rational rank, the relation ideal, mixed curves and the normalized separation test.|
+|[Tangent](lean/ExactResults/LiouvillianTangent.lean), [TangentAnalytic](lean/ExactResults/LiouvillianTangentAnalytic.lean), [TangentRoots](lean/ExactResults/LiouvillianTangentRoots.lean), [Disjoint](lean/ExactResults/LiouvillianDisjoint.lean)|Exponential reduction, positive-root enumeration, independence over the ordinary closure, disjoint subfamilies and countable transcendence degree.|
+|[PowerUniversal](lean/ExactResults/LiouvillianPowerUniversal.lean), [PowerTower](lean/ExactResults/LiouvillianPowerTower.lean)|Relative independence and logarithm witnesses for nonrational self-power values with algebraic target.|
+|[FieldThreshold](lean/ExactResults/LiouvillianFieldThreshold.lean), [RowMatrix](lean/ExactResults/LiouvillianRowMatrix.lean), [Incidence](lean/ExactResults/LiouvillianIncidence.lean)|Widths, rank and order arguments under the given system or matrix assumptions. The general analytic realization is a paper proof.|
+|[CharacterCount](lean/ExactResults/LiouvillianCharacterCount.lean)|The quasipolynomial count for a specified character system. The reduction from moving varieties and the interpolation application have written proofs.|
+
+The [additional replay](scripts/liouvillian/README.md) uses Lean 4.34.1 and a separately pinned Mathlib. The [bridge and applications](scripts/liouvillian/Unconditional.lean) start by assigning `OAI.NumberTheory.Transcendence.schanuel` to `Liouvillian.SC`. The [reference report](scripts/liouvillian/replay.json) lists 838 axiom checks, including 33 entry points and the external theorem. These overlap the main audit. The source of the numerical theorem is [OpenAI's pinned development](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Schanuel.lean). The optional build uses a checked import split and runs separately from CI.
+
+The sharp strip estimates, surface arguments, the general moving-power theorem and the new applications in Section 41, including the ordinary Lambert $W$ exclusion, have written proofs. [Dependencies](docs/liouvillian/DEPENDENCIES.md) lists the numerical and geometric hypotheses.
 
 ## Monomial Riccati equations and Bessel zeros
 
 [Paper](papers/bessel/en.pdf) · [中文论文](papers/bessel/zh.pdf) · [Guide](docs/bessel.md) · [Tests](verification/test_bessel.py)
 
-Version 0.14.0 adds 48 declarations, bringing the audit to 1,342.
+Version 0.14.0 added 48 declarations, bringing the audit to 1,342.
 
 | Module | Lean statement and inputs |
 | --- | --- |

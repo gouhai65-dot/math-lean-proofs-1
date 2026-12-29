@@ -1,0 +1,4957 @@
+{
+  "edition": "v0.15.0",
+  "legend": {
+    "U": "independent of numerical SC, subject to statement hypotheses",
+    "SC": "uses numerical SC, supplied in separate Lean replay",
+    "M": "mixed, see statement and section assumptions",
+    "L3": "written proof",
+    "L4": "written proof with separate internal review",
+    "L5": "checked Lean signatures only",
+    "prior": "see ORIGINALITY.md for the A to F rubric and evidence",
+    "links": "groups locate related results, without assigning a formal proof to a whole section",
+    "conditions": "read the source line range with its standing assumptions and cited definitions"
+  },
+  "groups": [
+    {
+      "id": "T1",
+      "title": "正根编号与指数化",
+      "input": "U",
+      "level": "L5",
+      "prior": "F",
+      "scope": "对每个正整数 m，在 (mπ,mπ+π/2) 唯一一根，并穷尽全部正根。Lean 从下标 0 开始。",
+      "lean": [
+        "Tangent.exp_of_tan_eq",
+        "TangentAnalytic.range_tangentRoot",
+        "TangentAnalytic.existsUnique_tan_eq_on_branch"
+      ],
+      "formalization": "listed signatures"
+    },
+    {
+      "id": "T2",
+      "title": "引理 1",
+      "input": "SC",
+      "level": "L5",
+      "prior": "B/F",
+      "scope": "有限或任意指标的互异正根，按 z=2ix 作有理线性无关判据。",
+      "lean": [
+        "Tangent.tangent_linearIndependent",
+        "TangentRoots.tangent_arguments_independent"
+      ],
+      "formalization": "listed signatures"
+    },
+    {
+      "id": "T3",
+      "title": "塔覆盖与严格增量",
+      "input": "U",
+      "level": "L5",
+      "prior": "B/F",
+      "scope": "相对代数闭包，所有对数支，平凡步不计。允许步的严格扩张增加一个超越次数。",
+      "lean": [
+        "Tower.finite_tower_cover",
+        "Tower.closure_minimal",
+        "Closure.strict_trdeg_abs"
+      ],
+      "formalization": "listed signatures"
+    },
+    {
+      "id": "T4",
+      "title": "引理 2 与双向代数",
+      "input": "SC",
+      "level": "L5",
+      "prior": "A/B/F",
+      "scope": "各项可用不同非常值代数系数有理函数。逐项配对允许任意指标，整组双向代数版本要求有限。",
+      "lean": [
+        "Applications.rational_transfer",
+        "Main.paired_transfer",
+        "Main.coupled_transfer"
+      ],
+      "formalization": "listed signatures"
+    },
+    {
+      "id": "T5",
+      "title": "目标 T 与相对独立性",
+      "input": "SC",
+      "level": "L5",
+      "prior": "B/F",
+      "scope": "全体正根在 L 上代数无关，超越次数为 ℵ₀。互不相交子族在另一族的全部普通闭包上仍独立。",
+      "lean": [
+        "TangentRoots.tangent_all",
+        "TangentRoots.tangent_no_polynomial",
+        "TangentRoots.tangent_finite",
+        "TangentRoots.tangent_all_trdeg",
+        "TangentRoots.tangent_relative",
+        "Applications.tangent_excluded"
+      ],
+      "formalization": "listed signatures"
+    },
+    {
+      "id": "T6",
+      "title": "混合曲线与比例分类",
+      "input": "SC",
+      "level": "L5",
+      "prior": "A/B/F",
+      "scope": "混合不可约曲线，非零根，按有理比例类分开。不同曲线的次数需按变量方向比较。",
+      "lean": [
+        "Applications.curves_iff_independent",
+        "PairedRoots.paired_iff_separated",
+        "CurveDegree.curve_family_criterion",
+        "RationalRoots.rational_family_criterion"
+      ],
+      "formalization": "listed signatures"
+    },
+    {
+      "id": "T7",
+      "title": "秩与关系理想",
+      "input": "SC",
+      "level": "L5",
+      "prior": "A/B/F",
+      "scope": "配对族在 L 上的秩等于有理秩。核由有理线性式生成，代数依赖闭包等于族内的有理线性闭包。",
+      "lean": [
+        "Applications.paired_rank",
+        "Applications.paired_relations",
+        "Applications.paired_algebraic_iff",
+        "Relations.relationIdeal_finite_generators"
+      ],
+      "formalization": "listed signatures"
+    },
+    {
+      "id": "T8",
+      "title": "相对交与线性无交",
+      "input": "SC",
+      "level": "L5",
+      "prior": "B/C/F",
+      "scope": "配对族按共同有理直线计算普通闭包的交与线性无交。具体的正切根以索引集合交为准。",
+      "lean": [
+        "Main.relative_transfer",
+        "TangentFields.tangent_fields_inf",
+        "Disjoint.paired_closures_disjoint",
+        "Disjoint.tangent_fields_disjoint"
+      ],
+      "formalization": "listed signatures"
+    },
+    {
+      "id": "T9",
+      "title": "自幂的对数见证",
+      "input": "SC",
+      "level": "L5",
+      "prior": "B/C/F",
+      "scope": "限定非有理值，存在对数 u 使 x=exp u 且 exp(xu) 代数。唯一见证，对其他值及配对族的相对结论以签名为准。",
+      "lean": [
+        "PowerUniversal.power_over_all_other_values",
+        "PowerUniversal.paired_over_all_power_values",
+        "PowerTower.power_unique_branch"
+      ],
+      "formalization": "listed signatures"
+    },
+    {
+      "id": "G1",
+      "title": "有限图空间、强域和单批成本",
+      "input": "SC",
+      "level": "L3",
+      "prior": "C/D",
+      "scope": "第 1、2、6 至 8 节。强域的下集格、所有有限下集作为严格前驱集与成本表的实现。具体的解析系统到有限空间的双向对应为纸面证明。",
+      "lean": [
+        "Strength.strong_iff_covered",
+        "Trace.trace_graphClosure"
+      ],
+      "formalization": "related steps only"
+    },
+    {
+      "id": "G2",
+      "title": "日程、串行与有效恢复",
+      "input": "SC",
+      "level": "L3",
+      "prior": "C/D",
+      "scope": "第 9 至 12 节。有限步、并行与串行要区分。算法有轨迹或隔离输入条件。",
+      "lean": [
+        "FieldThreshold.field_threshold"
+      ],
+      "formalization": "related steps only"
+    },
+    {
+      "id": "G3",
+      "title": "微分、两种成本和相对日程",
+      "input": "M",
+      "level": "L3",
+      "prior": "C/D",
+      "scope": "第 27 节的代数分解及关联代数不需要 SC。两类成本同时实现及第 28 节的数值解释用 SC 和所述取等条件。Lean 模块 Incidence 只处理抽象线性部分。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "G4",
+      "title": "横截片与缺口谱",
+      "input": "SC",
+      "level": "L3",
+      "prior": "C/D",
+      "scope": "第 29 节。在给定横截片、基及拟阵秩层上，量化所有日程的例外维数并构造任意多缺口。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "G5",
+      "title": "短字符及泛性",
+      "input": "M",
+      "level": "L3",
+      "prior": "A/C/D",
+      "scope": "第 30 节有效次数界无条件。第 31 至 32 节及 33.5的泛性依赖 SC、自由旋转及指定旗标等条件。37.4 在加法像二维、n≥3、自由且严格的情形排除非泛点，未给出一般存在性。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "G6",
+      "title": "有理对应、窗口和二元刚性",
+      "input": "M",
+      "level": "L3",
+      "prior": "C/D",
+      "scope": "第 13 至 16 节。代数对应的有限界与数值根的联合秩及成本分开。后两项用 SC，二元标签需满足文中限制。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "A1",
+      "title": "格胞与全部孤立解",
+      "input": "M",
+      "level": "L3",
+      "prior": "C/D",
+      "scope": "第 3 至 4 节。主项及幂次余项不需要 SC。数值泛性使用 SC 以及投影和自由条件。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "A2",
+      "title": "单临界带最优阶",
+      "input": "U",
+      "level": "L4",
+      "prior": "C",
+      "scope": "定理 17.1 与第 41 节的第 2 小节。未积分计重，角半宽、按首项并组约定及锐性逐项见正文。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "A3",
+      "title": "嵌套方程的计数和相位",
+      "input": "M",
+      "level": "L3",
+      "prior": "C/D",
+      "scope": "第 17 至 18 节。计数与极限律不用 SC，涉及不同根的代数分类时另用 SC。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "A4",
+      "title": "相位维数、平均与平移",
+      "input": "U",
+      "level": "L3",
+      "prior": "C/D",
+      "scope": "第 19 至 24 节。孤立点、固定删集、可见性、投影与尺度条件分别见各定理。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "A5",
+      "title": "不等尺度与对数过渡",
+      "input": "U",
+      "level": "L4",
+      "prior": "C/D",
+      "scope": "第 25 至 26 节。按极限片计重，最短边、端点及边界条件不能任意删去。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "A6",
+      "title": "加法曲面与多项式图",
+      "input": "M",
+      "level": "L4",
+      "prior": "C/D",
+      "scope": "第 40 节。40.1 和 40.4 的解析结论无条件。40.5 的代数无关加强用 SC。五维例说明拓扑条件不自动成立。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "A7",
+      "title": "竖线一致界",
+      "input": "SC",
+      "level": "L4",
+      "prior": "B/C",
+      "scope": "定理 41.1。实频率有理无关，至少三项，全部系数非零。m=2 的锐界和一般插值下界无条件。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "N1",
+      "title": "特化与变动幂的维数界",
+      "input": "U",
+      "level": "L4",
+      "prior": "C/D",
+      "scope": "第 33 节的算术引理与第 34 至 36 节。34.1 的独立性、最小有理张成与商映射条件均保留。33.5 归入 G5。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "N2",
+      "title": "固定部分与额外公根",
+      "input": "U",
+      "level": "L4",
+      "prior": "C/D",
+      "scope": "37.1 至 37.3、38.1 至 38.3。可构条件每个参数纤维余维至少二，阈值以本原方向计，未给出有效值。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "N3",
+      "title": "准多项式公根与重数",
+      "input": "U",
+      "level": "L4",
+      "prior": "C/D",
+      "scope": "第 39 节。允许的有理函数幂、相位与足够大的扰动按 39.2、39.7。Lean 只覆盖给定字符系统的算术步骤。",
+      "lean": [
+        "CharacterCount.characterCount_quasipolynomial"
+      ],
+      "formalization": "related steps only"
+    },
+    {
+      "id": "N4",
+      "title": "插值与降秩",
+      "input": "U",
+      "level": "L4",
+      "prior": "C",
+      "scope": "推论 41.2 和 41.3。两族渐近充要条件及任意多项式路径的最终周期性。一般猜想未在此解决。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "N5",
+      "title": "有理反演和普通 W",
+      "input": "SC",
+      "level": "L4",
+      "prior": "B/C",
+      "scope": "定理 41.4 与推论 41.5。上限按约分后不同有限零极点的总数计算。预给根须符合有理函数假设，且不得与目标有相同的有理方向。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "N6",
+      "title": "正切幂及球 Bessel 的层级",
+      "input": "SC",
+      "level": "L3",
+      "prior": "C",
+      "scope": "41.6。两族分开，m≥1，最小反演支撑上限为 2m。",
+      "lean": [],
+      "formalization": "paper"
+    },
+    {
+      "id": "F1",
+      "title": "单一字符系统的计数",
+      "input": "U",
+      "level": "L5",
+      "prior": "F",
+      "scope": "独立的固定对数、有理函数数据、整系数方向提取正首项公因子后在 ℚ 上互素。兼容时每个剩余类上的计数等于该公因子乘常数，空集为零。",
+      "lean": [
+        "CharacterCount.characterCount_quasipolynomial",
+        "PhaseComparison.phaseValue_zpow",
+        "PolynomialPeriods.valueGCD_certificate"
+      ],
+      "formalization": "listed signatures"
+    }
+  ],
+  "article_sha256": "1a9b01f650b1d87fb2099c49744446cefc3fe36b5f7b24ed73ee2a93a0264f9b",
+  "sources": 86,
+  "sections": [
+    {
+      "section": 1,
+      "label": "sec:start",
+      "line": 34,
+      "title": [
+        "From a root to a cost table",
+        "从一个根到一张成本表"
+      ],
+      "pages": {
+        "en": 1,
+        "zh": 1
+      }
+    },
+    {
+      "section": 2,
+      "label": "sec:balanced",
+      "line": 156,
+      "title": [
+        "Finite pieces of the graph",
+        "指数图的有限部分"
+      ],
+      "pages": {
+        "en": 5,
+        "zh": 5
+      }
+    },
+    {
+      "section": 3,
+      "label": "sec:grid",
+      "line": 262,
+      "title": [
+        "Generic solutions near the period lattice",
+        "周期格附近的泛解"
+      ],
+      "pages": {
+        "en": 7,
+        "zh": 7
+      }
+    },
+    {
+      "section": 4,
+      "label": "sec:count",
+      "line": 447,
+      "title": [
+        "Counting all isolated solutions",
+        "全部孤立解的计数"
+      ],
+      "pages": {
+        "en": 14,
+        "zh": 12
+      }
+    },
+    {
+      "section": 5,
+      "label": "sec:roots",
+      "line": 590,
+      "title": [
+        "Individual curves, all their roots and changes of base",
+        "单条曲线、全体根与换基"
+      ],
+      "pages": {
+        "en": 18,
+        "zh": 15
+      }
+    },
+    {
+      "section": 6,
+      "label": "sec:order",
+      "line": 736,
+      "title": [
+        "Why the strong fields form a distributive lattice",
+        "强子域为什么构成分配格"
+      ],
+      "pages": {
+        "en": 22,
+        "zh": 19
+      }
+    },
+    {
+      "section": 7,
+      "label": "sec:make",
+      "line": 812,
+      "title": [
+        "Prescribing all strict predecessors",
+        "指定全部严格前驱"
+      ],
+      "pages": {
+        "en": 24,
+        "zh": 21
+      }
+    },
+    {
+      "section": 8,
+      "label": "sec:matrix",
+      "line": 892,
+      "title": [
+        "One rational matrix for all bases and targets",
+        "所有基域和目标共用的有理矩阵"
+      ],
+      "pages": {
+        "en": 26,
+        "zh": 22
+      }
+    },
+    {
+      "section": 9,
+      "label": "sec:width",
+      "line": 995,
+      "title": [
+        "Sharp costs for a prescribed sequence of widths",
+        "指定宽度序列的精确成本"
+      ],
+      "pages": {
+        "en": 29,
+        "zh": 25
+      }
+    },
+    {
+      "section": 10,
+      "label": "sec:serial",
+      "line": 1134,
+      "title": [
+        "Serial cost and the rank of observations",
+        "串行成本与观测量的秩"
+      ],
+      "pages": {
+        "en": 33,
+        "zh": 28
+      }
+    },
+    {
+      "section": 11,
+      "label": "sec:divisor",
+      "line": 1214,
+      "title": [
+        "From algebraic functions to a finite directed graph",
+        "从代数函数到有限有向图"
+      ],
+      "pages": {
+        "en": 35,
+        "zh": 29
+      }
+    },
+    {
+      "section": 12,
+      "label": "sec:height",
+      "line": 1403,
+      "title": [
+        "Recovering the relations from an isolated solution",
+        "由隔离解恢复关系"
+      ],
+      "pages": {
+        "en": 40,
+        "zh": 33
+      }
+    },
+    {
+      "section": 13,
+      "label": "sec:correspond",
+      "line": 1528,
+      "title": [
+        "Rational changes of coordinates and compatible roots",
+        "有理换元与相容开根"
+      ],
+      "pages": {
+        "en": 43,
+        "zh": 36
+      }
+    },
+    {
+      "section": 14,
+      "label": "sec:rankdensity",
+      "line": 1608,
+      "title": [
+        "Joint transcendence degree in growing windows",
+        "增长窗口中的联合超越次数"
+      ],
+      "pages": {
+        "en": 46,
+        "zh": 38
+      }
+    },
+    {
+      "section": 15,
+      "label": "sec:nested",
+      "line": 1682,
+      "title": [
+        "A decision problem for entire root sets",
+        "整套根集的判定问题"
+      ],
+      "pages": {
+        "en": 48,
+        "zh": 40
+      }
+    },
+    {
+      "section": 16,
+      "label": "sec:six",
+      "line": 1935,
+      "title": [
+        "Rigidity in two variables",
+        "二元情形的刚性"
+      ],
+      "pages": {
+        "en": 55,
+        "zh": 45
+      }
+    },
+    {
+      "section": 17,
+      "label": "sec:strips",
+      "line": 2072,
+      "title": [
+        "Zeros in one critical strip",
+        "一条临界带内的零点"
+      ],
+      "pages": {
+        "en": 58,
+        "zh": 48
+      }
+    },
+    {
+      "section": 18,
+      "label": "sec:laurent",
+      "line": 2269,
+      "title": [
+        "Global counts and fine phases for nested equations",
+        "嵌套方程的全圆计数与精细相位"
+      ],
+      "pages": {
+        "en": 63,
+        "zh": 52
+      }
+    },
+    {
+      "section": 19,
+      "label": "sec:global",
+      "line": 2521,
+      "title": [
+        "A uniform bound by the dimension of the phase image",
+        "由相位像维数控制的一致上界"
+      ],
+      "pages": {
+        "en": 68,
+        "zh": 57
+      }
+    },
+    {
+      "section": 20,
+      "label": "sec:deficit",
+      "line": 2675,
+      "title": [
+        "Few isolated points on a proper locus",
+        "真闭集中的孤立点上界"
+      ],
+      "pages": {
+        "en": 73,
+        "zh": 61
+      }
+    },
+    {
+      "section": 21,
+      "label": "sec:mean",
+      "line": 2853,
+      "title": [
+        "The mean distribution of exponential intersections",
+        "指数图交点的平均分布"
+      ],
+      "pages": {
+        "en": 79,
+        "zh": 65
+      }
+    },
+    {
+      "section": 22,
+      "label": "sec:transfer",
+      "line": 2983,
+      "title": [
+        "From a mean to every translate",
+        "从平均到每个平移"
+      ],
+      "pages": {
+        "en": 82,
+        "zh": 68
+      }
+    },
+    {
+      "section": 23,
+      "label": "sec:hyper",
+      "line": 3238,
+      "title": [
+        "An additive hypersurface and a moving multiplicative curve",
+        "加法超曲面与变化的乘法曲线"
+      ],
+      "pages": {
+        "en": 89,
+        "zh": 73
+      }
+    },
+    {
+      "section": 24,
+      "label": "sec:many",
+      "line": 3394,
+      "title": [
+        "Several algebraic characters and one remaining equation",
+        "多个代数字符与最后一个方程"
+      ],
+      "pages": {
+        "en": 93,
+        "zh": 77
+      }
+    },
+    {
+      "section": 25,
+      "label": "sec:surface",
+      "line": 3556,
+      "title": [
+        "A global law at unequal scales",
+        "不等尺度的全局分布律"
+      ],
+      "pages": {
+        "en": 98,
+        "zh": 80
+      }
+    },
+    {
+      "section": 26,
+      "label": "sec:log",
+      "line": 3753,
+      "title": [
+        "The transition at logarithmic size",
+        "对数尺度的过渡"
+      ],
+      "pages": {
+        "en": 103,
+        "zh": 85
+      }
+    },
+    {
+      "section": 27,
+      "label": "sec:module",
+      "line": 4149,
+      "title": [
+        "Recovering the solvable quotients from differentials",
+        "由微分恢复可求解的商"
+      ],
+      "pages": {
+        "en": 114,
+        "zh": 94
+      }
+    },
+    {
+      "section": 28,
+      "label": "sec:relative",
+      "line": 4423,
+      "title": [
+        "What an arbitrary schedule recovers",
+        "任意求解日程能恢复什么"
+      ],
+      "pages": {
+        "en": 122,
+        "zh": 100
+      }
+    },
+    {
+      "section": 29,
+      "label": "sec:local",
+      "line": 4573,
+      "title": [
+        "Transverse families and the dimension of the exceptions",
+        "横截解族和例外集的维数"
+      ],
+      "pages": {
+        "en": 125,
+        "zh": 103
+      }
+    },
+    {
+      "section": 30,
+      "label": "sec:horizontal",
+      "line": 4817,
+      "title": [
+        "Effective exclusion on the multiplicative side",
+        "乘法端的有效排除"
+      ],
+      "pages": {
+        "en": 133,
+        "zh": 109
+      }
+    },
+    {
+      "section": 31,
+      "label": "sec:exclude",
+      "line": 5055,
+      "title": [
+        "Excluding low relative rank",
+        "排除低相对秩"
+      ],
+      "pages": {
+        "en": 139,
+        "zh": 114
+      }
+    },
+    {
+      "section": 32,
+      "label": "sec:flag",
+      "line": 5248,
+      "title": [
+        "Strong points for flags of step at most three",
+        "步长至多三的旗标上的强泛点"
+      ],
+      "pages": {
+        "en": 146,
+        "zh": 119
+      }
+    },
+    {
+      "section": 33,
+      "label": "sec:specialize",
+      "line": 5377,
+      "title": [
+        "Specialization and a moving multiplicative translate",
+        "特化与变动的乘法平移"
+      ],
+      "pages": {
+        "en": 149,
+        "zh": 122
+      }
+    },
+    {
+      "section": 34,
+      "label": "sec:moving",
+      "line": 5593,
+      "title": [
+        "A dimension bound for rationally varying powers",
+        "有理变动幂的维数界"
+      ],
+      "pages": {
+        "en": 154,
+        "zh": 126
+      }
+    },
+    {
+      "section": 35,
+      "label": "sec:twoscales",
+      "line": 5800,
+      "title": [
+        "Reduction to two height scales",
+        "归约到两个高度尺度"
+      ],
+      "pages": {
+        "en": 159,
+        "zh": 130
+      }
+    },
+    {
+      "section": 36,
+      "label": "sec:bounded",
+      "line": 5966,
+      "title": [
+        "When one scale stays bounded",
+        "一个尺度有界时"
+      ],
+      "pages": {
+        "en": 164,
+        "zh": 134
+      }
+    },
+    {
+      "section": 37,
+      "label": "sec:applications",
+      "line": 6156,
+      "title": [
+        "Two applications of the dimension bound",
+        "维数界的两个应用"
+      ],
+      "pages": {
+        "en": 169,
+        "zh": 138
+      }
+    },
+    {
+      "section": 38,
+      "label": "sec:fixed",
+      "line": 6255,
+      "title": [
+        "The fixed part and all exceptional roots",
+        "固定部分与所有例外根"
+      ],
+      "pages": {
+        "en": 172,
+        "zh": 140
+      }
+    },
+    {
+      "section": 39,
+      "label": "sec:periodic",
+      "line": 6413,
+      "title": [
+        "Exact factors and periodic degree laws",
+        "精确因子与周期性次数公式"
+      ],
+      "pages": {
+        "en": 176,
+        "zh": 144
+      }
+    },
+    {
+      "section": 40,
+      "label": "sec:surfplus",
+      "line": 6602,
+      "title": [
+        "Two ways to find points on an additive surface",
+        "在加法曲面上找图点的两种方法"
+      ],
+      "pages": {
+        "en": 181,
+        "zh": 148
+      }
+    },
+    {
+      "section": 41,
+      "label": "sec:questions",
+      "line": 6922,
+      "title": [
+        "Questions about zeros, interpolation and formulas",
+        "零点、插值与公式的具体问题"
+      ],
+      "pages": {
+        "en": 190,
+        "zh": 155
+      }
+    },
+    {
+      "section": 42,
+      "label": "sec:checks",
+      "line": 7124,
+      "title": [
+        "Verification and dependencies",
+        "核验范围与依赖"
+      ],
+      "pages": {
+        "en": 196,
+        "zh": 160
+      }
+    }
+  ],
+  "entries": [
+    {
+      "number": "1.1",
+      "kind": "thm",
+      "label": "th:main",
+      "lines": [
+        71,
+        81
+      ],
+      "pages": {
+        "en": 2,
+        "zh": 2
+      },
+      "subject": "总体结构、单批及并行成本表",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "2.1",
+      "kind": "lem",
+      "label": "lem:two",
+      "lines": [
+        166,
+        169
+      ],
+      "pages": {
+        "en": 5,
+        "zh": 5
+      },
+      "subject": "取等空间的交与和",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "2.2",
+      "kind": "prop",
+      "label": "prop:analytic",
+      "lines": [
+        186,
+        189
+      ],
+      "pages": {
+        "en": 5,
+        "zh": 5
+      },
+      "subject": "孤立系统与取等扩张的对应",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "2.3",
+      "kind": "prop",
+      "label": "prop:cover",
+      "lines": [
+        214,
+        217
+      ],
+      "pages": {
+        "en": 6,
+        "zh": 6
+      },
+      "subject": "强域的有限覆盖与无交",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "2.4",
+      "kind": "lem",
+      "label": "lem:trace",
+      "lines": [
+        234,
+        242
+      ],
+      "pages": {
+        "en": 6,
+        "zh": 6
+      },
+      "subject": "普通闭包的迹",
+      "groups": [
+        "T3",
+        "G1"
+      ]
+    },
+    {
+      "number": "2.5",
+      "kind": "cor",
+      "label": "cor:free",
+      "lines": [
+        253,
+        256
+      ],
+      "pages": {
+        "en": 7,
+        "zh": 6
+      },
+      "subject": "自由性与迁移",
+      "groups": [
+        "T4",
+        "G1"
+      ]
+    },
+    {
+      "number": "3.1",
+      "kind": "thm",
+      "label": "th:grid",
+      "lines": [
+        266,
+        275
+      ],
+      "pages": {
+        "en": 7,
+        "zh": 7
+      },
+      "subject": "周期格盒内的泛解",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "3.2",
+      "kind": "lem",
+      "label": "lem:short",
+      "lines": [
+        279,
+        287
+      ],
+      "pages": {
+        "en": 8,
+        "zh": 7
+      },
+      "subject": "短乘法关系",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "3.3",
+      "kind": "lem",
+      "label": "lem:tube",
+      "lines": [
+        299,
+        302
+      ],
+      "pages": {
+        "en": 8,
+        "zh": 8
+      },
+      "subject": "格点管界",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "3.4",
+      "kind": "lem",
+      "label": "lem:cells",
+      "lines": [
+        365,
+        368
+      ],
+      "pages": {
+        "en": 10,
+        "zh": 9
+      },
+      "subject": "代数集所占格胞数",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "3.5",
+      "kind": "prop",
+      "label": "prop:sharp",
+      "lines": [
+        382,
+        385
+      ],
+      "pages": {
+        "en": 11,
+        "zh": 10
+      },
+      "subject": "低秩的格胞数",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "3.6",
+      "kind": "cor",
+      "label": "cor:product",
+      "lines": [
+        438,
+        441
+      ],
+      "pages": {
+        "en": 13,
+        "zh": 11
+      },
+      "subject": "乘积情形",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "4.1",
+      "kind": "thm",
+      "label": "th:count",
+      "lines": [
+        451,
+        461
+      ],
+      "pages": {
+        "en": 14,
+        "zh": 12
+      },
+      "subject": "全部孤立解的主项",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "4.2",
+      "kind": "lem",
+      "label": "lem:branch",
+      "lines": [
+        463,
+        466
+      ],
+      "pages": {
+        "en": 14,
+        "zh": 12
+      },
+      "subject": "无分歧片",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "4.3",
+      "kind": "lem",
+      "label": "lem:thin",
+      "lines": [
+        472,
+        481
+      ],
+      "pages": {
+        "en": 14,
+        "zh": 12
+      },
+      "subject": "薄方向",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "4.4",
+      "kind": "lem",
+      "label": "lem:far",
+      "lines": [
+        503,
+        506
+      ],
+      "pages": {
+        "en": 15,
+        "zh": 13
+      },
+      "subject": "远离中心的解",
+      "groups": [
+        "A1"
+      ]
+    },
+    {
+      "number": "5.1",
+      "kind": "thm",
+      "label": "th:paired",
+      "lines": [
+        594,
+        603
+      ],
+      "pages": {
+        "en": 18,
+        "zh": 15
+      },
+      "subject": "配对族的相对秩、交与关系",
+      "groups": [
+        "T4",
+        "T5",
+        "T7",
+        "T8"
+      ]
+    },
+    {
+      "number": "5.2",
+      "kind": "cor",
+      "label": "cor:degrees",
+      "lines": [
+        630,
+        633
+      ],
+      "pages": {
+        "en": 19,
+        "zh": 16
+      },
+      "subject": "混合曲线的次数判据",
+      "groups": [
+        "T6"
+      ]
+    },
+    {
+      "number": "5.3",
+      "kind": "prop",
+      "label": "prop:power",
+      "lines": [
+        709,
+        712
+      ],
+      "pages": {
+        "en": 22,
+        "zh": 18
+      },
+      "subject": "自幂方程的全部对数见证",
+      "groups": [
+        "T9"
+      ]
+    },
+    {
+      "number": "6.1",
+      "kind": "lem",
+      "label": "lem:triangle",
+      "lines": [
+        740,
+        749
+      ],
+      "pages": {
+        "en": 22,
+        "zh": 19
+      },
+      "subject": "三组线性无交域的分离",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "6.2",
+      "kind": "lem",
+      "label": "lem:proj",
+      "lines": [
+        758,
+        764
+      ],
+      "pages": {
+        "en": 23,
+        "zh": 19
+      },
+      "subject": "投影与分配律",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "7.1",
+      "kind": "lem",
+      "label": "lem:mark",
+      "lines": [
+        816,
+        824
+      ],
+      "pages": {
+        "en": 24,
+        "zh": 21
+      },
+      "subject": "标记已知方向",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "7.2",
+      "kind": "prop",
+      "label": "prop:cycle",
+      "lines": [
+        835,
+        847
+      ],
+      "pages": {
+        "en": 25,
+        "zh": 21
+      },
+      "subject": "增加一个环",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "7.3",
+      "kind": "cor",
+      "label": "cor:univ",
+      "lines": [
+        880,
+        883
+      ],
+      "pages": {
+        "en": 26,
+        "zh": 22
+      },
+      "subject": "任意有限严格前驱集",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "8.1",
+      "kind": "lem",
+      "label": "lem:coordinate",
+      "lines": [
+        896,
+        899
+      ],
+      "pages": {
+        "en": 26,
+        "zh": 22
+      },
+      "subject": "坐标选择",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "8.2",
+      "kind": "prop",
+      "label": "prop:coords",
+      "lines": [
+        908,
+        914
+      ],
+      "pages": {
+        "en": 27,
+        "zh": 23
+      },
+      "subject": "成本坐标化",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "8.3",
+      "kind": "cor",
+      "label": "cor:minimum",
+      "lines": [
+        964,
+        975
+      ],
+      "pages": {
+        "en": 29,
+        "zh": 24
+      },
+      "subject": "最小行数与列数",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "8.4",
+      "kind": "exmp",
+      "label": "ex:fano",
+      "lines": [
+        981,
+        990
+      ],
+      "pages": {
+        "en": 29,
+        "zh": 24
+      },
+      "subject": "Fano 例",
+      "groups": [
+        "G1"
+      ]
+    },
+    {
+      "number": "9.1",
+      "kind": "thm",
+      "label": "th:sharp",
+      "lines": [
+        1007,
+        1019
+      ],
+      "pages": {
+        "en": 30,
+        "zh": 25
+      },
+      "subject": "区分日程的精确阈值",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "9.2",
+      "kind": "cor",
+      "label": "cor:words",
+      "lines": [
+        1052,
+        1061
+      ],
+      "pages": {
+        "en": 31,
+        "zh": 26
+      },
+      "subject": "日程族包含",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "9.3",
+      "kind": "prop",
+      "label": "prop:linear",
+      "lines": [
+        1078,
+        1086
+      ],
+      "pages": {
+        "en": 31,
+        "zh": 26
+      },
+      "subject": "线性系统的有向图",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "9.4",
+      "kind": "prop",
+      "label": "prop:graphcost",
+      "lines": [
+        1103,
+        1113
+      ],
+      "pages": {
+        "en": 32,
+        "zh": 27
+      },
+      "subject": "图上的成本",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "10.1",
+      "kind": "prop",
+      "label": "prop:serial",
+      "lines": [
+        1138,
+        1148
+      ],
+      "pages": {
+        "en": 33,
+        "zh": 28
+      },
+      "subject": "串行求解",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "10.2",
+      "kind": "lem",
+      "label": "lem:layer",
+      "lines": [
+        1157,
+        1166
+      ],
+      "pages": {
+        "en": 33,
+        "zh": 28
+      },
+      "subject": "层与简单扩张",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "10.3",
+      "kind": "cor",
+      "label": "cor:atoms",
+      "lines": [
+        1172,
+        1175
+      ],
+      "pages": {
+        "en": 34,
+        "zh": 28
+      },
+      "subject": "原子",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "10.4",
+      "kind": "prop",
+      "label": "prop:algorithm",
+      "lines": [
+        1185,
+        1188
+      ],
+      "pages": {
+        "en": 34,
+        "zh": 29
+      },
+      "subject": "已知轨迹上的算法",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "11.1",
+      "kind": "thm",
+      "label": "th:divisor",
+      "lines": [
+        1218,
+        1231
+      ],
+      "pages": {
+        "en": 35,
+        "zh": 30
+      },
+      "subject": "除子与有限秩一数据",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "11.2",
+      "kind": "thm",
+      "label": "th:rows",
+      "lines": [
+        1289,
+        1299
+      ],
+      "pages": {
+        "en": 37,
+        "zh": 31
+      },
+      "subject": "行系统的下集",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "11.3",
+      "kind": "thm",
+      "label": "th:integer",
+      "lines": [
+        1316,
+        1319
+      ],
+      "pages": {
+        "en": 38,
+        "zh": 32
+      },
+      "subject": "整系数正实实现",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "11.4",
+      "kind": "thm",
+      "label": "th:partition",
+      "lines": [
+        1364,
+        1379
+      ],
+      "pages": {
+        "en": 39,
+        "zh": 32
+      },
+      "subject": "按坐标相等关系分类",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "12.1",
+      "kind": "thm",
+      "label": "th:height",
+      "lines": [
+        1407,
+        1424
+      ],
+      "pages": {
+        "en": 40,
+        "zh": 33
+      },
+      "subject": "有理跨度的高度",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "12.2",
+      "kind": "thm",
+      "label": "th:decide",
+      "lines": [
+        1478,
+        1481
+      ],
+      "pages": {
+        "en": 41,
+        "zh": 35
+      },
+      "subject": "隔离盒内完整关系",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "12.3",
+      "kind": "rem",
+      "label": "rem:chain",
+      "lines": [
+        1504,
+        1507
+      ],
+      "pages": {
+        "en": 43,
+        "zh": 36
+      },
+      "subject": "链的输入",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "12.4",
+      "kind": "exmp",
+      "label": "ex:height",
+      "lines": [
+        1509,
+        1526
+      ],
+      "pages": {
+        "en": 43,
+        "zh": 36
+      },
+      "subject": "高度例",
+      "groups": [
+        "G2"
+      ]
+    },
+    {
+      "number": "13.1",
+      "kind": "thm",
+      "label": "th:correspond",
+      "lines": [
+        1541,
+        1544
+      ],
+      "pages": {
+        "en": 44,
+        "zh": 36
+      },
+      "subject": "有理对应数的锐界",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "13.2",
+      "kind": "lem",
+      "label": "lem:phase",
+      "lines": [
+        1596,
+        1599
+      ],
+      "pages": {
+        "en": 45,
+        "zh": 38
+      },
+      "subject": "同时消去有限相位",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "14.1",
+      "kind": "thm",
+      "label": "th:rankdensity",
+      "lines": [
+        1612,
+        1620
+      ],
+      "pages": {
+        "en": 46,
+        "zh": 38
+      },
+      "subject": "增长窗口下的联合超越次数",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "14.2",
+      "kind": "prop",
+      "label": "prop:best",
+      "lines": [
+        1653,
+        1665
+      ],
+      "pages": {
+        "en": 47,
+        "zh": 39
+      },
+      "subject": "最佳量级",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "15.1",
+      "kind": "thm",
+      "label": "th:list",
+      "lines": [
+        1702,
+        1705
+      ],
+      "pages": {
+        "en": 49,
+        "zh": 40
+      },
+      "subject": "根集判定",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "15.2",
+      "kind": "lem",
+      "label": "lem:nonzero",
+      "lines": [
+        1711,
+        1714
+      ],
+      "pages": {
+        "en": 49,
+        "zh": 40
+      },
+      "subject": "指数函数的独立",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "15.3",
+      "kind": "lem",
+      "label": "lem:finiteh",
+      "lines": [
+        1772,
+        1775
+      ],
+      "pages": {
+        "en": 50,
+        "zh": 42
+      },
+      "subject": "有限检验表",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "15.4",
+      "kind": "prop",
+      "label": "prop:scale",
+      "lines": [
+        1809,
+        1828
+      ],
+      "pages": {
+        "en": 51,
+        "zh": 43
+      },
+      "subject": "比例对应",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "15.5",
+      "kind": "cor",
+      "label": "cor:twosigns",
+      "lines": [
+        1842,
+        1848
+      ],
+      "pages": {
+        "en": 52,
+        "zh": 43
+      },
+      "subject": "正负号",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "15.6",
+      "kind": "thm",
+      "label": "th:twoexact",
+      "lines": [
+        1898,
+        1918
+      ],
+      "pages": {
+        "en": 54,
+        "zh": 45
+      },
+      "subject": "显式族的精确宽度",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "16.1",
+      "kind": "thm",
+      "label": "th:six",
+      "lines": [
+        1946,
+        1949
+      ],
+      "pages": {
+        "en": 55,
+        "zh": 45
+      },
+      "subject": "同跨度至多六类",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "16.2",
+      "kind": "thm",
+      "label": "th:triple",
+      "lines": [
+        1990,
+        1998
+      ],
+      "pages": {
+        "en": 56,
+        "zh": 46
+      },
+      "subject": "至多三个标量及全部关系",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "16.3",
+      "kind": "cor",
+      "label": "cor:pairs",
+      "lines": [
+        2054,
+        2063
+      ],
+      "pages": {
+        "en": 58,
+        "zh": 48
+      },
+      "subject": "配对自对应",
+      "groups": [
+        "G6"
+      ]
+    },
+    {
+      "number": "17.1",
+      "kind": "thm",
+      "label": "th:strip",
+      "lines": [
+        2091,
+        2101
+      ],
+      "pages": {
+        "en": 58,
+        "zh": 48
+      },
+      "subject": "单带与全圆的最佳余项",
+      "groups": [
+        "A2"
+      ]
+    },
+    {
+      "number": "17.2",
+      "kind": "lem",
+      "label": "lem:small",
+      "lines": [
+        2107,
+        2114
+      ],
+      "pages": {
+        "en": 59,
+        "zh": 49
+      },
+      "subject": "零点上界与远离零点的模下界",
+      "groups": [
+        "A2"
+      ]
+    },
+    {
+      "number": "17.3",
+      "kind": "thm",
+      "label": "th:poly",
+      "lines": [
+        2137,
+        2151
+      ],
+      "pages": {
+        "en": 60,
+        "zh": 49
+      },
+      "subject": "分方向的多项式计数",
+      "groups": [
+        "A2"
+      ]
+    },
+    {
+      "number": "17.4",
+      "kind": "cor",
+      "label": "th:pole",
+      "lines": [
+        2213,
+        2216
+      ],
+      "pages": {
+        "en": 62,
+        "zh": 51
+      },
+      "subject": "极点附近的精细计数",
+      "groups": [
+        "A3"
+      ]
+    },
+    {
+      "number": "17.5",
+      "kind": "prop",
+      "label": "prop:thin",
+      "lines": [
+        2225,
+        2245
+      ],
+      "pages": {
+        "en": 62,
+        "zh": 51
+      },
+      "subject": "窄带余项的精细例",
+      "groups": [
+        "A2"
+      ]
+    },
+    {
+      "number": "18.1",
+      "kind": "thm",
+      "label": "th:laurent",
+      "lines": [
+        2286,
+        2302
+      ],
+      "pages": {
+        "en": 63,
+        "zh": 52
+      },
+      "subject": "嵌套 Laurent 方程全圆渐近",
+      "groups": [
+        "A3"
+      ]
+    },
+    {
+      "number": "18.2",
+      "kind": "thm",
+      "label": "th:phase",
+      "lines": [
+        2423,
+        2439
+      ],
+      "pages": {
+        "en": 66,
+        "zh": 55
+      },
+      "subject": "精细相位分布",
+      "groups": [
+        "A3"
+      ]
+    },
+    {
+      "number": "18.3",
+      "kind": "prop",
+      "label": "prop:alllabels",
+      "lines": [
+        2481,
+        2489
+      ],
+      "pages": {
+        "en": 67,
+        "zh": 56
+      },
+      "subject": "全部标签",
+      "groups": [
+        "A3"
+      ]
+    },
+    {
+      "number": "18.4",
+      "kind": "exmp",
+      "label": "ex:split",
+      "lines": [
+        2495,
+        2519
+      ],
+      "pages": {
+        "en": 68,
+        "zh": 56
+      },
+      "subject": "分裂实例",
+      "groups": [
+        "A3"
+      ]
+    },
+    {
+      "number": "19.1",
+      "kind": "thm",
+      "label": "th:global",
+      "lines": [
+        2526,
+        2535
+      ],
+      "pages": {
+        "en": 68,
+        "zh": 57
+      },
+      "subject": "相位维数上界",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "19.2",
+      "kind": "cor",
+      "label": "cor:allbox",
+      "lines": [
+        2592,
+        2595
+      ],
+      "pages": {
+        "en": 71,
+        "zh": 59
+      },
+      "subject": "盒内计数",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "19.3",
+      "kind": "thm",
+      "label": "th:tube",
+      "lines": [
+        2599,
+        2607
+      ],
+      "pages": {
+        "en": 71,
+        "zh": 59
+      },
+      "subject": "薄邻域",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "19.4",
+      "kind": "thm",
+      "label": "th:unequal",
+      "lines": [
+        2645,
+        2648
+      ],
+      "pages": {
+        "en": 72,
+        "zh": 60
+      },
+      "subject": "不同尺度的窗口",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "20.1",
+      "kind": "thm",
+      "label": "th:exceptional",
+      "lines": [
+        2680,
+        2699
+      ],
+      "pages": {
+        "en": 73,
+        "zh": 61
+      },
+      "subject": "真子簇上的孤立解",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "20.2",
+      "kind": "lem",
+      "label": "lem:onecell",
+      "lines": [
+        2706,
+        2709
+      ],
+      "pages": {
+        "en": 74,
+        "zh": 61
+      },
+      "subject": "单个胞腔",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "20.3",
+      "kind": "cor",
+      "label": "cor:curvebound",
+      "lines": [
+        2715,
+        2718
+      ],
+      "pages": {
+        "en": 74,
+        "zh": 61
+      },
+      "subject": "曲线上界",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "20.4",
+      "kind": "lem",
+      "label": "lem:HP",
+      "lines": [
+        2733,
+        2742
+      ],
+      "pages": {
+        "en": 75,
+        "zh": 62
+      },
+      "subject": "分块与维数损失",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "20.5",
+      "kind": "lem",
+      "label": "lem:lattice",
+      "lines": [
+        2776,
+        2779
+      ],
+      "pages": {
+        "en": 76,
+        "zh": 63
+      },
+      "subject": "平面曲线格点",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "20.6",
+      "kind": "rem",
+      "label": null,
+      "lines": [
+        2810,
+        2813
+      ],
+      "pages": {
+        "en": 78,
+        "zh": 64
+      },
+      "subject": "格点条件",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "20.7",
+      "kind": "lem",
+      "label": "lem:rot",
+      "lines": [
+        2835,
+        2838
+      ],
+      "pages": {
+        "en": 79,
+        "zh": 65
+      },
+      "subject": "旋转性",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "20.8",
+      "kind": "cor",
+      "label": "cor:remove",
+      "lines": [
+        2844,
+        2847
+      ],
+      "pages": {
+        "en": 79,
+        "zh": 65
+      },
+      "subject": "删集",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "21.1",
+      "kind": "thm",
+      "label": "th:mean",
+      "lines": [
+        2899,
+        2914
+      ],
+      "pages": {
+        "en": 80,
+        "zh": 66
+      },
+      "subject": "平均分布",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "22.1",
+      "kind": "thm",
+      "label": "th:transport",
+      "lines": [
+        2994,
+        3008
+      ],
+      "pages": {
+        "en": 83,
+        "zh": 68
+      },
+      "subject": "从平均过渡到每个平移",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "22.2",
+      "kind": "lem",
+      "label": "lem:tracking",
+      "lines": [
+        3015,
+        3023
+      ],
+      "pages": {
+        "en": 83,
+        "zh": 68
+      },
+      "subject": "解析片跟踪",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "22.3",
+      "kind": "lem",
+      "label": "lem:holder",
+      "lines": [
+        3088,
+        3095
+      ],
+      "pages": {
+        "en": 85,
+        "zh": 70
+      },
+      "subject": "连续性估计",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "22.4",
+      "kind": "cor",
+      "label": "cor:visible",
+      "lines": [
+        3151,
+        3154
+      ],
+      "pages": {
+        "en": 87,
+        "zh": 71
+      },
+      "subject": "可见性",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "22.5",
+      "kind": "lem",
+      "label": "lem:balance",
+      "lines": [
+        3168,
+        3177
+      ],
+      "pages": {
+        "en": 87,
+        "zh": 72
+      },
+      "subject": "锥的平衡",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "22.6",
+      "kind": "prop",
+      "label": "prop:link",
+      "lines": [
+        3199,
+        3207
+      ],
+      "pages": {
+        "en": 88,
+        "zh": 72
+      },
+      "subject": "无基点的链接判据",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "22.7",
+      "kind": "rem",
+      "label": null,
+      "lines": [
+        3225,
+        3236
+      ],
+      "pages": {
+        "en": 89,
+        "zh": 73
+      },
+      "subject": "局部化与基点",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "23.1",
+      "kind": "thm",
+      "label": "th:hyper",
+      "lines": [
+        3249,
+        3252
+      ],
+      "pages": {
+        "en": 89,
+        "zh": 73
+      },
+      "subject": "加法超曲面与移动曲线",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "24.1",
+      "kind": "thm",
+      "label": "th:many",
+      "lines": [
+        3416,
+        3424
+      ],
+      "pages": {
+        "en": 94,
+        "zh": 77
+      },
+      "subject": "多个代数字符加一式",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "24.2",
+      "kind": "lem",
+      "label": "lem:perperiod",
+      "lines": [
+        3457,
+        3467
+      ],
+      "pages": {
+        "en": 95,
+        "zh": 78
+      },
+      "subject": "逐周期盒计数",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "24.3",
+      "kind": "prop",
+      "label": "prop:localmany",
+      "lines": [
+        3513,
+        3525
+      ],
+      "pages": {
+        "en": 97,
+        "zh": 80
+      },
+      "subject": "局部计数",
+      "groups": [
+        "A4"
+      ]
+    },
+    {
+      "number": "25.1",
+      "kind": "thm",
+      "label": "th:manyglobal",
+      "lines": [
+        3574,
+        3588
+      ],
+      "pages": {
+        "en": 98,
+        "zh": 81
+      },
+      "subject": "混合尺度的全局律",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "25.2",
+      "kind": "lem",
+      "label": "lem:manytail",
+      "lines": [
+        3592,
+        3595
+      ],
+      "pages": {
+        "en": 99,
+        "zh": 81
+      },
+      "subject": "尾部控制",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "25.3",
+      "kind": "rem",
+      "label": null,
+      "lines": [
+        3690,
+        3693
+      ],
+      "pages": {
+        "en": 102,
+        "zh": 84
+      },
+      "subject": "边界",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "25.4",
+      "kind": "cor",
+      "label": "cor:surface",
+      "lines": [
+        3697,
+        3717
+      ],
+      "pages": {
+        "en": 102,
+        "zh": 84
+      },
+      "subject": "曲面的精确增长阶",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "25.5",
+      "kind": "exmp",
+      "label": "ex:surfacepowers",
+      "lines": [
+        3729,
+        3751
+      ],
+      "pages": {
+        "en": 103,
+        "zh": 85
+      },
+      "subject": "幂曲面",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "26.1",
+      "kind": "thm",
+      "label": "th:loglaw",
+      "lines": [
+        3773,
+        3786
+      ],
+      "pages": {
+        "en": 104,
+        "zh": 85
+      },
+      "subject": "对数尺度过渡",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "26.2",
+      "kind": "lem",
+      "label": "lem:affineslice",
+      "lines": [
+        3857,
+        3860
+      ],
+      "pages": {
+        "en": 106,
+        "zh": 87
+      },
+      "subject": "仿射切片",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "26.3",
+      "kind": "lem",
+      "label": "lem:mixreal",
+      "lines": [
+        3871,
+        3880
+      ],
+      "pages": {
+        "en": 106,
+        "zh": 88
+      },
+      "subject": "实剪切混合项",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "26.4",
+      "kind": "cor",
+      "label": "cor:mixpos",
+      "lines": [
+        3967,
+        3970
+      ],
+      "pages": {
+        "en": 109,
+        "zh": 90
+      },
+      "subject": "正性",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "26.5",
+      "kind": "exmp",
+      "label": "ex:logcritical",
+      "lines": [
+        3982,
+        3992
+      ],
+      "pages": {
+        "en": 110,
+        "zh": 90
+      },
+      "subject": "临界尺度",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "26.6",
+      "kind": "thm",
+      "label": "th:ends",
+      "lines": [
+        4021,
+        4039
+      ],
+      "pages": {
+        "en": 111,
+        "zh": 91
+      },
+      "subject": "多端的误差",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "26.7",
+      "kind": "exmp",
+      "label": "ex:edge",
+      "lines": [
+        4091,
+        4105
+      ],
+      "pages": {
+        "en": 112,
+        "zh": 92
+      },
+      "subject": "边缘例",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "26.8",
+      "kind": "prop",
+      "label": "prop:movingshell",
+      "lines": [
+        4109,
+        4112
+      ],
+      "pages": {
+        "en": 112,
+        "zh": 93
+      },
+      "subject": "移动壳层",
+      "groups": [
+        "A5"
+      ]
+    },
+    {
+      "number": "27.1",
+      "kind": "lem",
+      "label": "lem:residues",
+      "lines": [
+        4167,
+        4170
+      ],
+      "pages": {
+        "en": 114,
+        "zh": 94
+      },
+      "subject": "留数",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "27.2",
+      "kind": "prop",
+      "label": "prop:defect",
+      "lines": [
+        4183,
+        4191
+      ],
+      "pages": {
+        "en": 115,
+        "zh": 94
+      },
+      "subject": "维数亏损极值与旋转商",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "27.3",
+      "kind": "lem",
+      "label": "lem:jac",
+      "lines": [
+        4227,
+        4230
+      ],
+      "pages": {
+        "en": 116,
+        "zh": 95
+      },
+      "subject": "Jacobian 与子模",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "27.4",
+      "kind": "thm",
+      "label": "th:split",
+      "lines": [
+        4236,
+        4239
+      ],
+      "pages": {
+        "en": 116,
+        "zh": 95
+      },
+      "subject": "绝对单性与无重性",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "27.5",
+      "kind": "thm",
+      "label": "th:incidence",
+      "lines": [
+        4289,
+        4313
+      ],
+      "pages": {
+        "en": 117,
+        "zh": 97
+      },
+      "subject": "关联代数与两类成本",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "27.6",
+      "kind": "exmp",
+      "label": "ex:costpair",
+      "lines": [
+        4333,
+        4343
+      ],
+      "pages": {
+        "en": 118,
+        "zh": 98
+      },
+      "subject": "两种成本",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "27.7",
+      "kind": "exmp",
+      "label": "ex:parameter",
+      "lines": [
+        4345,
+        4351
+      ],
+      "pages": {
+        "en": 119,
+        "zh": 98
+      },
+      "subject": "随参数变化的例子",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "27.8",
+      "kind": "prop",
+      "label": "prop:finitejet",
+      "lines": [
+        4353,
+        4362
+      ],
+      "pages": {
+        "en": 119,
+        "zh": 98
+      },
+      "subject": "有限阶数据",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "27.9",
+      "kind": "rem",
+      "label": "rem:reduced",
+      "lines": [
+        4377,
+        4383
+      ],
+      "pages": {
+        "en": 120,
+        "zh": 99
+      },
+      "subject": "约化",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "27.10",
+      "kind": "thm",
+      "label": "th:twocolors",
+      "lines": [
+        4390,
+        4399
+      ],
+      "pages": {
+        "en": 121,
+        "zh": 99
+      },
+      "subject": "两张秩表的同时实现",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "28.1",
+      "kind": "thm",
+      "label": "th:relative",
+      "lines": [
+        4453,
+        4464
+      ],
+      "pages": {
+        "en": 122,
+        "zh": 101
+      },
+      "subject": "任意日程的精确交域",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "28.2",
+      "kind": "cor",
+      "label": "cor:obs",
+      "lines": [
+        4545,
+        4560
+      ],
+      "pages": {
+        "en": 125,
+        "zh": 102
+      },
+      "subject": "观测量",
+      "groups": [
+        "G3"
+      ]
+    },
+    {
+      "number": "29.1",
+      "kind": "lem",
+      "label": "lem:rankgraphs",
+      "lines": [
+        4586,
+        4589
+      ],
+      "pages": {
+        "en": 126,
+        "zh": 103
+      },
+      "subject": "拟阵秩与图覆盖",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "29.2",
+      "kind": "thm",
+      "label": "th:chart",
+      "lines": [
+        4609,
+        4615
+      ],
+      "pages": {
+        "en": 126,
+        "zh": 104
+      },
+      "subject": "横截片秩分层",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "29.3",
+      "kind": "prop",
+      "label": "prop:leaf",
+      "lines": [
+        4635,
+        4638
+      ],
+      "pages": {
+        "en": 127,
+        "zh": 105
+      },
+      "subject": "解析叶",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "29.4",
+      "kind": "exmp",
+      "label": null,
+      "lines": [
+        4647,
+        4650
+      ],
+      "pages": {
+        "en": 128,
+        "zh": 105
+      },
+      "subject": "自由维数例",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "29.5",
+      "kind": "cor",
+      "label": "cor:shared",
+      "lines": [
+        4652,
+        4665
+      ],
+      "pages": {
+        "en": 128,
+        "zh": 105
+      },
+      "subject": "共同取等",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "29.6",
+      "kind": "cor",
+      "label": "cor:sharpfailure",
+      "lines": [
+        4686,
+        4689
+      ],
+      "pages": {
+        "en": 129,
+        "zh": 106
+      },
+      "subject": "例外集精确维数",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "29.7",
+      "kind": "prop",
+      "label": "prop:hull",
+      "lines": [
+        4704,
+        4715
+      ],
+      "pages": {
+        "en": 129,
+        "zh": 106
+      },
+      "subject": "最小强空间",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "29.8",
+      "kind": "thm",
+      "label": "th:loss",
+      "lines": [
+        4733,
+        4741
+      ],
+      "pages": {
+        "en": 130,
+        "zh": 107
+      },
+      "subject": "超越次数损失",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "29.9",
+      "kind": "cor",
+      "label": "cor:gaps",
+      "lines": [
+        4761,
+        4769
+      ],
+      "pages": {
+        "en": 131,
+        "zh": 108
+      },
+      "subject": "谱的缺口",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "29.10",
+      "kind": "thm",
+      "label": "th:manygaps",
+      "lines": [
+        4778,
+        4787
+      ],
+      "pages": {
+        "en": 132,
+        "zh": 108
+      },
+      "subject": "任意多缺口的实现",
+      "groups": [
+        "G4"
+      ]
+    },
+    {
+      "number": "30.1",
+      "kind": "lem",
+      "label": "lem:conormal",
+      "lines": [
+        4830,
+        4833
+      ],
+      "pages": {
+        "en": 133,
+        "zh": 109
+      },
+      "subject": "余法向",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "30.2",
+      "kind": "thm",
+      "label": "th:weak",
+      "lines": [
+        4880,
+        4889
+      ],
+      "pages": {
+        "en": 135,
+        "zh": 111
+      },
+      "subject": "短整字符的有效锐界",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "30.3",
+      "kind": "cor",
+      "label": "cor:localcit",
+      "lines": [
+        4962,
+        4970
+      ],
+      "pages": {
+        "en": 137,
+        "zh": 112
+      },
+      "subject": "局部交定理",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "30.4",
+      "kind": "exmp",
+      "label": "ex:freequadratic",
+      "lines": [
+        4976,
+        4992
+      ],
+      "pages": {
+        "en": 138,
+        "zh": 113
+      },
+      "subject": "自由二次例",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "30.5",
+      "kind": "cor",
+      "label": "cor:freeheight",
+      "lines": [
+        4994,
+        5002
+      ],
+      "pages": {
+        "en": 138,
+        "zh": 113
+      },
+      "subject": "自由情形的界",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "30.6",
+      "kind": "cor",
+      "label": "cor:boundedlist",
+      "lines": [
+        5021,
+        5027
+      ],
+      "pages": {
+        "en": 139,
+        "zh": 113
+      },
+      "subject": "统一有限表",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "31.1",
+      "kind": "prop",
+      "label": "prop:finite",
+      "lines": [
+        5062,
+        5065
+      ],
+      "pages": {
+        "en": 140,
+        "zh": 114
+      },
+      "subject": "固定秩零层不稠密",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "31.2",
+      "kind": "lem",
+      "label": "lem:horizontal",
+      "lines": [
+        5111,
+        5118
+      ],
+      "pages": {
+        "en": 142,
+        "zh": 116
+      },
+      "subject": "水平异常构型",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "31.3",
+      "kind": "prop",
+      "label": "prop:lowrank",
+      "lines": [
+        5124,
+        5134
+      ],
+      "pages": {
+        "en": 142,
+        "zh": 116
+      },
+      "subject": "相对秩限制",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "31.4",
+      "kind": "lem",
+      "label": "lem:ruling",
+      "lines": [
+        5161,
+        5164
+      ],
+      "pages": {
+        "en": 143,
+        "zh": 117
+      },
+      "subject": "秩一族的参数化",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "31.5",
+      "kind": "thm",
+      "label": "th:densegeneric",
+      "lines": [
+        5181,
+        5184
+      ],
+      "pages": {
+        "en": 143,
+        "zh": 117
+      },
+      "subject": "曲面泛性初步判据",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "32.1",
+      "kind": "thm",
+      "label": "th:flag",
+      "lines": [
+        5253,
+        5259
+      ],
+      "pages": {
+        "en": 146,
+        "zh": 119
+      },
+      "subject": "步长至多三的旗标",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "32.2",
+      "kind": "thm",
+      "label": "th:baseloss",
+      "lines": [
+        5338,
+        5355
+      ],
+      "pages": {
+        "en": 148,
+        "zh": 121
+      },
+      "subject": "换基的损失",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "33.1",
+      "kind": "lem",
+      "label": "lem:jointspec",
+      "lines": [
+        5392,
+        5404
+      ],
+      "pages": {
+        "en": 150,
+        "zh": 122
+      },
+      "subject": "同时特化",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "33.2",
+      "kind": "lem",
+      "label": "lem:dirichleth",
+      "lines": [
+        5437,
+        5445
+      ],
+      "pages": {
+        "en": 151,
+        "zh": 123
+      },
+      "subject": "余陪集外的高度估计",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "33.3",
+      "kind": "thm",
+      "label": "th:cancel",
+      "lines": [
+        5474,
+        5483
+      ],
+      "pages": {
+        "en": 152,
+        "zh": 124
+      },
+      "subject": "格指数消去",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "33.4",
+      "kind": "cor",
+      "label": "cor:complexasz",
+      "lines": [
+        5531,
+        5534
+      ],
+      "pages": {
+        "en": 153,
+        "zh": 125
+      },
+      "subject": "复系数稀疏交的界",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "33.5",
+      "kind": "cor",
+      "label": "cor:absoluteline",
+      "lines": [
+        5540,
+        5543
+      ],
+      "pages": {
+        "en": 153,
+        "zh": 125
+      },
+      "subject": "绝对秩一例外",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "33.6",
+      "kind": "prop",
+      "label": "prop:growth",
+      "lines": [
+        5554,
+        5562
+      ],
+      "pages": {
+        "en": 154,
+        "zh": 125
+      },
+      "subject": "移动系数的高度增长",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "34.1",
+      "kind": "thm",
+      "label": "th:moving",
+      "lines": [
+        5598,
+        5614
+      ],
+      "pages": {
+        "en": 155,
+        "zh": 126
+      },
+      "subject": "有理变化的幂与纤维维数",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "34.2",
+      "kind": "exmp",
+      "label": "ex:moving",
+      "lines": [
+        5616,
+        5622
+      ],
+      "pages": {
+        "en": 155,
+        "zh": 126
+      },
+      "subject": "移动例",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "34.3",
+      "kind": "cor",
+      "label": "cor:finitetrace",
+      "lines": [
+        5624,
+        5627
+      ],
+      "pages": {
+        "en": 155,
+        "zh": 126
+      },
+      "subject": "有限迹",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "34.4",
+      "kind": "cor",
+      "label": "cor:movinggcd",
+      "lines": [
+        5633,
+        5642
+      ],
+      "pages": {
+        "en": 155,
+        "zh": 127
+      },
+      "subject": "非挠公根",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "34.5",
+      "kind": "lem",
+      "label": "lem:productrank",
+      "lines": [
+        5664,
+        5673
+      ],
+      "pages": {
+        "en": 156,
+        "zh": 127
+      },
+      "subject": "子乘积秩",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "34.6",
+      "kind": "lem",
+      "label": "lem:flags",
+      "lines": [
+        5711,
+        5720
+      ],
+      "pages": {
+        "en": 157,
+        "zh": 128
+      },
+      "subject": "赋值楔积",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "34.7",
+      "kind": "lem",
+      "label": "lem:uniformflag",
+      "lines": [
+        5739,
+        5749
+      ],
+      "pages": {
+        "en": 158,
+        "zh": 129
+      },
+      "subject": "一致的旗标估计",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "34.8",
+      "kind": "lem",
+      "label": "lem:weightedheight",
+      "lines": [
+        5764,
+        5778
+      ],
+      "pages": {
+        "en": 158,
+        "zh": 129
+      },
+      "subject": "加权高度",
+      "groups": [
+        "N1"
+      ]
+    },
+    {
+      "number": "37.1",
+      "kind": "cor",
+      "label": "cor:construct",
+      "lines": [
+        6168,
+        6174
+      ],
+      "pages": {
+        "en": 170,
+        "zh": 138
+      },
+      "subject": "可构集的群外排除",
+      "groups": [
+        "N2"
+      ]
+    },
+    {
+      "number": "37.2",
+      "kind": "thm",
+      "label": "th:gcd",
+      "lines": [
+        6180,
+        6189
+      ],
+      "pages": {
+        "en": 170,
+        "zh": 138
+      },
+      "subject": "代入后的公因子",
+      "groups": [
+        "N2"
+      ]
+    },
+    {
+      "number": "37.3",
+      "kind": "exmp",
+      "label": "ex:linearlarge",
+      "lines": [
+        6205,
+        6214
+      ],
+      "pages": {
+        "en": 171,
+        "zh": 139
+      },
+      "subject": "大指数例",
+      "groups": [
+        "N2"
+      ]
+    },
+    {
+      "number": "37.4",
+      "kind": "thm",
+      "label": "th:p2all",
+      "lines": [
+        6239,
+        6242
+      ],
+      "pages": {
+        "en": 172,
+        "zh": 140
+      },
+      "subject": "加法曲面的一致泛性",
+      "groups": [
+        "G5"
+      ]
+    },
+    {
+      "number": "38.1",
+      "kind": "thm",
+      "label": "th:fixedpart",
+      "lines": [
+        6273,
+        6287
+      ],
+      "pages": {
+        "en": 173,
+        "zh": 140
+      },
+      "subject": "固定部分与全体根",
+      "groups": [
+        "N2"
+      ]
+    },
+    {
+      "number": "38.2",
+      "kind": "lem",
+      "label": "lem:amplify",
+      "lines": [
+        6294,
+        6297
+      ],
+      "pages": {
+        "en": 173,
+        "zh": 141
+      },
+      "subject": "大幂次检验",
+      "groups": [
+        "N2"
+      ]
+    },
+    {
+      "number": "38.3",
+      "kind": "lem",
+      "label": "lem:ratios",
+      "lines": [
+        6342,
+        6350
+      ],
+      "pages": {
+        "en": 174,
+        "zh": 142
+      },
+      "subject": "最小消失块的比",
+      "groups": [
+        "N2"
+      ]
+    },
+    {
+      "number": "39.1",
+      "kind": "cor",
+      "label": "cor:binomials",
+      "lines": [
+        6418,
+        6432
+      ],
+      "pages": {
+        "en": 177,
+        "zh": 144
+      },
+      "subject": "二项式分解",
+      "groups": [
+        "N3"
+      ]
+    },
+    {
+      "number": "39.2",
+      "kind": "thm",
+      "label": "th:quasi",
+      "lines": [
+        6447,
+        6470
+      ],
+      "pages": {
+        "en": 177,
+        "zh": 144
+      },
+      "subject": "次数与重数的最终准多项式",
+      "groups": [
+        "N3"
+      ]
+    },
+    {
+      "number": "39.3",
+      "kind": "cor",
+      "label": "cor:codimdegree",
+      "lines": [
+        6503,
+        6506
+      ],
+      "pages": {
+        "en": 179,
+        "zh": 146
+      },
+      "subject": "余维控制次数",
+      "groups": [
+        "N3"
+      ]
+    },
+    {
+      "number": "39.4",
+      "kind": "cor",
+      "label": "cor:polyexp",
+      "lines": [
+        6512,
+        6521
+      ],
+      "pages": {
+        "en": 179,
+        "zh": 146
+      },
+      "subject": "任意多项式指数",
+      "groups": [
+        "N3"
+      ]
+    },
+    {
+      "number": "39.5",
+      "kind": "exmp",
+      "label": "ex:sharpquasi",
+      "lines": [
+        6527,
+        6535
+      ],
+      "pages": {
+        "en": 179,
+        "zh": 146
+      },
+      "subject": "锐界与单根",
+      "groups": [
+        "N3"
+      ]
+    },
+    {
+      "number": "39.6",
+      "kind": "exmp",
+      "label": "ex:sharpH",
+      "lines": [
+        6537,
+        6540
+      ],
+      "pages": {
+        "en": 180,
+        "zh": 146
+      },
+      "subject": "高度门槛的锐性",
+      "groups": [
+        "N3"
+      ]
+    },
+    {
+      "number": "39.7",
+      "kind": "thm",
+      "label": "th:irregular",
+      "lines": [
+        6544,
+        6558
+      ],
+      "pages": {
+        "en": 180,
+        "zh": 146
+      },
+      "subject": "无界挠阶与任意大指数",
+      "groups": [
+        "N3"
+      ]
+    },
+    {
+      "number": "39.8",
+      "kind": "cor",
+      "label": "cor:divper",
+      "lines": [
+        6588,
+        6596
+      ],
+      "pages": {
+        "en": 181,
+        "zh": 147
+      },
+      "subject": "整除和布尔条件",
+      "groups": [
+        "N3"
+      ]
+    },
+    {
+      "number": "40.1",
+      "kind": "thm",
+      "label": "th:cuplink",
+      "lines": [
+        6612,
+        6625
+      ],
+      "pages": {
+        "en": 182,
+        "zh": 148
+      },
+      "subject": "杯积判据",
+      "groups": [
+        "A6"
+      ]
+    },
+    {
+      "number": "40.2",
+      "kind": "exmp",
+      "label": "ex:crosslink",
+      "lines": [
+        6685,
+        6701
+      ],
+      "pages": {
+        "en": 184,
+        "zh": 149
+      },
+      "subject": "五维拓扑反例",
+      "groups": [
+        "A6"
+      ]
+    },
+    {
+      "number": "40.3",
+      "kind": "prop",
+      "label": "prop:twopoly",
+      "lines": [
+        6705,
+        6714
+      ],
+      "pages": {
+        "en": 184,
+        "zh": 150
+      },
+      "subject": "双多面体判据",
+      "groups": [
+        "A6"
+      ]
+    },
+    {
+      "number": "40.4",
+      "kind": "thm",
+      "label": "th:doublegraph",
+      "lines": [
+        6753,
+        6762
+      ],
+      "pages": {
+        "en": 185,
+        "zh": 151
+      },
+      "subject": "多项式图的移动方程",
+      "groups": [
+        "A6"
+      ]
+    },
+    {
+      "number": "40.5",
+      "kind": "cor",
+      "label": "cor:fourterms",
+      "lines": [
+        6904,
+        6913
+      ],
+      "pages": {
+        "en": 190,
+        "zh": 154
+      },
+      "subject": "两个指数和方程",
+      "groups": [
+        "A6"
+      ]
+    },
+    {
+      "number": "41.1",
+      "kind": "thm",
+      "label": "th:vertical",
+      "lines": [
+        6929,
+        6938
+      ],
+      "pages": {
+        "en": 190,
+        "zh": 155
+      },
+      "subject": "逐竖线的显式一致界",
+      "groups": [
+        "A7"
+      ]
+    },
+    {
+      "number": "41.2",
+      "kind": "cor",
+      "label": "cor:bp",
+      "lines": [
+        7001,
+        7016
+      ],
+      "pages": {
+        "en": 192,
+        "zh": 156
+      },
+      "subject": "插值与降秩的两族解答",
+      "groups": [
+        "N4"
+      ]
+    },
+    {
+      "number": "41.3",
+      "kind": "cor",
+      "label": "cor:bpcount",
+      "lines": [
+        7043,
+        7046
+      ],
+      "pages": {
+        "en": 193,
+        "zh": 157
+      },
+      "subject": "异常根数与重数",
+      "groups": [
+        "N4"
+      ]
+    },
+    {
+      "number": "41.4",
+      "kind": "thm",
+      "label": "th:lamcost",
+      "lines": [
+        7065,
+        7068
+      ],
+      "pages": {
+        "en": 194,
+        "zh": 158
+      },
+      "subject": "有理反演的有限零极点数",
+      "groups": [
+        "N5"
+      ]
+    },
+    {
+      "number": "41.5",
+      "kind": "cor",
+      "label": "cor:missing",
+      "lines": [
+        7093,
+        7099
+      ],
+      "pages": {
+        "en": 195,
+        "zh": 158
+      },
+      "subject": "普通 Lambert W 排除",
+      "groups": [
+        "N5"
+      ]
+    },
+    {
+      "number": "41.6",
+      "kind": "cor",
+      "label": "cor:levels",
+      "lines": [
+        7108,
+        7117
+      ],
+      "pages": {
+        "en": 195,
+        "zh": 159
+      },
+      "subject": "正切幂与球 Bessel 的精确上限",
+      "groups": [
+        "N6"
+      ]
+    }
+  ],
+  "lean": {
+    "edition": "v4.37.1",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "count": 804,
+    "modules": {
+      "Amalgam": [
+        "parallel_cover",
+        "graphClosure_ranks",
+        "paired_tight",
+        "finite_paired_balanced",
+        "paired_cover",
+        "paired_closures_rank",
+        "rankIndependent_inter",
+        "paired_closures_inf",
+        "span_image_inf",
+        "paired_family_ranks",
+        "paired_family_inf"
+      ],
+      "AnyMeet": [
+        "minimum_cover",
+        "minimum_domain",
+        "domain_intersections",
+        "domain_join_mem"
+      ],
+      "Applications": [
+        "rational_transfer",
+        "curves_iff_independent",
+        "paired_rank",
+        "paired_relations",
+        "paired_algebraic_iff",
+        "span_le_closure",
+        "closure_of_span_le",
+        "closure_of_span_eq",
+        "paired_relative_of_disjoint",
+        "paired_closure_iff",
+        "tangent_excluded"
+      ],
+      "Basic": [
+        "sc_finite",
+        "trdeg_generated",
+        "independent_of_trdeg",
+        "sc_bound",
+        "trdeg_acl"
+      ],
+      "BatchRank": [
+        "le_batch_of_cost",
+        "le_batch",
+        "batch_le",
+        "batch_closed",
+        "batch_merge",
+        "batch_mono",
+        "batch_run_mono",
+        "tests_rank_jump",
+        "tests_no_merge",
+        "tests_minSupport"
+      ],
+      "Block": [
+        "block_injective",
+        "block_order",
+        "blockRank_strict",
+        "balanced_sSup",
+        "block_supSet",
+        "block_isLUB",
+        "block_lattice",
+        "block_modular",
+        "block_rank_modular",
+        "block_sSup_val",
+        "saturate_isFixed"
+      ],
+      "BlockProjection": [
+        "ordinary_projects",
+        "ordinary_meet",
+        "ordinary_diamond",
+        "ordinary_joins",
+        "ordinary_distrib",
+        "project_external_sum",
+        "concrete_threshold"
+      ],
+      "Character": [
+        "lower_erase",
+        "mixedPower_insert",
+        "mixedPower_pair",
+        "mixedPower_independent"
+      ],
+      "CharacterCount": [
+        "stableResidues_imp",
+        "polynomialInt_pos_atTop",
+        "normalized_system_card",
+        "characterCompatible_stable",
+        "characterCount_quasipolynomial"
+      ],
+      "Charge": [
+        "chargePlan_empty_iff",
+        "totalCharge_plan",
+        "payRound_too_small",
+        "payRound_plan",
+        "chargePlan_tests",
+        "chargePlan_optimal"
+      ],
+      "Closure": [
+        "alg_of_mem",
+        "mem_acl",
+        "mem_hull",
+        "base_le_hull",
+        "subset_hull",
+        "closed_hull",
+        "closed_acl",
+        "closed_Qbar",
+        "alg_mono",
+        "hull_le",
+        "hull_mono",
+        "qbar_le",
+        "hull_trdeg",
+        "strict_trdeg",
+        "strict_trdeg_abs"
+      ],
+      "Cost": [
+        "graphCost_anti",
+        "graphCost_upper",
+        "graphCost_admissible",
+        "oneSystem_exact",
+        "system_to_round",
+        "round_as_join",
+        "node_one_system",
+        "node_exact_cost",
+        "round_all_costs"
+      ],
+      "Covered": [
+        "covered_meet",
+        "covered_graphClosure",
+        "covered_graph_ranks",
+        "covered_disjoint",
+        "finite_directions",
+        "covered_trace",
+        "covered_inter_graph",
+        "covered_inter_closure"
+      ],
+      "CurveDegree": [
+        "curve_generic_point",
+        "degree_curve",
+        "degree_power",
+        "bidegree_power_comparison",
+        "exp_rational_power",
+        "paired_both_transcendental",
+        "curve_ratio",
+        "rat_eq_one_or_neg_one",
+        "same_curve_ratio",
+        "curve_mod_sign_transfer",
+        "oppositeCurve_eval_iff",
+        "curve_neg_iff_dvd",
+        "nonsymmetric_curve_transfer",
+        "curve_proportional_iff",
+        "curve_family_criterion"
+      ],
+      "Diamond": [
+        "project_meet",
+        "thicken_pair",
+        "commonBase_le",
+        "commonBase_pair",
+        "commonBase_inf",
+        "diagonal_joins",
+        "exclude_diagonal",
+        "project_binary",
+        "projectsJoins_of_noClosedDiamond"
+      ],
+      "Directions": [
+        "graphOf_closed",
+        "graphOf_pair",
+        "graphOf_le",
+        "graphOf_mono",
+        "graphOf_bot",
+        "graphOf_span",
+        "graphOf_sup",
+        "directions_basis",
+        "sc_space",
+        "balanced_bot",
+        "balanced_span",
+        "balanced_sum_inter"
+      ],
+      "Disjoint": [
+        "disjoint_of_basis",
+        "disjoint_of_ranks",
+        "paired_closures_disjoint",
+        "tangentField_mono",
+        "tangent_fields_disjoint",
+        "balanced_fields_disjoint"
+      ],
+      "DisjointBase": [
+        "adjoin_map_alg",
+        "tensor_adjoin_alg",
+        "adjoin_injective_of_independent",
+        "tensor_injective"
+      ],
+      "Domains": [
+        "domain_injective",
+        "domain_order",
+        "domain_supSet",
+        "domain_contains",
+        "domain_isLUB",
+        "domain_lattice",
+        "domain_meet_val",
+        "domain_disjoint",
+        "domain_frame",
+        "domain_distrib",
+        "generated_le",
+        "generated_principal",
+        "domain_local",
+        "principal_below",
+        "principal_mono",
+        "generated_join",
+        "principal_join",
+        "principal_separate"
+      ],
+      "Downsets": [
+        "past_le",
+        "past_assemble",
+        "assemble_past",
+        "order_is_downsets",
+        "finite_past",
+        "locally_finite_nodes",
+        "finite_below"
+      ],
+      "Endpoint": [
+        "grow_rank",
+        "self_mem_grow",
+        "grow_le",
+        "grow_field_le",
+        "balanced_full",
+        "graphOf_order",
+        "grow_field_step",
+        "step_outside",
+        "balanced_grow_step",
+        "endpoint_step",
+        "endpoint_grow",
+        "endpoint_project",
+        "endpoint_mono"
+      ],
+      "FieldRank": [
+        "abs_trdeg_mono",
+        "closed_inter",
+        "adjoin_rank_bound",
+        "relative_completion",
+        "relative_basis",
+        "trdeg_compositum",
+        "trdeg_submodular"
+      ],
+      "FieldThreshold": [
+        "avoid_mono",
+        "avoid_finite_cover",
+        "avoid_membership",
+        "detects_iff",
+        "support_lower",
+        "local_field_threshold",
+        "field_threshold",
+        "one_round_lower"
+      ],
+      "FiniteSupport": [
+        "closed_iff_isAlgClosed",
+        "independent_of_cover",
+        "independent_of_towers",
+        "closed_closure",
+        "algClosed_closure",
+        "closure_mono",
+        "closure_eq_sInf",
+        "qbar_le_L",
+        "finite_L_cover"
+      ],
+      "Forbidden": [
+        "fits_prepend",
+        "fits_join",
+        "fits_skip_small",
+        "avoidWord_small",
+        "avoidWord_avoids",
+        "avoidWord_mono",
+        "avoidWord_cofinal",
+        "maximal_avoiding_state"
+      ],
+      "FreeGraph": [
+        "free_step_not_span",
+        "tracked_free_step",
+        "tracked_free_tower",
+        "free_graph_transfer",
+        "both_algebraic_eq_zero",
+        "free_of_inter",
+        "free_iff_inter",
+        "free_iff_preservesRank",
+        "free_iff_independent_of_projection"
+      ],
+      "GraphField": [
+        "graphField_closed",
+        "graphField_arg",
+        "graphField_exp",
+        "graphField_span",
+        "graphField_le",
+        "graphField_mono",
+        "preservesRank_inter",
+        "closed_eq_of_trdeg",
+        "complete_in_field",
+        "tracked_preserves_graph"
+      ],
+      "GraphJoin": [
+        "le_graphJoin",
+        "graphJoin_le",
+        "tower_into_closed",
+        "finite_seed_sum",
+        "joined_cover_bound",
+        "graphJoin_covered",
+        "graphJoin_project",
+        "covered_ranks"
+      ],
+      "Incidence": [
+        "incidence_single",
+        "incidence_matrix_iff",
+        "incidence_block",
+        "incidence_refl",
+        "incidence_trans",
+        "incidence_nil_fixed",
+        "incidence_antisymm",
+        "incidence_labels_lower",
+        "incidence_space_stable",
+        "incidence_labels_space",
+        "incidence_space_labels",
+        "incidence_labels_le",
+        "incidence_order_is_lower_sets",
+        "incidence_nil_left_zero",
+        "incidence_strict_iff",
+        "incidence_self_past",
+        "incidence_strict_past",
+        "incidence_power_entry",
+        "incidence_power_zero",
+        "incidence_nil_iff_antisymm",
+        "incidence_mem_image",
+        "incidence_image_corner",
+        "incidence_hull_stable",
+        "incidence_envelope_stable",
+        "incidence_hull_le",
+        "incidence_le_envelope",
+        "incidence_hull_envelope",
+        "incidence_image_interval",
+        "incidence_hull_image",
+        "incidence_envelope_image",
+        "incidence_closure_idem",
+        "incidence_closure_interval",
+        "incidence_map_rank",
+        "incidence_complement_image",
+        "incidence_split_rank",
+        "incidence_three_ranks",
+        "incidence_inf_stable",
+        "incidence_inf_image",
+        "incidence_observed_rank",
+        "incidence_two_costs",
+        "incidence_space_finrank",
+        "incidence_space_inter",
+        "incidence_image_inter",
+        "incidence_label_sum",
+        "incidence_cost_formula",
+        "incidence_action_span",
+        "incidence_output_kernel",
+        "incidence_input_range",
+        "incidence_transfer_entry",
+        "incidence_transfer_rank",
+        "incidence_matrix_cost"
+      ],
+      "Joint": [
+        "simple_in_family",
+        "simpleFamily_le",
+        "simpleFamily_mono",
+        "simple_insert",
+        "simple_family_disjoint",
+        "simple_family_inter",
+        "simple_sum",
+        "simple_joint",
+        "simple_joint_bounded"
+      ],
+      "Layer": [
+        "layer_of_simple",
+        "layer_unique",
+        "layer_strict",
+        "layer_least",
+        "layer_trace_le",
+        "layer_trace",
+        "layer_node",
+        "layer_cost",
+        "layer_ranks",
+        "layer_excludes_smaller",
+        "layer_excludes_peer",
+        "layer_against_family"
+      ],
+      "Least": [
+        "generates_inter",
+        "generates_eq",
+        "least_graph_exists",
+        "least_le_generating",
+        "least_unique",
+        "least_order",
+        "least_sum",
+        "supportDim_eq",
+        "supportDim_strict",
+        "supportDim_le",
+        "principal_maximum"
+      ],
+      "LiftDual": [
+        "extend_from_independent",
+        "liftDual_of_disjoint",
+        "lift_coordinate",
+        "map_mul_mem",
+        "map_smul_subfield"
+      ],
+      "LogSpace": [
+        "exp_rat_mem",
+        "span_zero_test",
+        "outside_deleted_hull",
+        "span_mem_eq_zero",
+        "exp_span_eq_zero"
+      ],
+      "Main": [
+        "restrict_independent",
+        "coupled_transfer",
+        "seed_tracked",
+        "reach_tracked",
+        "relative_recovery",
+        "relative_coordinates",
+        "relative_transfer",
+        "paired_transfer",
+        "paired_iff_independent",
+        "paired_trdeg"
+      ],
+      "MixedPower": [
+        "map_mixedPower",
+        "mixedPower_positive",
+        "mixedPower_zero"
+      ],
+      "MovingCharacters": [
+        "character_zpow_of_sum",
+        "characterCompatible_of_solution",
+        "characterCompatible_iff",
+        "characterSystem_iff",
+        "complex_unit_power_card",
+        "characterSystem_card"
+      ],
+      "NoDiagonal": [
+        "rational_complement",
+        "weight_add",
+        "projected_weights",
+        "free_projected_words",
+        "no_extra_coordinate",
+        "graph_lift_dual",
+        "no_diagonal"
+      ],
+      "Nodes": [
+        "principal_compact",
+        "principal_bot",
+        "domain_compact_iff",
+        "node_prime",
+        "node_binary",
+        "domain_split",
+        "node_irreducible",
+        "node_separates"
+      ],
+      "Observation": [
+        "inside_complement",
+        "observed_upper",
+        "observed_completion",
+        "observed_rank",
+        "additive_join",
+        "layer_observed_rank"
+      ],
+      "PairedRoots": [
+        "paired_smul",
+        "intersection_of_difference",
+        "paired_difference",
+        "paired_in_span",
+        "paired_linearIndependent",
+        "paired_separated_transfer",
+        "paired_iff_separated",
+        "paired_transcendental"
+      ],
+      "PhaseComparison": [
+        "isRationalSequence_mul",
+        "isRationalSequence_sub",
+        "isRationalSequence_polyDiv",
+        "isRationalSequence_integral",
+        "isRationalSequence_zero",
+        "phaseValue_eq_iff",
+        "phaseValue_zpow",
+        "phaseComparison_stable"
+      ],
+      "PolynomialPeriods": [
+        "valueGCD_nonneg",
+        "valueGCD_dvd",
+        "valueGCD_dvd_const",
+        "valueGCD_pos",
+        "valueGCD_dvd_of_sub",
+        "valueGCD_congr",
+        "valueGCD_periodic",
+        "valueGCD_mul",
+        "valueGCD_factor_on_class",
+        "primitiveColumn_of_gcd",
+        "clearIntegerPolynomial",
+        "clearIntegerPolynomials",
+        "valueGCD_certificate",
+        "valueGCD_period_of_coprime"
+      ],
+      "PowerBranches": [
+        "power_branch_nonzero",
+        "power_branch_log_iff",
+        "power_branch_shift_iff",
+        "rational_branch_period",
+        "rational_branch_iff_shift",
+        "rational_branch_exists_iff",
+        "rational_branch_target_count",
+        "rational_branch_target",
+        "power_branch_target",
+        "power_branch_dichotomy",
+        "power_branch_mem_L_iff",
+        "power_branch_family_criterion",
+        "principal_power_criterion",
+        "real_power_criterion"
+      ],
+      "PowerMixed": [
+        "log_inter_hull_zero",
+        "power_not_in_logOffsets",
+        "power_in_offset_span",
+        "power_mod_offsets",
+        "mixed_power_quotient",
+        "mixed_power_transfer",
+        "mixed_power_values",
+        "closure_of_coordinate_choice",
+        "mixed_power_relative"
+      ],
+      "PowerRelative": [
+        "paired_over_logs_of_paired",
+        "paired_over_logs_of_power",
+        "log_parameters_tracked",
+        "tracked_add_seeds",
+        "relative_logs_transfer",
+        "absolute_logs_transfer",
+        "closure_exp_range",
+        "power_relative_transfer",
+        "power_relative_values"
+      ],
+      "PowerRoots": [
+        "power_affine_rigidity",
+        "power_quotient_span",
+        "power_quotient_independent",
+        "power_independent",
+        "power_log_criterion",
+        "power_value_criterion"
+      ],
+      "PowerTower": [
+        "logAlgebraic_le_L",
+        "tracked_above_independent",
+        "tracked_above_tower",
+        "above_transfer",
+        "generated_tracked",
+        "logAlgebraic_independent",
+        "logAlgebraic_tracked",
+        "power_quotient_transfer",
+        "power_mem_log_iff",
+        "power_quotient_ne_zero",
+        "power_transcendental",
+        "power_unique_branch"
+      ],
+      "PowerUniversal": [
+        "allPowerValues_iff",
+        "power_closures_eq",
+        "power_over_all_other_logs",
+        "power_over_all_other_values",
+        "power_value_excluded",
+        "paired_over_all_power_values"
+      ],
+      "ProjectTower": [
+        "balanced_relative",
+        "project_tower",
+        "project_cover",
+        "project_closure_le",
+        "saturated_inter",
+        "saturated_iff_inter",
+        "saturated_transfer"
+      ],
+      "Projection": [
+        "rank_project",
+        "project_batch_le",
+        "project_batch",
+        "project_run",
+        "project_merge",
+        "project_success",
+        "tests_rank_inside"
+      ],
+      "Rational": [
+        "nonconstant_equation_ne_zero",
+        "algebraic_of_nonconstant_ratio",
+        "paired_of_rational",
+        "ratFunc_nonproportional",
+        "paired_of_ratFunc",
+        "primitive_fiber_ne_zero",
+        "aevalAeval_as_eval₂",
+        "algebraic_of_primitive_curve",
+        "paired_of_primitive_curve",
+        "paired_of_curve",
+        "independent_of_finite_recovery",
+        "independent_of_coordinate_recovery",
+        "independent_ratFunc",
+        "zpow_product_mem_iff"
+      ],
+      "RationalPhase": [
+        "stableResidues_of_const",
+        "stableResidues_congr",
+        "stableResidues_and",
+        "stableResidues_all",
+        "eval_clear_integer",
+        "polynomialIntegral_period",
+        "integer_eval_eventually_ne",
+        "properFraction_not_integral",
+        "rationalIntegral_period"
+      ],
+      "RationalRoots": [
+        "irreducible_rationalGraph",
+        "rationalGraph_degreeY",
+        "rationalGraph_degreeX",
+        "rationalDegree_ne_zero",
+        "rationalGraph_point",
+        "rational_ratio",
+        "same_rational_ratio",
+        "rationalEmbedding_apply",
+        "rationalEmbedding_scale",
+        "scaleRatFunc_comp",
+        "rational_power_iff",
+        "rational_power_identity",
+        "rational_neg_iff",
+        "rational_mod_sign_transfer",
+        "nonsymmetric_rational_transfer",
+        "ratio_bezout",
+        "common_powers_iff",
+        "rational_compatibility_iff",
+        "rational_pair_iff",
+        "rational_family_criterion"
+      ],
+      "Readings": [
+        "rank_inside_hull",
+        "rank_lower_hull",
+        "rank_union_exact",
+        "excludes_another",
+        "readings_add"
+      ],
+      "Relations": [
+        "adjoin_of_span_eq",
+        "trdeg_eq_rank_of_linear_basis",
+        "trdeg_eq_rank_of_independent",
+        "mem_relationIdeal_iff",
+        "exists_rationalForm_iff",
+        "rename_rationalForm",
+        "trdeg_add_rank_relations",
+        "trdeg_add_finrank_relations",
+        "relationIdeal_comap_rename",
+        "exists_linear_substitution",
+        "substitution_fixes_free",
+        "relation_iff_substitute_zero",
+        "relationIdeal_eq_graph",
+        "relationIdeal_quotient",
+        "relations_eq_span_of_linear_basis",
+        "relations_eq_span_of_independent",
+        "algebraic_iff_mem_span_of_independent",
+        "eval_rationalFormMap",
+        "relations_eq_span_of_rational_generators",
+        "relations_eq_span_of_rational_basis",
+        "relationIdeal_finite_generators"
+      ],
+      "RelativeRank": [
+        "relativeRank_le",
+        "relativeRank_basis",
+        "directed_closed",
+        "hull_finite_coefficients"
+      ],
+      "RoundField": [
+        "admissible_mono",
+        "round_mono",
+        "round_covered",
+        "le_round",
+        "round_zero",
+        "project_admissible",
+        "round_exact",
+        "graphClosure_bot",
+        "start_exact",
+        "run_exact",
+        "schedule_exact"
+      ],
+      "RowCycles": [
+        "finite_successor_loop",
+        "row_missing_step",
+        "row_missing_cycle",
+        "row_window_exact",
+        "row_past_trace",
+        "row_saturation",
+        "row_source_trace",
+        "row_window_past"
+      ],
+      "RowDomains": [
+        "row_source_mono",
+        "row_domain_mono",
+        "row_domain_upper",
+        "row_domain_trace",
+        "row_domain_past",
+        "row_domain_le",
+        "row_domain_recover",
+        "row_domain_order",
+        "row_source_minimal",
+        "row_source_least",
+        "row_observation_trace",
+        "row_system_exact",
+        "row_observed_rank"
+      ],
+      "RowField": [
+        "additiveField_closed",
+        "additiveField_mem",
+        "additiveField_le",
+        "additiveField_in_graph",
+        "additive_adjoin_bound",
+        "additiveField_bound",
+        "additive_graph_of_exp",
+        "additive_subrank",
+        "additive_subfield",
+        "additive_submem",
+        "table_additive",
+        "table_balance",
+        "table_saturated"
+      ],
+      "RowMatrix": [
+        "restricted_rank",
+        "restricted_dim",
+        "row_columns_eval",
+        "row_window_kernel",
+        "row_price_matrix",
+        "row_component_entry",
+        "row_matrix_component",
+        "row_width_matrix",
+        "row_system_matrix",
+        "row_serial_matrix"
+      ],
+      "RowPaths": [
+        "row_past_mono",
+        "row_path_last",
+        "row_path_next",
+        "row_hit_path",
+        "row_past_ideal",
+        "row_window_mem",
+        "row_window_le",
+        "row_window_balanced",
+        "row_window_saturated",
+        "row_window_past_le",
+        "row_le_window",
+        "row_source_le",
+        "row_source_mem",
+        "row_source_hit",
+        "row_source_balanced",
+        "row_source_past",
+        "row_source_le_self"
+      ],
+      "RowPoints": [
+        "row_below_ideal",
+        "row_earlier_ideal",
+        "row_below_subset",
+        "row_earlier_max",
+        "row_domain_cases",
+        "row_strict_past",
+        "row_node",
+        "row_node_le_iff",
+        "row_node_cases",
+        "row_node_equal"
+      ],
+      "RowWidth": [
+        "row_price_graphCost",
+        "row_node_round",
+        "row_parallel",
+        "row_width_cost",
+        "row_serial"
+      ],
+      "Schedule": [
+        "fits_refl",
+        "fits_length",
+        "fits_tail",
+        "fits_cons_iff",
+        "fits_cancel",
+        "fits_trans",
+        "fitsTest_iff",
+        "fits_head_bound",
+        "runSchedule_nil",
+        "runSchedule_cons",
+        "runSchedule_mono",
+        "le_runSchedule",
+        "tests_tail"
+      ],
+      "ScheduleField": [
+        "L_covered",
+        "schedule_properties",
+        "schedule_block_le",
+        "schedule_mem_iff",
+        "schedule_mono",
+        "schedule_disjoint",
+        "le_familyField",
+        "familyField_le",
+        "family_eq_join",
+        "family_covered",
+        "family_inclusion",
+        "family_exact",
+        "family_disjoint"
+      ],
+      "Serial": [
+        "graphCost_restrict",
+        "graphCost_from_past",
+        "serial_necessary",
+        "passesBudget_of_bounded",
+        "uniform_execute",
+        "initial_uniform",
+        "uniform_bounded",
+        "passesBudget_mono",
+        "serial_sufficient",
+        "serial_exact",
+        "serial_finite"
+      ],
+      "Shift": [
+        "map_shift_succ",
+        "map_shift_top",
+        "map_shift_next",
+        "mixedPower_mem",
+        "map_span_ratio",
+        "cast_mul_mem_cancel"
+      ],
+      "Simple": [
+        "simple_not_bottom",
+        "simple_least",
+        "simple_trace",
+        "simple_node",
+        "simple_order",
+        "simple_round",
+        "execute_val",
+        "simple_execute",
+        "simple_bounded",
+        "simple_field_trace",
+        "simple_field_cost"
+      ],
+      "Strength": [
+        "balancedField_covered",
+        "covered_le_balancedField",
+        "domain_top_val",
+        "descend_graph",
+        "covered_strong",
+        "strong_graph_trace",
+        "strong_covered",
+        "strong_iff_covered",
+        "domain_strong"
+      ],
+      "Tangent": [
+        "exp_of_tan_eq",
+        "cayley_eq_of_sum",
+        "cayley_eq_or_neg_of_mem_span",
+        "cayley_algebraicIndependent",
+        "tangent_linearIndependent"
+      ],
+      "TangentAnalytic": [
+        "strictMonoOn_sub_arctan",
+        "existsUnique_sub_arctan",
+        "tangentRoot_pos",
+        "tangentRoot_phase",
+        "tan_tangentRoot",
+        "tangentRoot_mem",
+        "strictMono_tangentRoot",
+        "existsUnique_tan_eq_on_branch",
+        "exists_tangentRoot_of_pos",
+        "range_tangentRoot",
+        "infinite_positive_tangent_roots",
+        "countable_positive_tangent_roots"
+      ],
+      "TangentFields": [
+        "tangentField_arguments",
+        "tangentArgument_paired",
+        "tangentArgument_linear",
+        "tangent_fields_inf",
+        "tangent_fields_ranks"
+      ],
+      "TangentRoots": [
+        "cayley_paired",
+        "cayley_free",
+        "two_I_mem",
+        "tangent_arguments_independent",
+        "tangent_relative",
+        "tangent_independent",
+        "tangent_finite",
+        "tangent_all",
+        "tangent_all_trdeg",
+        "tangent_no_polynomial"
+      ],
+      "TensorDomain": [
+        "nonzero_specialization",
+        "tensorLeft_tmul",
+        "tensor_coord_map",
+        "tensorLeft_injective",
+        "tensor_some_coord",
+        "tensor_fg_noZeroDivisors",
+        "tensor_enlarge",
+        "tensor_finite_support",
+        "tensor_noZeroDivisors"
+      ],
+      "Threshold": [
+        "projectsJoins_of_binary",
+        "below_threshold"
+      ],
+      "Tower": [
+        "step_mono",
+        "step_mem",
+        "tower_le",
+        "tower_closed",
+        "tower_replay",
+        "reach_closed",
+        "reach_start",
+        "reach_nonempty",
+        "reach_directed",
+        "reach_le",
+        "mem_liouvillianClosure",
+        "finite_tower_cover",
+        "step_into_closure",
+        "expLogClosed_closure",
+        "seed_le",
+        "closure_minimal",
+        "el_closed",
+        "el_le"
+      ],
+      "Trace": [
+        "trace_field_le",
+        "saturated_trace",
+        "graphClosure_mono",
+        "graphClosure_le",
+        "space_graphClosure",
+        "trace_project",
+        "saturate_projection",
+        "graphClosure_inf",
+        "dimQ_mono",
+        "dimQ_grow",
+        "dimQ_strict",
+        "dimQ_modular",
+        "reach_saturated",
+        "balanced_saturate",
+        "trace_graphClosure"
+      ],
+      "Transfer": [
+        "paired_iff",
+        "coupled_of_paired",
+        "tracked_Qbar",
+        "recover_independent",
+        "tracked_independent",
+        "step_not_span",
+        "extend_joint",
+        "tracked_step",
+        "tracked_tower"
+      ],
+      "Translation": [
+        "constant_of_translation",
+        "algebraic_of_translation",
+        "exists_translation",
+        "closed_comap",
+        "exchange_hull"
+      ],
+      "Triangle": [
+        "independent_of_words",
+        "mixed_independent",
+        "word_mem",
+        "word_mul",
+        "word_ne_zero",
+        "free_triangle",
+        "exp_natWeight",
+        "natWeight_mem",
+        "natWeight_injective"
+      ]
+    },
+    "key": "M.t means ExactResults.LiouvillianM.t in the edition",
+    "replay": {
+      "toolchain": "v4.34.1",
+      "local_count": 804,
+      "upstream": "OAI.NumberTheory.Transcendence.schanuel",
+      "wrappers": [
+        "VerifiedComplex.numerical",
+        "VerifiedComplex.rational_transfer",
+        "VerifiedComplex.paired_transfer",
+        "VerifiedComplex.paired_relative",
+        "VerifiedComplex.paired_rank",
+        "VerifiedComplex.paired_relations",
+        "VerifiedComplex.curves_iff_independent",
+        "VerifiedComplex.curve_family_criterion",
+        "VerifiedComplex.tangent_relative",
+        "VerifiedComplex.tangent_all",
+        "VerifiedComplex.tangent_all_trdeg",
+        "VerifiedComplex.tangent_excluded",
+        "VerifiedComplex.power_over_all_other_values",
+        "VerifiedComplex.paired_over_all_power_values",
+        "VerifiedComplex.field_threshold",
+        "VerifiedComplex.one_round_lower",
+        "VerifiedComplex.lower_set_representation",
+        "VerifiedComplex.round_all_costs",
+        "VerifiedComplex.strong_iff_covered",
+        "VerifiedComplex.simple_field_cost",
+        "VerifiedComplex.simple_family_inter",
+        "VerifiedComplex.simple_joint_bounded",
+        "VerifiedComplex.observed_rank",
+        "VerifiedComplex.readings_add",
+        "VerifiedComplex.serial_exact",
+        "VerifiedComplex.serial_finite",
+        "VerifiedComplex.row_saturation",
+        "VerifiedComplex.row_domain_order",
+        "VerifiedComplex.row_source_least",
+        "VerifiedComplex.row_observed_rank",
+        "VerifiedComplex.row_parallel",
+        "VerifiedComplex.row_system_matrix",
+        "VerifiedComplex.row_serial_matrix"
+      ]
+    }
+  }
+}

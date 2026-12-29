@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.0 · 2026-12-29
+
+- Add the bilingual study of Liouvillian closure, exponential systems and the cost of recovering a target field. Credit the earlier root theorems and give a separate proof audit.
+- Give a sharp single-strip error, moving-power and common-root estimates, two asymptotic interpolation families and a threshold for rational inversion. Record numerical hypotheses and the remaining cases.
+- Add 804 audited Lean declarations in 82 modules, 13 tests, a statement index and an optional replay supplying the external numerical theorem.
+
 ## 0.14.0 · 2026-12-28
 
 - Prove a finiteness criterion on complex curves from the phase polar parts. Classify simultaneous projective hits in the two-block commensurable case.
