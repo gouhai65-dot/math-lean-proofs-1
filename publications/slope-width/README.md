@@ -30,7 +30,7 @@ The [source archive](https://aixiv.online/src/2701.01329v1) contains a standalon
 
 [Earlier project preprint, v0.15.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.15.0/papers/liouvillian/en.pdf)
 
-The numerical Schanuel inequality used here is Schanuel's conjecture, an open problem. The results that depend on this inequality are conditional.
+The paper takes the complex Schanuel inequality as an explicit hypothesis. The [upstream Lean statement and proof entry point](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Schanuel.lean) and [Sutherland’s verification report](https://math.mit.edu/~drew/schanuel/) document the external input. Those checks cover the upstream statements. The proof coverage below concerns the results of this paper.
 
 [Earlier text at the verification commit](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/papers/liouvillian/en.pdf)
 
