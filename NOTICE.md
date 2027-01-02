@@ -1,6 +1,6 @@
 # Rights and attribution
 
-Arithmetic and Fractals is a neutral project name. The project initiator guided the choice of research topics. OpenAI Codex and GPT generated all the mathematical content and manuscripts, including the proofs, and carried out the literature searches, programming, formalization, verification, translation and typesetting.
+Arithmetic and Fractals is a neutral project name. The project initiator guided the choice of research topics, framed questions for comparison with earlier work and set the scope of the proof checks. OpenAI Codex and GPT generated all the mathematical content and manuscripts, including the proofs, and carried out the literature searches, programming, formalization, verification, translation and typesetting.
 
 The original material is made publicly readable for inspection and citation. Rights are reserved where applicable. No additional open-source or open-content licence is granted here. Public access does not change the terms governing third-party material. This notice does not limit rights already held under applicable law or platform terms.
 
