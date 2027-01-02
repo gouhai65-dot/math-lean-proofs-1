@@ -1,0 +1,2485 @@
+{
+  "history": [
+    {
+      "commit": "bde15209ebefce3871cbca53e6e64900c25554b4",
+      "author_date": "2026-12-26T12:04:47Z",
+      "committer_date": "2026-12-26T12:04:47Z",
+      "subject": "Publish planar projection and slicing preprint with Lean proofs of two density obstructions",
+      "paths": [
+        ".gitattributes",
+        ".github/workflows/verify.yml",
+        ".gitignore",
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "NOTICE.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/Angular.lean",
+        "lean/ExactResults/CantorFourier.lean",
+        "lean/ExactResults/DigitPlane.lean",
+        "lean/ExactResults/Endpoint.lean",
+        "lean/ExactResults/LinearMass.lean",
+        "lean/ExactResults/Observers.lean",
+        "lean/lake-manifest.json",
+        "lean/lakefile.toml",
+        "lean/lean-toolchain",
+        "papers/layout.inc",
+        "papers/projections/article.inc",
+        "papers/projections/en.pdf",
+        "papers/projections/en.tex",
+        "papers/projections/references.bib",
+        "papers/projections/zh.pdf",
+        "papers/projections/zh.tex",
+        "scripts/check.py",
+        "scripts/check_lean.py",
+        "scripts/package.py",
+        "scripts/papers.py",
+        "scripts/pdf-requirements.txt",
+        "scripts/pdf_audit.py",
+        "verification/test_artifacts.py"
+      ]
+    },
+    {
+      "commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838",
+      "author_date": "2026-12-26T13:17:33Z",
+      "committer_date": "2026-12-26T13:17:33Z",
+      "subject": "Publish dyadic sign tests with exact certificates and Lean proofs for phases and return words",
+      "paths": [
+        ".github/workflows/verify.yml",
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "certificates/tents.json",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "docs/tents.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/BinaryGrid.lean",
+        "lean/ExactResults/Concatenation.lean",
+        "lean/ExactResults/NullObservers.lean",
+        "lean/ExactResults/Phase.lean",
+        "lean/ExactResults/TwoPeaks.lean",
+        "lean/ExactResults/Walks.lean",
+        "lean/ExactResults/Weight.lean",
+        "papers/tents/article.inc",
+        "papers/tents/en.pdf",
+        "papers/tents/en.tex",
+        "papers/tents/references.bib",
+        "papers/tents/zh.pdf",
+        "papers/tents/zh.tex",
+        "scripts/generate_tents.py",
+        "scripts/package.py",
+        "verification/tents.py",
+        "verification/test_artifacts.py",
+        "verification/test_tents.py"
+      ]
+    },
+    {
+      "commit": "50c0ac8d732336f35d624c54e51da549ecb4da14",
+      "author_date": "2026-12-27T04:32:12Z",
+      "committer_date": "2026-12-27T04:32:12Z",
+      "subject": "Add radial returns and escape spectra for a Lambert series with four Lean modules",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/Chains.lean",
+        "lean/ExactResults/Escape.lean",
+        "lean/ExactResults/Records.lean",
+        "lean/ExactResults/Returns.lean",
+        "papers/radial/article.inc",
+        "papers/radial/en.pdf",
+        "papers/radial/en.tex",
+        "papers/radial/references.bib",
+        "papers/radial/zh.pdf",
+        "papers/radial/zh.tex",
+        "verification/test_artifacts.py"
+      ]
+    },
+    {
+      "commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7",
+      "author_date": "2026-12-27T05:34:55Z",
+      "committer_date": "2026-12-27T05:34:55Z",
+      "subject": "Add moving semicircle extremal counts, Lean optimality proofs and exact witnesses",
+      "paths": [
+        ".github/workflows/verify.yml",
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "certificates/arcs.json",
+        "docs/arcs.md",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/ArcAttainment.lean",
+        "lean/ExactResults/ArcBoundary.lean",
+        "lean/ExactResults/ArcCost.lean",
+        "lean/ExactResults/ArcWindows.lean",
+        "lean/ExactResults/Binomial.lean",
+        "lean/ExactResults/Coverage.lean",
+        "lean/ExactResults/Pairs.lean",
+        "lean/ExactResults/Prices.lean",
+        "lean/ExactResults/TolerantArcs.lean",
+        "papers/arcs/article.inc",
+        "papers/arcs/en.pdf",
+        "papers/arcs/en.tex",
+        "papers/arcs/references.bib",
+        "papers/arcs/zh.pdf",
+        "papers/arcs/zh.tex",
+        "scripts/generate_arcs.py",
+        "verification/arc_search.py",
+        "verification/arcs.py",
+        "verification/test_arcs.py",
+        "verification/test_artifacts.py"
+      ]
+    },
+    {
+      "commit": "aaab7627b7485a4cd2caa9a9dbda75b2a3984416",
+      "author_date": "2026-12-27T07:00:28Z",
+      "committer_date": "2026-12-27T07:00:28Z",
+      "subject": "Add prescribed irrationality exponents and verified determinant counts",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/Determinants.lean",
+        "papers/exponents/article.inc",
+        "papers/exponents/en.pdf",
+        "papers/exponents/en.tex",
+        "papers/exponents/references.bib",
+        "papers/exponents/zh.pdf",
+        "papers/exponents/zh.tex",
+        "verification/test_artifacts.py"
+      ]
+    },
+    {
+      "commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222",
+      "author_date": "2026-12-27T11:43:41Z",
+      "committer_date": "2026-12-27T11:43:41Z",
+      "subject": "Prove sharp bounds for two samples of three rotating phases",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/Balance.lean",
+        "lean/ExactResults/BranchComparison.lean",
+        "lean/ExactResults/CubicTable.lean",
+        "lean/ExactResults/CurveTest.lean",
+        "lean/ExactResults/DyadicPairs.lean",
+        "lean/ExactResults/GapLimits.lean",
+        "lean/ExactResults/GapProfiles.lean",
+        "lean/ExactResults/GlobalSupport.lean",
+        "lean/ExactResults/Incline.lean",
+        "lean/ExactResults/OptimalGap.lean",
+        "lean/ExactResults/PhaseChoice.lean",
+        "lean/ExactResults/PhaseResidues.lean",
+        "lean/ExactResults/Recurrence.lean",
+        "lean/ExactResults/Resonance.lean",
+        "lean/ExactResults/RotationFrame.lean",
+        "lean/ExactResults/Sector.lean",
+        "lean/ExactResults/Separation.lean",
+        "lean/ExactResults/SharpGap.lean",
+        "lean/ExactResults/Trinomial.lean",
+        "lean/ExactResults/Turning.lean",
+        "papers/sector/article.inc",
+        "papers/sector/en.pdf",
+        "papers/sector/en.tex",
+        "papers/sector/references.bib",
+        "papers/sector/zh.pdf",
+        "papers/sector/zh.tex"
+      ]
+    },
+    {
+      "commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de",
+      "author_date": "2026-12-27T12:45:18Z",
+      "committer_date": "2026-12-27T12:45:18Z",
+      "subject": "Classify exceptional fractions for two moving quadratic targets",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/DriftCoordinate.lean",
+        "lean/ExactResults/DriftFamilies.lean",
+        "lean/ExactResults/DriftHeight.lean",
+        "lean/ExactResults/DriftTest.lean",
+        "lean/ExactResults/ExceptionalCutoff.lean",
+        "lean/ExactResults/HeightExcess.lean",
+        "lean/ExactResults/HeightExpansion.lean",
+        "lean/ExactResults/MovingTarget.lean",
+        "lean/ExactResults/PellGrowth.lean",
+        "lean/ExactResults/PellIndex.lean",
+        "lean/ExactResults/PellSquare.lean",
+        "lean/ExactResults/TargetDistance.lean",
+        "papers/quadratic/article.inc",
+        "papers/quadratic/en.pdf",
+        "papers/quadratic/en.tex",
+        "papers/quadratic/references.bib",
+        "papers/quadratic/zh.pdf",
+        "papers/quadratic/zh.tex"
+      ]
+    },
+    {
+      "commit": "75aaa253f1a6823e4ac7892693e744242e1cc736",
+      "author_date": "2026-12-27T17:06:03Z",
+      "committer_date": "2026-12-27T17:06:03Z",
+      "subject": "Prove metric algebraic independence and sharp regularity for Flint-Hills series",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "certificates/flint.json",
+        "docs/flint.md",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/FHClipping.lean",
+        "lean/ExactResults/FHContact.lean",
+        "lean/ExactResults/FHConvex.lean",
+        "lean/ExactResults/FHDensity.lean",
+        "lean/ExactResults/FHFinite.lean",
+        "lean/ExactResults/FHGlobal.lean",
+        "lean/ExactResults/FHIndependence.lean",
+        "lean/ExactResults/FHOriginal.lean",
+        "lean/ExactResults/FHPeak.lean",
+        "lean/ExactResults/FHPoles.lean",
+        "lean/ExactResults/FHSecants.lean",
+        "lean/ExactResults/FHSlopes.lean",
+        "lean/ExactResults/FHTail.lean",
+        "papers/flint/article.inc",
+        "papers/flint/en.pdf",
+        "papers/flint/en.tex",
+        "papers/flint/references.bib",
+        "papers/flint/zh.pdf",
+        "papers/flint/zh.tex",
+        "scripts/binary_cf.py",
+        "scripts/generate_flint.py",
+        "verification/flint.py",
+        "verification/test_flint.py"
+      ]
+    },
+    {
+      "commit": "14092623ceeaec896a45b6d180dcd242c32aa740",
+      "author_date": "2026-12-27T17:09:47Z",
+      "committer_date": "2026-12-27T17:09:47Z",
+      "subject": "State the almost-everywhere quantifier in both Flint-Hills titles",
+      "paths": [
+        "README.md",
+        "README.zh-CN.md",
+        "SHA256SUMS",
+        "docs/release.md",
+        "papers/flint/article.inc",
+        "papers/flint/en.pdf",
+        "papers/flint/zh.pdf"
+      ]
+    },
+    {
+      "commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c",
+      "author_date": "2026-12-27T19:00:44Z",
+      "committer_date": "2026-12-27T19:00:44Z",
+      "subject": "Determine signed growth of half-order divisor sums on dyadic and irregular samples",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "certificates/ratio.json",
+        "certificates/signs.json",
+        "docs/ratio.md",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "docs/signs.md",
+        "docs/signs.zh-CN.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/ApproximationOrder.lean",
+        "lean/ExactResults/BlockBound.lean",
+        "lean/ExactResults/BlockSum.lean",
+        "lean/ExactResults/DenseSamples.lean",
+        "lean/ExactResults/DirectionalGrowth.lean",
+        "lean/ExactResults/DivisorBlocks.lean",
+        "lean/ExactResults/FractionBins.lean",
+        "lean/ExactResults/FractionCopies.lean",
+        "lean/ExactResults/GridGrowth.lean",
+        "lean/ExactResults/GrowthParameters.lean",
+        "lean/ExactResults/IntegralCopies.lean",
+        "lean/ExactResults/IntegralSigns.lean",
+        "lean/ExactResults/KernelIntegral.lean",
+        "lean/ExactResults/LogDense.lean",
+        "lean/ExactResults/PhaseRounding.lean",
+        "lean/ExactResults/PowerEnvelope.lean",
+        "lean/ExactResults/PowerWindows.lean",
+        "lean/ExactResults/RatioCriterion.lean",
+        "lean/ExactResults/ReflectedBump.lean",
+        "lean/ExactResults/ResonantBlock.lean",
+        "lean/ExactResults/ResonantScales.lean",
+        "lean/ExactResults/RieszBump.lean",
+        "lean/ExactResults/SampleTests.lean",
+        "lean/ExactResults/SignedGroups.lean",
+        "lean/ExactResults/StrideEstimate.lean",
+        "lean/ExactResults/TwoIntervals.lean",
+        "papers/directions/article.inc",
+        "papers/directions/en.pdf",
+        "papers/directions/en.tex",
+        "papers/directions/references.bib",
+        "papers/directions/zh.pdf",
+        "papers/directions/zh.tex",
+        "scripts/generate_ratio.py",
+        "scripts/generate_signs.py",
+        "verification/ratio.py",
+        "verification/test_ratio.py",
+        "verification/test_signs.py",
+        "verification/verify_signs.py"
+      ]
+    },
+    {
+      "commit": "a7b296c3e65118ff0a434281e10414a4481309b0",
+      "author_date": "2026-12-28T02:43:18Z",
+      "committer_date": "2026-12-28T02:43:18Z",
+      "subject": "Classify equality and prove optimal boundary constants for Roman domination on cylinders",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/Cylinders.lean",
+        "papers/cylinders/article.inc",
+        "papers/cylinders/en.pdf",
+        "papers/cylinders/en.tex",
+        "papers/cylinders/references.bib",
+        "papers/cylinders/zh.pdf",
+        "papers/cylinders/zh.tex",
+        "verification/test_cylinders.py"
+      ]
+    },
+    {
+      "commit": "57e09f44654298ff655340fcdcc239075c7623b0",
+      "author_date": "2026-12-28T03:41:49Z",
+      "committer_date": "2026-12-28T03:41:49Z",
+      "subject": "Prove a two-parameter identity for ellipse perimeters and classify their relations",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/ellipses.md",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/EllipseAlgebra.lean",
+        "lean/ExactResults/EllipseAnalysis.lean",
+        "lean/ExactResults/EllipseBridge.lean",
+        "lean/ExactResults/EllipseCMKernel.lean",
+        "lean/ExactResults/EllipseCircle.lean",
+        "lean/ExactResults/EllipseEight.lean",
+        "lean/ExactResults/EllipseFamily.lean",
+        "lean/ExactResults/EllipseGeometry.lean",
+        "lean/ExactResults/EllipseInteger.lean",
+        "lean/ExactResults/EllipseIntegralKernel.lean",
+        "lean/ExactResults/EllipseLattice.lean",
+        "lean/ExactResults/EllipseLegendre.lean",
+        "lean/ExactResults/EllipsePeriodKernel.lean",
+        "lean/ExactResults/EllipseRelations.lean",
+        "lean/ExactResults/EllipseShape.lean",
+        "lean/ExactResults/EllipseShear.lean",
+        "lean/ExactResults/EllipseTransport.lean",
+        "papers/ellipses/article.inc",
+        "papers/ellipses/en.pdf",
+        "papers/ellipses/en.tex",
+        "papers/ellipses/references.bib",
+        "papers/ellipses/zh.pdf",
+        "papers/ellipses/zh.tex",
+        "scripts/ellipses/check_rational.py",
+        "scripts/ellipses/rational_classes.py",
+        "scripts/ellipses/rational_ideal.py",
+        "scripts/ellipses/square_ideal.py",
+        "verification/test_ellipse_calculators.py",
+        "verification/test_ellipses.py"
+      ]
+    },
+    {
+      "commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d",
+      "author_date": "2026-12-28T12:15:23+08:00",
+      "committer_date": "2026-12-28T12:15:23+08:00",
+      "subject": "Derive the seven-perimeter lower bound from modular derivatives and prove recovery in Lean",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "certificates/seven.json",
+        "docs/ellipses.md",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "docs/seven.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/EllipseModular.lean",
+        "lean/ExactResults/EllipseSeven.lean",
+        "papers/seven/article.inc",
+        "papers/seven/en.pdf",
+        "papers/seven/en.tex",
+        "papers/seven/references.bib",
+        "papers/seven/zh.pdf",
+        "papers/seven/zh.tex",
+        "scripts/check_seven_sources.py",
+        "verification/test_seven.py"
+      ]
+    },
+    {
+      "commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff",
+      "author_date": "2026-12-28T21:52:42+08:00",
+      "committer_date": "2026-12-28T21:52:42+08:00",
+      "subject": "Recover mirrored digit laws from residues and determine the poles of palindromic Dirichlet series",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/palindromes.md",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/Palindrome.lean",
+        "papers/palindromes/article.inc",
+        "papers/palindromes/en.pdf",
+        "papers/palindromes/en.tex",
+        "papers/palindromes/references.bib",
+        "papers/palindromes/zh.pdf",
+        "papers/palindromes/zh.tex",
+        "verification/test_palindromes.py"
+      ]
+    },
+    {
+      "commit": "11df9a7a139f72b70338f0aaf90912cac61870a4",
+      "author_date": "2026-12-28T22:32:08+08:00",
+      "committer_date": "2026-12-28T22:32:08+08:00",
+      "subject": "Prove a phase rank criterion and exclude consecutive ratios of Bessel zeros",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/bessel.md",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/BesselLattice.lean",
+        "lean/ExactResults/BesselODE.lean",
+        "lean/ExactResults/BesselPhase.lean",
+        "lean/ExactResults/BesselRank.lean",
+        "papers/bessel/article.inc",
+        "papers/bessel/en.pdf",
+        "papers/bessel/en.tex",
+        "papers/bessel/references.bib",
+        "papers/bessel/zh.pdf",
+        "papers/bessel/zh.tex",
+        "verification/test_bessel.py"
+      ]
+    },
+    {
+      "commit": "d81443a169a6c2f50b85baf926262ed5e96fb964",
+      "author_date": "2026-12-28T22:49:13+08:00",
+      "committer_date": "2026-12-28T22:49:13+08:00",
+      "subject": "Clarify the hypotheses and Lean coverage of the palindrome and Bessel results",
+      "paths": [
+        "CHANGELOG.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/bessel.md",
+        "docs/palindromes.md",
+        "docs/release.md"
+      ]
+    },
+    {
+      "commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9",
+      "author_date": "2026-12-29T15:58:00+08:00",
+      "committer_date": "2026-12-29T15:58:00+08:00",
+      "subject": "Prove Liouvillian root independence and quantify the cost of exponential systems",
+      "paths": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "FORMALIZATION.md",
+        "NOTICE.md",
+        "README.md",
+        "README.zh-CN.md",
+        "RESULTS.md",
+        "SHA256SUMS",
+        "docs/liouvillian.md",
+        "docs/liouvillian/AUDIT.md",
+        "docs/liouvillian/DEPENDENCIES.md",
+        "docs/liouvillian/INDEX.md",
+        "docs/liouvillian/OPEN_PROBLEMS.md",
+        "docs/liouvillian/ORIGINALITY.md",
+        "docs/liouvillian/RESULTS.json",
+        "docs/liouvillian/SOURCES.md",
+        "docs/liouvillian/THEOREMS.md",
+        "docs/release.md",
+        "docs/reproduce.md",
+        "lean/Audit.lean",
+        "lean/ExactResults.lean",
+        "lean/ExactResults/LiouvillianAmalgam.lean",
+        "lean/ExactResults/LiouvillianAnyMeet.lean",
+        "lean/ExactResults/LiouvillianApplications.lean",
+        "lean/ExactResults/LiouvillianBasic.lean",
+        "lean/ExactResults/LiouvillianBatchRank.lean",
+        "lean/ExactResults/LiouvillianBlock.lean",
+        "lean/ExactResults/LiouvillianBlockProjection.lean",
+        "lean/ExactResults/LiouvillianCharacter.lean",
+        "lean/ExactResults/LiouvillianCharacterCount.lean",
+        "lean/ExactResults/LiouvillianCharge.lean",
+        "lean/ExactResults/LiouvillianClosure.lean",
+        "lean/ExactResults/LiouvillianCost.lean",
+        "lean/ExactResults/LiouvillianCovered.lean",
+        "lean/ExactResults/LiouvillianCurveDegree.lean",
+        "lean/ExactResults/LiouvillianDiamond.lean",
+        "lean/ExactResults/LiouvillianDirections.lean",
+        "lean/ExactResults/LiouvillianDisjoint.lean",
+        "lean/ExactResults/LiouvillianDisjointBase.lean",
+        "lean/ExactResults/LiouvillianDomains.lean",
+        "lean/ExactResults/LiouvillianDownsets.lean",
+        "lean/ExactResults/LiouvillianEndpoint.lean",
+        "lean/ExactResults/LiouvillianFieldRank.lean",
+        "lean/ExactResults/LiouvillianFieldThreshold.lean",
+        "lean/ExactResults/LiouvillianFiniteSupport.lean",
+        "lean/ExactResults/LiouvillianForbidden.lean",
+        "lean/ExactResults/LiouvillianFreeGraph.lean",
+        "lean/ExactResults/LiouvillianGraphField.lean",
+        "lean/ExactResults/LiouvillianGraphJoin.lean",
+        "lean/ExactResults/LiouvillianIncidence.lean",
+        "lean/ExactResults/LiouvillianJoint.lean",
+        "lean/ExactResults/LiouvillianLayer.lean",
+        "lean/ExactResults/LiouvillianLeast.lean",
+        "lean/ExactResults/LiouvillianLiftDual.lean",
+        "lean/ExactResults/LiouvillianLogSpace.lean",
+        "lean/ExactResults/LiouvillianMain.lean",
+        "lean/ExactResults/LiouvillianMixedPower.lean",
+        "lean/ExactResults/LiouvillianMovingCharacters.lean",
+        "lean/ExactResults/LiouvillianNoDiagonal.lean",
+        "lean/ExactResults/LiouvillianNodes.lean",
+        "lean/ExactResults/LiouvillianObservation.lean",
+        "lean/ExactResults/LiouvillianPairedRoots.lean",
+        "lean/ExactResults/LiouvillianPhaseComparison.lean",
+        "lean/ExactResults/LiouvillianPolynomialPeriods.lean",
+        "lean/ExactResults/LiouvillianPowerBranches.lean",
+        "lean/ExactResults/LiouvillianPowerMixed.lean",
+        "lean/ExactResults/LiouvillianPowerRelative.lean",
+        "lean/ExactResults/LiouvillianPowerRoots.lean",
+        "lean/ExactResults/LiouvillianPowerTower.lean",
+        "lean/ExactResults/LiouvillianPowerUniversal.lean",
+        "lean/ExactResults/LiouvillianProjectTower.lean",
+        "lean/ExactResults/LiouvillianProjection.lean",
+        "lean/ExactResults/LiouvillianRational.lean",
+        "lean/ExactResults/LiouvillianRationalPhase.lean",
+        "lean/ExactResults/LiouvillianRationalRoots.lean",
+        "lean/ExactResults/LiouvillianReadings.lean",
+        "lean/ExactResults/LiouvillianRelations.lean",
+        "lean/ExactResults/LiouvillianRelativeRank.lean",
+        "lean/ExactResults/LiouvillianRoundField.lean",
+        "lean/ExactResults/LiouvillianRowCycles.lean",
+        "lean/ExactResults/LiouvillianRowDomains.lean",
+        "lean/ExactResults/LiouvillianRowField.lean",
+        "lean/ExactResults/LiouvillianRowMatrix.lean",
+        "lean/ExactResults/LiouvillianRowPaths.lean",
+        "lean/ExactResults/LiouvillianRowPoints.lean",
+        "lean/ExactResults/LiouvillianRowWidth.lean",
+        "lean/ExactResults/LiouvillianSchedule.lean",
+        "lean/ExactResults/LiouvillianScheduleField.lean",
+        "lean/ExactResults/LiouvillianSerial.lean",
+        "lean/ExactResults/LiouvillianShift.lean",
+        "lean/ExactResults/LiouvillianSimple.lean",
+        "lean/ExactResults/LiouvillianStrength.lean",
+        "lean/ExactResults/LiouvillianTangent.lean",
+        "lean/ExactResults/LiouvillianTangentAnalytic.lean",
+        "lean/ExactResults/LiouvillianTangentFields.lean",
+        "lean/ExactResults/LiouvillianTangentRoots.lean",
+        "lean/ExactResults/LiouvillianTensorDomain.lean",
+        "lean/ExactResults/LiouvillianThreshold.lean",
+        "lean/ExactResults/LiouvillianTower.lean",
+        "lean/ExactResults/LiouvillianTrace.lean",
+        "lean/ExactResults/LiouvillianTransfer.lean",
+        "lean/ExactResults/LiouvillianTranslation.lean",
+        "lean/ExactResults/LiouvillianTriangle.lean",
+        "papers/liouvillian/article.inc",
+        "papers/liouvillian/en.pdf",
+        "papers/liouvillian/en.tex",
+        "papers/liouvillian/references.bib",
+        "papers/liouvillian/zh.pdf",
+        "papers/liouvillian/zh.tex",
+        "scripts/liouvillian/README.md",
+        "scripts/liouvillian/Unconditional.lean",
+        "scripts/liouvillian/audit_replay.py",
+        "scripts/liouvillian/convert.py",
+        "scripts/liouvillian/inputs.json",
+        "scripts/liouvillian/prepare.py",
+        "scripts/liouvillian/replay.json",
+        "verification/test_liouvillian.py"
+      ]
+    }
+  ],
+  "files": {
+    ".gitattributes": {
+      "blob": "304c50f54d1d3218613f67a5be567d9698b887b7",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    ".github/workflows/verify.yml": {
+      "blob": "cd02bc24e0852ae8db38e54f7cd10affce54dc2f",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    ".gitignore": {
+      "blob": "82e5ef51c5f975ac4f90d83e243b4a525272baee",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "CHANGELOG.md": {
+      "blob": "cdf557a33a4f37251be0d3dd53489ba87d082594",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "CITATION.cff": {
+      "blob": "066a8d35f04bd6b60657929764bb437220d1fc9d",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "FORMALIZATION.md": {
+      "blob": "fb470ff49a93e88eb1882b89e8bb9f9ab1aadca2",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "NOTICE.md": {
+      "blob": "4fc04e07fe99a182ccfa55c86d0b30452bcddbd9",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "README.md": {
+      "blob": "af0028aaa780e52d389a872fed5705cf0b32e76d",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "README.zh-CN.md": {
+      "blob": "201ff676fb3a21259a68bfbe6aa6082dba79c9bf",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "RESULTS.md": {
+      "blob": "c191c8f5bd51862018bae8aa7d07211346b4d5d3",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "SHA256SUMS": {
+      "blob": "361b7f04c445ad4b08785a3ee4bb1103700e2021",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "certificates/arcs.json": {
+      "blob": "96a5205a6f1e1803a35424b4c9711be01b821005",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "certificates/flint.json": {
+      "blob": "b13435469b740e6caad823495ac82e49db2ed7b4",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "certificates/ratio.json": {
+      "blob": "ae84feeb731631879c34570819243535d15695f1",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "certificates/seven.json": {
+      "blob": "21ea5c66f6758232ca2756602e8c73f5818a599d",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "certificates/signs.json": {
+      "blob": "2d130cdc72ffe84d6754d8057b0915d705f66089",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "certificates/tents.json": {
+      "blob": "d7850ec353f30035005dcd2829989b00770f848e",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "docs/arcs.md": {
+      "blob": "c36f50a4636a68320e1f62ee91d8b7d67af4ce9e",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "docs/bessel.md": {
+      "blob": "1978a50740e15848f76a54254b0bdba0e9897072",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "docs/ellipses.md": {
+      "blob": "6cbf6c3128815aa110787f7abe84f19d621d1f79",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "docs/flint.md": {
+      "blob": "3da0745e7a6f6dbb220167b62c4ffb5e08ebd268",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "docs/liouvillian.md": {
+      "blob": "c5d3f5bd0a969da5825fe586344f8b1d2c46a5d6",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "docs/liouvillian/AUDIT.md": {
+      "blob": "32e548a9d7851760e7f1f99b71e886426a554cd5",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "docs/liouvillian/DEPENDENCIES.md": {
+      "blob": "6adfdec641d1d690613e094ba26e6712598c4efd",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "docs/liouvillian/INDEX.md": {
+      "blob": "9eee448ad7b6833226e56f38968572a2e922c4a2",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "docs/liouvillian/OPEN_PROBLEMS.md": {
+      "blob": "7767b2a8c5c8fba8e041acb4139f70dd3594ba75",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "docs/liouvillian/ORIGINALITY.md": {
+      "blob": "5f043f3c97a8ebe56e6ef96382fa5a6452d7e188",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "docs/liouvillian/RESULTS.json": {
+      "blob": "c1b0614dc6bba960e9373bbd08402c86ecf575ac",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "docs/liouvillian/SOURCES.md": {
+      "blob": "5cb0bb5bdeb779adb222547ea446d36098075ff1",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "docs/liouvillian/THEOREMS.md": {
+      "blob": "592372ec3cd8fa06b2af140c57c826bdc3a150d3",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "docs/palindromes.md": {
+      "blob": "5809c536ab17ac6d54f04536354802bf4f28f679",
+      "first_path_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+    },
+    "docs/ratio.md": {
+      "blob": "edaf7c98f23d97fc52f519693dd6d3b23abdc1a2",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "docs/release.md": {
+      "blob": "2be88ef28a36867611bddef8e4562460779a79a4",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "docs/reproduce.md": {
+      "blob": "f1e2033574ff635d3860ad150c41f02741bdc5ac",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "docs/seven.md": {
+      "blob": "43ffa0d14daccb1f89a8184923e63b7caf42a4b8",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "docs/signs.md": {
+      "blob": "df79636366bd16a0215daf06c2617acb4b1780a6",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "docs/signs.zh-CN.md": {
+      "blob": "d2eb7484141b6c6d477cc49446dcc327b3ae820e",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "docs/tents.md": {
+      "blob": "4fe9535b1f7ed9d24482080cfc1214b47ffecfdd",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "lean/Audit.lean": {
+      "blob": "bbd539a96fc6a47c760d49ffa4dd521c75f27baa",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/ExactResults.lean": {
+      "blob": "704a8e2821716ba754fe1b91c93c3cba9f5c9339",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/ExactResults/Angular.lean": {
+      "blob": "3efb9c7079184b68132fa1ac8a0569ac35c46b50",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/ExactResults/ApproximationOrder.lean": {
+      "blob": "36bb1eea0ac64f5920c0f907e129ba33ed9036c0",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/ArcAttainment.lean": {
+      "blob": "38579a22ed9e5702688ffa6ecd53c1de72742b0f",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "lean/ExactResults/ArcBoundary.lean": {
+      "blob": "495ad0c04c9323095f8fad015aa87bac3be925eb",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "lean/ExactResults/ArcCost.lean": {
+      "blob": "1ce200d15d276cc01acd6620e717cbd4033b31d3",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "lean/ExactResults/ArcWindows.lean": {
+      "blob": "02d2d6426d804a1b5fa3747ab0894b5c69227b94",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "lean/ExactResults/Balance.lean": {
+      "blob": "17e7c4a925c07b692f90e5822071d461c41e07a3",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/BesselLattice.lean": {
+      "blob": "c52e65d28e426d3b0cecd9f9389132cb17d5d7ba",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "lean/ExactResults/BesselODE.lean": {
+      "blob": "e3cf20d4b21522d5f0c0abc3719bf8ffc261b7a7",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "lean/ExactResults/BesselPhase.lean": {
+      "blob": "7abc39826097c8a23cf780393976646983e2c995",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "lean/ExactResults/BesselRank.lean": {
+      "blob": "db36e9215e265cfb09488b585ca2926264e2fdb6",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "lean/ExactResults/BinaryGrid.lean": {
+      "blob": "ddd13d6ffb49300db6c91b4a456ed019434baf23",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "lean/ExactResults/Binomial.lean": {
+      "blob": "290f99a2ffe4a00fdf77c40d0ad0a7befbcbf4ba",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "lean/ExactResults/BlockBound.lean": {
+      "blob": "971e8d1df3002dd13debc405b3a75fc7d921db34",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/BlockSum.lean": {
+      "blob": "dbe54138a869ea5f2c3139fcaa996caed1a760cf",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/BranchComparison.lean": {
+      "blob": "18fab30c3e1cb00cb229102469daa4b4a2347956",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/CantorFourier.lean": {
+      "blob": "0bfcba10acf015d9bc3c6bc1d32e129a670326cb",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/ExactResults/Chains.lean": {
+      "blob": "d9cd7f749bb242fc64cd882cb6bd0c36b377e408",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "lean/ExactResults/Concatenation.lean": {
+      "blob": "0b5a59be6a3a9e0fa40ca9010778cccd096d0e96",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "lean/ExactResults/Coverage.lean": {
+      "blob": "411c0625032d94ba74fa31a72a85384ef9974d26",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "lean/ExactResults/CubicTable.lean": {
+      "blob": "ad134e322d11e9c7849cc5775e2f5c2d84645c65",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/CurveTest.lean": {
+      "blob": "dc0a550a318a02d23d2ad5a885c9eff107218d29",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/Cylinders.lean": {
+      "blob": "febc6bc41871ca433a44fbf7cd143be3e08fca02",
+      "first_path_commit": "a7b296c3e65118ff0a434281e10414a4481309b0"
+    },
+    "lean/ExactResults/DenseSamples.lean": {
+      "blob": "e0121c0f8a17b02055147c664d626f7e7b2d50c7",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/Determinants.lean": {
+      "blob": "8007c2726b52822808ea1492bfb2808236d07bed",
+      "first_path_commit": "aaab7627b7485a4cd2caa9a9dbda75b2a3984416"
+    },
+    "lean/ExactResults/DigitPlane.lean": {
+      "blob": "2e5f2a7d7662cec78d81f6b3b5d21213f3818a6b",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/ExactResults/DirectionalGrowth.lean": {
+      "blob": "6dc69f2bb341eb99ec233ae09149dbffad387d12",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/DivisorBlocks.lean": {
+      "blob": "15f36a7791f911d79bff9c6882d742345633d691",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/DriftCoordinate.lean": {
+      "blob": "b934bcdfffd92a2a93d99da79162654c33fcf301",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/DriftFamilies.lean": {
+      "blob": "081431da5405371d4d45125aadcfde4a7ed4b301",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/DriftHeight.lean": {
+      "blob": "92bbd9324df09f40c75951e46898fa035a351650",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/DriftTest.lean": {
+      "blob": "ee411034cc2a3d81e04d6e38fbfa781fedafa4d5",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/DyadicPairs.lean": {
+      "blob": "e654b347b00d445aa83231b71f7cb1f21028b2bc",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/EllipseAlgebra.lean": {
+      "blob": "7888a5e1893cdfe028ca9dea58aed5f016517b6a",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseAnalysis.lean": {
+      "blob": "eaaae8e7e5fe230b34222fb18299ee13fd84ace7",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseBridge.lean": {
+      "blob": "69fa30a73459e2aa90a1f11741860a374acb9382",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseCMKernel.lean": {
+      "blob": "47b723204abbf013817d3a254f87b1c9908c1861",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseCircle.lean": {
+      "blob": "baebe84ce35014858bf61373d07ebb414a5a6715",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseEight.lean": {
+      "blob": "5aab868376bf72fa0877bbd8d096002c31bf7255",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseFamily.lean": {
+      "blob": "f491dad8d3b397796f8290c164bf281232e54187",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseGeometry.lean": {
+      "blob": "c4ecdf7999be9ee697fd5c7969cba281b10a5a3a",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseInteger.lean": {
+      "blob": "efa913bebc0e6abb73dea7a1c790663904a7794a",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseIntegralKernel.lean": {
+      "blob": "d51d7b72fb53708ef6de597f4c8a554eb46ab079",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseLattice.lean": {
+      "blob": "a3a75c5c135da4365506c2a01ef554284257e9ef",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseLegendre.lean": {
+      "blob": "e50efe8d937346839eebcaa7c64c5b713b779326",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseModular.lean": {
+      "blob": "83acd2895dc9915f70165831c559763906ef0c33",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "lean/ExactResults/EllipsePeriodKernel.lean": {
+      "blob": "a0c1ac519f212b8ab6b34b24a3d7fcf314a5ce17",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseRelations.lean": {
+      "blob": "d1702aa681e8f8ccf4eaef3a4eef918d9eb0ca1d",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseSeven.lean": {
+      "blob": "b62be63ef67e59dadb397d775b14f0903412fcdf",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "lean/ExactResults/EllipseShape.lean": {
+      "blob": "e9582406bd85c77161e02a08958f1cdb77fe2bdd",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseShear.lean": {
+      "blob": "5266717b77ccb7cbf6b0776b6e9473e993957b7a",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/EllipseTransport.lean": {
+      "blob": "44b2a6acf43a5a76b79e431cf72c3f77dc346525",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "lean/ExactResults/Endpoint.lean": {
+      "blob": "1ecd13e500b8edcb97b9390920b2b41fd9125e2a",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/ExactResults/Escape.lean": {
+      "blob": "a9921c224aa3127a041dffa0c1b3a08da0136125",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "lean/ExactResults/ExceptionalCutoff.lean": {
+      "blob": "3a2084eb7afaedf1c1f58d1504eefec3bed74166",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/FHClipping.lean": {
+      "blob": "2f8c8828681776c8dc28d5a513a5fc878d54f4a9",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHContact.lean": {
+      "blob": "b36f07fccf19c78e325d6fffe0fdec37661d13c9",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHConvex.lean": {
+      "blob": "5ea143cdb059cc470769d204b1c323b0de67d2c6",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHDensity.lean": {
+      "blob": "1bd03b221c80c9dd0291809f0b6ee2860afa465b",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHFinite.lean": {
+      "blob": "4068495544cbbd16c5b81a68bfab43ccf9dc5a3b",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHGlobal.lean": {
+      "blob": "0f08e60435195507efb94e14e28daea3ba811e9b",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHIndependence.lean": {
+      "blob": "df93ef69581894730e4ebe74404ec24797bbe47c",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHOriginal.lean": {
+      "blob": "ce9715f914ece8eae984aea82dd31895badf3dcc",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHPeak.lean": {
+      "blob": "b95fd2a6a1eda059f0865f43aceaabe83ad98b43",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHPoles.lean": {
+      "blob": "1163c04df2b66a89b3b2760152ea47d96b704c49",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHSecants.lean": {
+      "blob": "b219319ba8bc82c2eaf5bfef0b6c7670663e5e79",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHSlopes.lean": {
+      "blob": "8614feada2f8ae124538f01b23e2d35ea7ba08f5",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FHTail.lean": {
+      "blob": "f207ad9e34d53eeda197c8ef45b4bd1dd00e733d",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "lean/ExactResults/FractionBins.lean": {
+      "blob": "316801c531c89490a18ad84c847f694a42def9f4",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/FractionCopies.lean": {
+      "blob": "841989aec14bf858ffa8811cc247f775aed08126",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/GapLimits.lean": {
+      "blob": "35fd184076abebc6da9f682e71f5384cae807885",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/GapProfiles.lean": {
+      "blob": "242f00c5ee5fe2adfacb7632bfa8e4e93f467966",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/GlobalSupport.lean": {
+      "blob": "238b6b55bc2fb0b76b873f8913d17444fa017554",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/GridGrowth.lean": {
+      "blob": "12c54125cccea15c24f8f68ba08bd00945d5d7c9",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/GrowthParameters.lean": {
+      "blob": "11d17e4b2e073591466c39027c70e6f2ca329f23",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/HeightExcess.lean": {
+      "blob": "35a45c6dfb8c5a964985f5400b1a0929e3ae4aa8",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/HeightExpansion.lean": {
+      "blob": "243f2248678b38d310972f609bd68e9e50db1c74",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/Incline.lean": {
+      "blob": "72ebc00681a8e98ca6f17be01d101291f895d8d8",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/IntegralCopies.lean": {
+      "blob": "087e6e9904d1ed259ecfce3a3545b2498d647561",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/IntegralSigns.lean": {
+      "blob": "ee757ca317a3b6c8de9777373bb422278406ef6f",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/KernelIntegral.lean": {
+      "blob": "eea6901ce39ff2d2657a6454b1de8219fea98bcd",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/LinearMass.lean": {
+      "blob": "a89559dd1d1cd8e647002eee5c8b6422f64d04a4",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/ExactResults/LiouvillianAmalgam.lean": {
+      "blob": "4e4468d9f16c6e0953a596b2aff7fc77d03a8364",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianAnyMeet.lean": {
+      "blob": "dccafba54eda143386774c1e00bf63b6d49d82c1",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianApplications.lean": {
+      "blob": "501f945cab8af6689b82bf37f69c6c3f1745aaa3",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianBasic.lean": {
+      "blob": "247a3e96403e8d06f41969820c5571b2d5c24987",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianBatchRank.lean": {
+      "blob": "23d81647cf931d6cb0b32a69602e83c3402f41b9",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianBlock.lean": {
+      "blob": "ef84c96039e381b7ec6fc595303d835d5b9e9911",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianBlockProjection.lean": {
+      "blob": "d542a77807ff1c8b04f2f4b753d396e08eeaba73",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianCharacter.lean": {
+      "blob": "feea0d52f3ad04ebb4d1716cad749cbc9928d392",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianCharacterCount.lean": {
+      "blob": "113b21a29b7e768f2a7876e61fffdf2d8c0ea0df",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianCharge.lean": {
+      "blob": "01344a9f18eddd2604883aa1ce705aa65c9f8c82",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianClosure.lean": {
+      "blob": "9d28c44178969509d24c3b80e8377412e59aff59",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianCost.lean": {
+      "blob": "fe2aecf9cffe5ffd83c9954d2607ceebb7c3360f",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianCovered.lean": {
+      "blob": "5497d488cdbdb4e5c9af7add4778d8c9bfc3fb4b",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianCurveDegree.lean": {
+      "blob": "6a9fc2a20626dedbfc8fddad4e19af61d3b58ce3",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianDiamond.lean": {
+      "blob": "7404e018aaf4e94f4c261c07b44955d00e62a50d",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianDirections.lean": {
+      "blob": "39411cb935f368dfb3f2887e024a94b94e3f4170",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianDisjoint.lean": {
+      "blob": "f9926cd6485e1eb3434e8ab8191616e4ced1a307",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianDisjointBase.lean": {
+      "blob": "d02e6048a6814ca0a1e0e689bf5a5d666bd8cca0",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianDomains.lean": {
+      "blob": "f972b1eff9754815ea8716179718b7c82e67f46f",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianDownsets.lean": {
+      "blob": "289163937903bd9fccbb2065514cd46d58fdb225",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianEndpoint.lean": {
+      "blob": "21d21cdd59337775165888d4801df1f33b99fde0",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianFieldRank.lean": {
+      "blob": "a9195df8fce2c5e00346c752fea67c0c62192470",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianFieldThreshold.lean": {
+      "blob": "d5ab6c93adadd0dfbd64070b215c82d72ac03537",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianFiniteSupport.lean": {
+      "blob": "1a66ec879bd7c357d008c830534f859845c8a1f7",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianForbidden.lean": {
+      "blob": "f341a3a14a1bc8bb61065552190dc5267a2f1035",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianFreeGraph.lean": {
+      "blob": "a4af40d88776bb17b9fa2d2c26e928c1e5689aca",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianGraphField.lean": {
+      "blob": "d9b1080e5160539d3e5dd7a3408d2c1856e60a65",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianGraphJoin.lean": {
+      "blob": "10bddc0dab59f0dddd4f043b2ebbcb7c6be20a8b",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianIncidence.lean": {
+      "blob": "85d91c1ca4f88c411657ed14aaf6e0981ff10531",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianJoint.lean": {
+      "blob": "0eb28663474c645be1dbc4c2146c77c379e6f559",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianLayer.lean": {
+      "blob": "3dcd3128ee8dfb0bb01133f3176682e521808c54",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianLeast.lean": {
+      "blob": "35e9827e88a6461b8647e2a868581a7daf3b94a3",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianLiftDual.lean": {
+      "blob": "09705a91b9652de17b1aff429a0e324d86db3ec4",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianLogSpace.lean": {
+      "blob": "806a0a96b493f4ce67c20732aa40d01e924601e6",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianMain.lean": {
+      "blob": "ca2acc3219308d9dc3b3006725f686854941effd",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianMixedPower.lean": {
+      "blob": "ea2779e519c143ceba6183cef3d8e7db10d01ba6",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianMovingCharacters.lean": {
+      "blob": "ddb729327533b053fe5eacf90b3f4bf3d3b6dab2",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianNoDiagonal.lean": {
+      "blob": "aff64df556aae1432f84e8c6d0b5e6d5297044bb",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianNodes.lean": {
+      "blob": "eb205b8b8293392dfcb72df3ed480585573096f0",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianObservation.lean": {
+      "blob": "00213b99938624c1ca9f0211aac66432870570ad",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianPairedRoots.lean": {
+      "blob": "9e9e8787d980577a1589cf47a8ec1ce5743a73d4",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianPhaseComparison.lean": {
+      "blob": "bf5f638de06608e52400e6d53eda5f4f0bc95e70",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianPolynomialPeriods.lean": {
+      "blob": "8e531e23527b8ee379f90ab5e4a5c0a6991ada1d",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianPowerBranches.lean": {
+      "blob": "58722d1315dccb393be3381015f9523d7de45541",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianPowerMixed.lean": {
+      "blob": "0f09bb6707ed37aa4f0f86b41603101e42da094f",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianPowerRelative.lean": {
+      "blob": "7d6d360443c147f1ded10a1e41ba0ffbea18a06d",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianPowerRoots.lean": {
+      "blob": "cff4b841ab09601ed3edd62c222ce83beeeb68c0",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianPowerTower.lean": {
+      "blob": "319a1ea78d3511f1a10e83feadb59261b02be016",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianPowerUniversal.lean": {
+      "blob": "229cbb60d5b94d696bf4786f7d70015c28b1e490",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianProjectTower.lean": {
+      "blob": "ac7d3d25d1527cfa34c3c9e965a619b9c617f9b0",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianProjection.lean": {
+      "blob": "f777849a799255db85114ebffc9741b281b55ec5",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRational.lean": {
+      "blob": "a9bb5adc3721fef77bbc703fedf453bc0dffb8a6",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRationalPhase.lean": {
+      "blob": "198bb419675552fea54cebc77f428076cb107f0b",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRationalRoots.lean": {
+      "blob": "bfba7a8522a218b94060370690eb087ccdb51bbd",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianReadings.lean": {
+      "blob": "aafa9890a9798f2a0e9c66af80cdbfb54ac1454f",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRelations.lean": {
+      "blob": "eeab59c83d5ceb708c25f6e7193a96d1f6739f99",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRelativeRank.lean": {
+      "blob": "d886e8a3f6436f31b82972b1e3d46b80c08cf716",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRoundField.lean": {
+      "blob": "0837d0f1332ac5f41f254fee94df83d9cf53b84c",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRowCycles.lean": {
+      "blob": "632867c3cec7d3ad1134f4c270fb18bdf1595947",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRowDomains.lean": {
+      "blob": "acf5ec325a12bffcde7b0c1527c47ddb28bbbef8",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRowField.lean": {
+      "blob": "9f1c1e6d84b8a5158721680d0e0f245c9f72a38f",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRowMatrix.lean": {
+      "blob": "86d8ddb4e37a6f96bec2ccacfcd0aad9177b303e",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRowPaths.lean": {
+      "blob": "1f02602a2bb8a597f63a767b1a825707a495aa74",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRowPoints.lean": {
+      "blob": "7d5149d170d4e51cb666561598aa685a3ce0ce29",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianRowWidth.lean": {
+      "blob": "77828cc40b11f189bac0be2d7f1fd277f95b9a50",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianSchedule.lean": {
+      "blob": "42f8a3933b4bc20409c893bc9af3f7752cae14b6",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianScheduleField.lean": {
+      "blob": "dc0cf753ae8ababebad20a52000595cb26f3e6b7",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianSerial.lean": {
+      "blob": "c1e8fce7b7352a9edb1a66175758cbe273f71206",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianShift.lean": {
+      "blob": "c84fe695821487edab60b2be0eebdc2b1ed2451e",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianSimple.lean": {
+      "blob": "71d29a0612fb7d063611c010d0a3d2dde4abb466",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianStrength.lean": {
+      "blob": "7551fd07309d73ceff575271f3781cc83ea1b262",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTangent.lean": {
+      "blob": "a1afd42750ddec74bc407a618c1dd704f0eeee5b",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTangentAnalytic.lean": {
+      "blob": "9f0af9a22829a3201f3becc37251825860933b1b",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTangentFields.lean": {
+      "blob": "2f0c22d80043972e0d279033d6a4f1ca7264b641",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTangentRoots.lean": {
+      "blob": "d02f03a7cb9151fb89a1b7e931eeba7de9b02bf2",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTensorDomain.lean": {
+      "blob": "669600f3771c0168e30dc0f1905064750b29c834",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianThreshold.lean": {
+      "blob": "fa058c0cf92589ca84e6314f08784db7bc5930f2",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTower.lean": {
+      "blob": "9a0c08cc181074cef239a36eebf6b89f7dbc1d4d",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTrace.lean": {
+      "blob": "5b04b25c38a0dd52eec46905cbda14d918fc3b73",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTransfer.lean": {
+      "blob": "db93c1c229f0ef04c6db17d995909a8607879122",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTranslation.lean": {
+      "blob": "54eacb40a98ab59f0dd118bfb84b4cfdbad0146a",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LiouvillianTriangle.lean": {
+      "blob": "7fc302f17e49c22913b6b0cb640d278878824353",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "lean/ExactResults/LogDense.lean": {
+      "blob": "c15ad249402e8cad0e73da3fb13c0ce4e8664194",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/MovingTarget.lean": {
+      "blob": "3ed2f8e132c9e05569bb43504b4663761ad2c7e0",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/NullObservers.lean": {
+      "blob": "7e1d77ac9b73870812c151778817484de7d36096",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "lean/ExactResults/Observers.lean": {
+      "blob": "ca644d8875e63517209709ff369ff94f83540ff6",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/ExactResults/OptimalGap.lean": {
+      "blob": "c7e45ecedcb288cbc785f12431732c188d3399bb",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/Pairs.lean": {
+      "blob": "cd22510aaf2001ad6d91eacf22a9e25244588e4f",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "lean/ExactResults/Palindrome.lean": {
+      "blob": "935fd45adbec485f7d6c498a190c617de659b79b",
+      "first_path_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+    },
+    "lean/ExactResults/PellGrowth.lean": {
+      "blob": "6c8b8ec987fba64a001f67e43242907028307c1f",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/PellIndex.lean": {
+      "blob": "be221ce300370700525c3c31df9633123674e5fa",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/PellSquare.lean": {
+      "blob": "7c67c4d83e8b2b4f4073db94bfa82c4094b48e6b",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/Phase.lean": {
+      "blob": "3947664e073539c304f896154f11c85893201ccd",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "lean/ExactResults/PhaseChoice.lean": {
+      "blob": "087f95873a1da73af825f605de7bae8d540ba25b",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/PhaseResidues.lean": {
+      "blob": "af7d30abd2168855315d055ba7e2f1b4a71b78c4",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/PhaseRounding.lean": {
+      "blob": "3e8bbb8f7df3ec2a85a5e748ee167378638dce65",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/PowerEnvelope.lean": {
+      "blob": "296b64c5461b4320bfa4bed388232c2ec33a2af9",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/PowerWindows.lean": {
+      "blob": "b14f7e75800cc8b4363091d2a7944e5337e355f7",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/Prices.lean": {
+      "blob": "6865c8890a22cb18c848677d9c71d9caadd59ec9",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "lean/ExactResults/RatioCriterion.lean": {
+      "blob": "b6997e9be875f8f780c62ab627694f3110076fe6",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/Records.lean": {
+      "blob": "5bd1203637b72a237f4488aa2068c33cdd685310",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "lean/ExactResults/Recurrence.lean": {
+      "blob": "7d978b6ee0aca3973cf184749f08e5c5e1134f61",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/ReflectedBump.lean": {
+      "blob": "540f49cc94ba12671f0d6454a4bac397155f43e3",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/Resonance.lean": {
+      "blob": "112da5a919f67771320117e24c5d120c4e2f25e5",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/ResonantBlock.lean": {
+      "blob": "6128a40e15ea50705f520641728b743283a723d9",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/ResonantScales.lean": {
+      "blob": "b2b707e9c3d02cb2a5a954d2ba6ecc595be7c07d",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/Returns.lean": {
+      "blob": "0ea1452725318cdaddb0a58eee2e75ea166d3c18",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "lean/ExactResults/RieszBump.lean": {
+      "blob": "6bc40d278b18728ff052ae079a99e731d02aeeee",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/RotationFrame.lean": {
+      "blob": "940a40dbd0ffe149dd321917790ad8d710654c9b",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/SampleTests.lean": {
+      "blob": "d0f527a316b5f8547c967bf3e66e1d994532ceec",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/Sector.lean": {
+      "blob": "510923284f0011e79a9dc3335eb34219f23ad3b2",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/Separation.lean": {
+      "blob": "65c8151064167a3bf13b7ef601d89915b466e02f",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/SharpGap.lean": {
+      "blob": "73261760d6b4e1cf03b91e68b04184871b21d43a",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/SignedGroups.lean": {
+      "blob": "2089d7f343170597d9d1b3ecb24caf13076bf4ea",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/StrideEstimate.lean": {
+      "blob": "119e46125a2037abac32ddb15d54735dfe4431be",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/TargetDistance.lean": {
+      "blob": "37bad034e4890f072e92e1850a6a9e1d9caf9923",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "lean/ExactResults/TolerantArcs.lean": {
+      "blob": "bb43ddc148bb04343a63e204adebe38e77dd80b0",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "lean/ExactResults/Trinomial.lean": {
+      "blob": "e2082508da5fb000177d5b7ecb880940a9b3e5f0",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/Turning.lean": {
+      "blob": "cce3d432b93777d36f31bc70a7e99074dc898cfd",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "lean/ExactResults/TwoIntervals.lean": {
+      "blob": "f9c5620b788243d8592a69f6b0476a840a476f28",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "lean/ExactResults/TwoPeaks.lean": {
+      "blob": "97142e6967b9cac5a2107529ef36b1c59eec3349",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "lean/ExactResults/Walks.lean": {
+      "blob": "18967d26b6760cdef757e3a10f4e76235c4cbff4",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "lean/ExactResults/Weight.lean": {
+      "blob": "af327c362881e2560035aed1ccc7fdb717ef6a09",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "lean/lake-manifest.json": {
+      "blob": "4898650d3cc45772b4ef741bc4aeb9526f0612c6",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/lakefile.toml": {
+      "blob": "9ce2a7e8bdc690f9976def432ff14f9eb44c8ce0",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "lean/lean-toolchain": {
+      "blob": "67dcc138cdeb6393eaef1a24819fec47ec4d0f91",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "papers/arcs/article.inc": {
+      "blob": "393ff09ebbb758fcfe8e29b25e0bc457eebd377b",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "papers/arcs/en.pdf": {
+      "blob": "8d097e45c5cc5794ee34cb9e8fd9f49d66527f9b",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "papers/arcs/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "papers/arcs/references.bib": {
+      "blob": "368b4f7a5be7f685c000cc149b1fc489ba4303f5",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "papers/arcs/zh.pdf": {
+      "blob": "0205c846d04248d1c1a6a29390563d103e5a9483",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "papers/arcs/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "papers/bessel/article.inc": {
+      "blob": "a72156efa9e2b8d3d777e9cdea33fe518e28fc1f",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "papers/bessel/en.pdf": {
+      "blob": "7c312f3aee11a063399aaceed3a1dedde9b9f270",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "papers/bessel/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "papers/bessel/references.bib": {
+      "blob": "367ca3c6f96938e3badfff324a068452fa966e1a",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "papers/bessel/zh.pdf": {
+      "blob": "d3491fe3cb1889f97cc87e17120a36e417bb174b",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "papers/bessel/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "papers/cylinders/article.inc": {
+      "blob": "7c735d066722d5d3c241c83c60096c73c414bb04",
+      "first_path_commit": "a7b296c3e65118ff0a434281e10414a4481309b0"
+    },
+    "papers/cylinders/en.pdf": {
+      "blob": "0e699a063634901bd85198f42b6d5783c295183e",
+      "first_path_commit": "a7b296c3e65118ff0a434281e10414a4481309b0"
+    },
+    "papers/cylinders/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "a7b296c3e65118ff0a434281e10414a4481309b0"
+    },
+    "papers/cylinders/references.bib": {
+      "blob": "2e56c0cb9fc3cca3957dae590055d20092b3711c",
+      "first_path_commit": "a7b296c3e65118ff0a434281e10414a4481309b0"
+    },
+    "papers/cylinders/zh.pdf": {
+      "blob": "23024ba5d68fa97dd2e59f42ca7098c5e24250e4",
+      "first_path_commit": "a7b296c3e65118ff0a434281e10414a4481309b0"
+    },
+    "papers/cylinders/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "a7b296c3e65118ff0a434281e10414a4481309b0"
+    },
+    "papers/directions/article.inc": {
+      "blob": "86b3fb8326ca4af25d43c0274a99b1c1e2e00a47",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "papers/directions/en.pdf": {
+      "blob": "cd29c4c397c47bb761dd618fd29660974660506c",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "papers/directions/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "papers/directions/references.bib": {
+      "blob": "175b363338cfcb553f4926fd90722a5c18e66328",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "papers/directions/zh.pdf": {
+      "blob": "4f77d816e18c3181e92e771fae8446a6711ff8c9",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "papers/directions/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "papers/ellipses/article.inc": {
+      "blob": "b2a8ae0a65690c41be573e9628ef8be7f40b6424",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "papers/ellipses/en.pdf": {
+      "blob": "0806edc41066e7081241f9f12e9f363bdbfaaac3",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "papers/ellipses/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "papers/ellipses/references.bib": {
+      "blob": "353efe16def4fc1cdb92fd843874bf0e9774198c",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "papers/ellipses/zh.pdf": {
+      "blob": "edb3c065f270c59f28a4d61c59f3ad10ce1e7330",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "papers/ellipses/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "papers/exponents/article.inc": {
+      "blob": "bf47c239fbf584816bc5e5bea583cb9aa29541f3",
+      "first_path_commit": "aaab7627b7485a4cd2caa9a9dbda75b2a3984416"
+    },
+    "papers/exponents/en.pdf": {
+      "blob": "c63ba4e23f43966707cd479439de1e7b4960890f",
+      "first_path_commit": "aaab7627b7485a4cd2caa9a9dbda75b2a3984416"
+    },
+    "papers/exponents/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "aaab7627b7485a4cd2caa9a9dbda75b2a3984416"
+    },
+    "papers/exponents/references.bib": {
+      "blob": "7bc4f0ab884bc946075bfbb82bb8d043377d98df",
+      "first_path_commit": "aaab7627b7485a4cd2caa9a9dbda75b2a3984416"
+    },
+    "papers/exponents/zh.pdf": {
+      "blob": "66d9e9bcf916a74835eba6755bb0c6ff5cd0fc65",
+      "first_path_commit": "aaab7627b7485a4cd2caa9a9dbda75b2a3984416"
+    },
+    "papers/exponents/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "aaab7627b7485a4cd2caa9a9dbda75b2a3984416"
+    },
+    "papers/flint/article.inc": {
+      "blob": "a712504bb838456efe9b9857a04903578bdd0be2",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "papers/flint/en.pdf": {
+      "blob": "133f3240d1e9227c13c7161d40d947896e7d490e",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "papers/flint/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "papers/flint/references.bib": {
+      "blob": "85991c45d683ca3dbcb63a4199221ae935695320",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "papers/flint/zh.pdf": {
+      "blob": "0ec5e00ab4dda1654ab24c8411e05ca1ecdfcea6",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "papers/flint/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "papers/layout.inc": {
+      "blob": "b5715ef53176b197530c8be62ddb29ae226a136c",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "papers/liouvillian/article.inc": {
+      "blob": "7a430573ab2d4ad9e0688a10587fcb3d88294592",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "papers/liouvillian/en.pdf": {
+      "blob": "851242e7fbfd95947beea319ef357335a5172db6",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "papers/liouvillian/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "papers/liouvillian/references.bib": {
+      "blob": "600750648c2d833ede9f2fa238f99e1b53e3a87e",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "papers/liouvillian/zh.pdf": {
+      "blob": "9e5727a0d2e8d7333555f5f04083ddf39f32e946",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "papers/liouvillian/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "papers/palindromes/article.inc": {
+      "blob": "f07b6a46a807bcde6ea2d0e852c5f8c1537cd130",
+      "first_path_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+    },
+    "papers/palindromes/en.pdf": {
+      "blob": "16f6f443a45420343dc28ae06af3e04d12297136",
+      "first_path_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+    },
+    "papers/palindromes/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+    },
+    "papers/palindromes/references.bib": {
+      "blob": "dcd5ffa20d75beb09356fa2109a11e245a45aa06",
+      "first_path_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+    },
+    "papers/palindromes/zh.pdf": {
+      "blob": "b06cdda3bad6ee58f1215c2c765d79f2bd818041",
+      "first_path_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+    },
+    "papers/palindromes/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+    },
+    "papers/projections/article.inc": {
+      "blob": "f23211096b5aeb87c4c149fe672b562adf39b142",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "papers/projections/en.pdf": {
+      "blob": "1f729ec3a97b04e151083bc4101510757ec11599",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "papers/projections/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "papers/projections/references.bib": {
+      "blob": "b8b781c42110459ad9683caf6b6632e15c891fad",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "papers/projections/zh.pdf": {
+      "blob": "3467833d161d85f7417501222c12a19835b5b42c",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "papers/projections/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "papers/quadratic/article.inc": {
+      "blob": "0b6169b41d4fe96aca2e69d0fd17acba5187a43f",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "papers/quadratic/en.pdf": {
+      "blob": "e4034c5b105b870ff0608d87454f70ddb4f2b78e",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "papers/quadratic/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "papers/quadratic/references.bib": {
+      "blob": "fd722827717d6d6b3df14b567b9d08f7884a61ec",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "papers/quadratic/zh.pdf": {
+      "blob": "89cbb23800e8b5990836a6c2a194f390417f5340",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "papers/quadratic/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+    },
+    "papers/radial/article.inc": {
+      "blob": "8fec999b91f2feb3253494761fe2e43915b67f9c",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "papers/radial/en.pdf": {
+      "blob": "a1e38a928abfc13fc97f336d27e5128b0b620446",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "papers/radial/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "papers/radial/references.bib": {
+      "blob": "e995d7e1349eab1e262456d39507d053e8de007d",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "papers/radial/zh.pdf": {
+      "blob": "a85fe37b261abc6a3af8a0903e5b03fd5842283f",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "papers/radial/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+    },
+    "papers/sector/article.inc": {
+      "blob": "dcf935b0fa16985cb446c8521f62db266b0ad177",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "papers/sector/en.pdf": {
+      "blob": "e9b3d7f035041cafda602a94cbeee0f4a088f401",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "papers/sector/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "papers/sector/references.bib": {
+      "blob": "b893cddc4fe5dcfc19e1bba7de68d79df408373a",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "papers/sector/zh.pdf": {
+      "blob": "53cfbddcade0b59e50b698a3ec63fbe96a77bbdf",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "papers/sector/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+    },
+    "papers/seven/article.inc": {
+      "blob": "d51ba07dab03d6bb2a2001f04c76bf74b1151537",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "papers/seven/en.pdf": {
+      "blob": "57a72ff093f815f19d27e2e7e08ac1f25c6e496c",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "papers/seven/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "papers/seven/references.bib": {
+      "blob": "e708fe6af305fefca156fa7385828e599d1951f0",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "papers/seven/zh.pdf": {
+      "blob": "848a631547e45b85168d4ff17fa502d89decb556",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "papers/seven/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "papers/tents/article.inc": {
+      "blob": "857ac367a44d152b147b3a71e124ffd9b54b0c7e",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "papers/tents/en.pdf": {
+      "blob": "7ddc8b9b9f3ac0b8310aa10a8414d39dc93e5e8f",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "papers/tents/en.tex": {
+      "blob": "59ff1bb6803d23f15256f854b44edaf15ea86af0",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "papers/tents/references.bib": {
+      "blob": "fb2d7470d9bbbf9112c266e1532fae7ab0f3ac83",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "papers/tents/zh.pdf": {
+      "blob": "fa69d18c5edba1ef2b22ee8ebfb47cc0505a9c81",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "papers/tents/zh.tex": {
+      "blob": "e5384e1d585b1dbe2f92b706ed7d800d76c8fc53",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "scripts/binary_cf.py": {
+      "blob": "5e7ce6b7573e7ff7c90f7cfad948fd17727d42ba",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "scripts/check.py": {
+      "blob": "7616d7b4d3d82baffacd75064342f4ee38062eec",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "scripts/check_lean.py": {
+      "blob": "81a5ed66795410d1b239455d39e4a02944742885",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "scripts/check_seven_sources.py": {
+      "blob": "2c41f54c3e2f8706e0f3d0e2af69eafd7394be13",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "scripts/ellipses/check_rational.py": {
+      "blob": "6f2dcd6442aea57eaccea8f6a78e5cc3e9c4017b",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "scripts/ellipses/rational_classes.py": {
+      "blob": "96ba4756d57d12e6cf0c10e01a6159b9e14b9d41",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "scripts/ellipses/rational_ideal.py": {
+      "blob": "1cb504625dc52436811e1b4cdfbb5feb85893d33",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "scripts/ellipses/square_ideal.py": {
+      "blob": "4d59306ad6d98cc83bd195a18d1b310ee209d4f1",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "scripts/generate_arcs.py": {
+      "blob": "7143bdc8852335417a866db479ca3c845453f540",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "scripts/generate_flint.py": {
+      "blob": "9d09a02066b9285f4edf29bbfed95769da889d59",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "scripts/generate_ratio.py": {
+      "blob": "5c0df78624d0937a579f1390be4b05c03d845e05",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "scripts/generate_signs.py": {
+      "blob": "db39e34d24f00ab81760ea056d3dfd02a725f473",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "scripts/generate_tents.py": {
+      "blob": "a7bebc088e9a21c378bd63752699cc63d486e4d6",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "scripts/liouvillian/README.md": {
+      "blob": "cf94a65aa08482d96b248341582c69971e169104",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "scripts/liouvillian/Unconditional.lean": {
+      "blob": "2d020d705672f7ec96ec76bd2da910f90fc905de",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "scripts/liouvillian/audit_replay.py": {
+      "blob": "9bdd3855b7840b69fa688fc78ffce354512b371b",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "scripts/liouvillian/convert.py": {
+      "blob": "a57228bbd06760dfc9eb551498565118ca8c411e",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "scripts/liouvillian/inputs.json": {
+      "blob": "8078dde3187082e6a1c478df9952f55fd84316e6",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "scripts/liouvillian/prepare.py": {
+      "blob": "7e89870ea190e06eb14e83e283b0232a64522fd7",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "scripts/liouvillian/replay.json": {
+      "blob": "389f41fb9c6215eb7c770896a66c2bb2c2c7b793",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "scripts/package.py": {
+      "blob": "8905ec779791ec1b41864519e1c3853d4da2d921",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "scripts/papers.py": {
+      "blob": "96623dcee3e4f6c083edc8ac784b26d2b77be266",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "scripts/pdf-requirements.txt": {
+      "blob": "e88b823b753fc5aa1a6c204378bcd65584f9e52b",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "scripts/pdf_audit.py": {
+      "blob": "f23bf279ddeb2dc081442bc75c2311e9eba9c833",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "verification/arc_search.py": {
+      "blob": "5bb89d5a0c4d8776a61349131eb8fb850add7f2e",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "verification/arcs.py": {
+      "blob": "a9ed64f88dd01092598d91162e16a200beb81bd8",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "verification/flint.py": {
+      "blob": "b53a609f7d4d0eeaa9b3777ff680871205d4c2a3",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "verification/ratio.py": {
+      "blob": "df47c1708541653948607cc068e8b9014ddb1abe",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "verification/tents.py": {
+      "blob": "fda63426131d60e48ad4629c57d524a1132c5ac3",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "verification/test_arcs.py": {
+      "blob": "4a6d10c5af7a45a2c9cbf16bc17b927a21b8360c",
+      "first_path_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+    },
+    "verification/test_artifacts.py": {
+      "blob": "78215b3e643a31e63233a13268cb067012368e7c",
+      "first_path_commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+    },
+    "verification/test_bessel.py": {
+      "blob": "bcda349b70f675a8646f1485d02513b1fcbe1e1a",
+      "first_path_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+    },
+    "verification/test_cylinders.py": {
+      "blob": "9b7e7e487316ac50dd632371e52a6a8dc2fc7810",
+      "first_path_commit": "a7b296c3e65118ff0a434281e10414a4481309b0"
+    },
+    "verification/test_ellipse_calculators.py": {
+      "blob": "ce2158a0393507520408948fe09cd66ee523d40e",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "verification/test_ellipses.py": {
+      "blob": "63afb905bbf5fe1b0ffc7f9a2179858fa0c4a92e",
+      "first_path_commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+    },
+    "verification/test_flint.py": {
+      "blob": "3050c1b0afdfffaddb75746c803a5443b81d6769",
+      "first_path_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736"
+    },
+    "verification/test_liouvillian.py": {
+      "blob": "86d2d96f04a6855d5062ff7ac3e04a64317d7fc8",
+      "first_path_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+    },
+    "verification/test_palindromes.py": {
+      "blob": "067a7b124147a35f9aab84de895ff91e11b402f1",
+      "first_path_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+    },
+    "verification/test_ratio.py": {
+      "blob": "e9ec377ef50ed6567544e99b2003c83264ca2899",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "verification/test_seven.py": {
+      "blob": "01a368ba6554594a04a6f6e84ac6a659e1a99962",
+      "first_path_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+    },
+    "verification/test_signs.py": {
+      "blob": "be145e6fa2308c1fc5ffefaf91f7848d66deb1bf",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    },
+    "verification/test_tents.py": {
+      "blob": "b9fa7fef568f5c7f8dfee5e00bde1731ad156a03",
+      "first_path_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+    },
+    "verification/verify_signs.py": {
+      "blob": "bbf111acfce8802056715d06d2f7e14bc2a6989a",
+      "first_path_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+    }
+  },
+  "scripts": {
+    "scripts/binary_cf.py": {
+      "first_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736",
+      "tests": []
+    },
+    "scripts/check.py": {
+      "first_commit": "bde15209ebefce3871cbca53e6e64900c25554b4",
+      "tests": []
+    },
+    "scripts/check_lean.py": {
+      "first_commit": "bde15209ebefce3871cbca53e6e64900c25554b4",
+      "tests": []
+    },
+    "scripts/check_seven_sources.py": {
+      "first_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d",
+      "tests": []
+    },
+    "scripts/ellipses/check_rational.py": {
+      "first_commit": "57e09f44654298ff655340fcdcc239075c7623b0",
+      "tests": []
+    },
+    "scripts/ellipses/rational_classes.py": {
+      "first_commit": "57e09f44654298ff655340fcdcc239075c7623b0",
+      "tests": []
+    },
+    "scripts/ellipses/rational_ideal.py": {
+      "first_commit": "57e09f44654298ff655340fcdcc239075c7623b0",
+      "tests": []
+    },
+    "scripts/ellipses/square_ideal.py": {
+      "first_commit": "57e09f44654298ff655340fcdcc239075c7623b0",
+      "tests": []
+    },
+    "scripts/generate_arcs.py": {
+      "first_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7",
+      "tests": []
+    },
+    "scripts/generate_flint.py": {
+      "first_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736",
+      "tests": []
+    },
+    "scripts/generate_ratio.py": {
+      "first_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c",
+      "tests": []
+    },
+    "scripts/generate_signs.py": {
+      "first_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c",
+      "tests": []
+    },
+    "scripts/generate_tents.py": {
+      "first_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838",
+      "tests": []
+    },
+    "scripts/liouvillian/audit_replay.py": {
+      "first_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9",
+      "tests": []
+    },
+    "scripts/liouvillian/convert.py": {
+      "first_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9",
+      "tests": []
+    },
+    "scripts/liouvillian/prepare.py": {
+      "first_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9",
+      "tests": []
+    },
+    "scripts/package.py": {
+      "first_commit": "bde15209ebefce3871cbca53e6e64900c25554b4",
+      "tests": []
+    },
+    "scripts/papers.py": {
+      "first_commit": "bde15209ebefce3871cbca53e6e64900c25554b4",
+      "tests": []
+    },
+    "scripts/pdf_audit.py": {
+      "first_commit": "bde15209ebefce3871cbca53e6e64900c25554b4",
+      "tests": []
+    },
+    "verification/arc_search.py": {
+      "first_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7",
+      "tests": []
+    },
+    "verification/arcs.py": {
+      "first_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7",
+      "tests": []
+    },
+    "verification/flint.py": {
+      "first_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736",
+      "tests": []
+    },
+    "verification/ratio.py": {
+      "first_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c",
+      "tests": []
+    },
+    "verification/tents.py": {
+      "first_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838",
+      "tests": []
+    },
+    "verification/test_arcs.py": {
+      "first_commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7",
+      "tests": [
+        "test_six",
+        "test_endpoint_range_additions",
+        "test_corrupt_price",
+        "test_wrong_score_or_length",
+        "test_corrupt_start",
+        "test_missing_row",
+        "test_thresholds",
+        "test_small_continuum"
+      ]
+    },
+    "verification/test_artifacts.py": {
+      "first_commit": "bde15209ebefce3871cbca53e6e64900c25554b4",
+      "tests": [
+        "test_entry",
+        "test_duplicate",
+        "test_invalid_paths",
+        "test_removed_target",
+        "test_inventory",
+        "test_wrapping",
+        "test_reject_unlisted_dependency",
+        "test_incomplete_or_repeated"
+      ]
+    },
+    "verification/test_bessel.py": {
+      "first_commit": "11df9a7a139f72b70338f0aaf90912cac61870a4",
+      "tests": [
+        "test_wronskian_and_rotation_support",
+        "test_projective_recovery",
+        "test_weight_cancellation",
+        "test_three_determinants",
+        "test_quadratic_norm",
+        "test_phase_bounds",
+        "test_resonant_coefficients",
+        "test_positive_pole_brackets"
+      ]
+    },
+    "verification/test_cylinders.py": {
+      "first_commit": "a7b296c3e65118ff0a434281e10414a4481309b0",
+      "tests": [
+        "test_rounded_bound",
+        "test_three_layers",
+        "test_long_family",
+        "test_missing_support"
+      ]
+    },
+    "verification/test_ellipse_calculators.py": {
+      "first_commit": "57e09f44654298ff655340fcdcc239075c7623b0",
+      "tests": [
+        "test_reconstruction",
+        "test_generators",
+        "test_parameter_ambiguity"
+      ]
+    },
+    "verification/test_ellipses.py": {
+      "first_commit": "57e09f44654298ff655340fcdcc239075c7623b0",
+      "tests": [
+        "test_circle",
+        "test_shapes",
+        "test_landen",
+        "test_rows",
+        "test_elimination",
+        "test_integral_quartets",
+        "test_wrong_signs"
+      ]
+    },
+    "verification/test_flint.py": {
+      "first_commit": "75aaa253f1a6823e4ac7892693e744242e1cc736",
+      "tests": [
+        "test_regeneration",
+        "test_interval_route",
+        "test_inflated_entry",
+        "test_repeated_nonunit",
+        "test_tail_and_basis",
+        "test_frozen_count",
+        "test_cylinders"
+      ]
+    },
+    "verification/test_liouvillian.py": {
+      "first_commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9",
+      "tests": [
+        "test_vandermonde_power_path",
+        "test_vandermonde_ratios_and_phases",
+        "test_phase_compatibility",
+        "test_periodic_top_coefficient",
+        "test_double_roots",
+        "test_height_threshold",
+        "test_spherical_recurrence",
+        "test_cayley_inverse_symmetry",
+        "test_schedules_by_reachable_sets",
+        "test_support_threshold",
+        "test_ray_multiplicity",
+        "test_locations",
+        "test_declaration_coverage"
+      ]
+    },
+    "verification/test_palindromes.py": {
+      "first_commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff",
+      "tests": [
+        "test_prefix_boundaries",
+        "test_resonant_moments",
+        "test_first_special_values",
+        "test_sharpness_tables",
+        "test_delayed_resonance"
+      ]
+    },
+    "verification/test_ratio.py": {
+      "first_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c",
+      "tests": [
+        "test_reproduction",
+        "test_analytic_inputs",
+        "test_moved_roots",
+        "test_mutations",
+        "test_strict_json"
+      ]
+    },
+    "verification/test_seven.py": {
+      "first_commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d",
+      "tests": [
+        "test_symbolic_recovery",
+        "test_each_missing_perimeter",
+        "test_modular_derivatives",
+        "test_square_lattice"
+      ]
+    },
+    "verification/test_signs.py": {
+      "first_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c",
+      "tests": [
+        "test_regeneration",
+        "test_changed_claims",
+        "test_changed_witnesses",
+        "test_shape_and_types",
+        "test_strict_start",
+        "test_boundary_and_crossing",
+        "test_terminal_phase",
+        "test_insufficient_margins",
+        "test_rational_constants"
+      ]
+    },
+    "verification/test_tents.py": {
+      "first_commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838",
+      "tests": [
+        "test_margins",
+        "test_wave",
+        "test_bracket_signs",
+        "test_box_cover",
+        "test_invalid_json",
+        "test_walk_counts",
+        "test_binary_transitions"
+      ]
+    },
+    "verification/verify_signs.py": {
+      "first_commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c",
+      "tests": []
+    }
+  }
+}

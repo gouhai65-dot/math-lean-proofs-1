@@ -3,10 +3,9 @@ message: "Please cite the paper by title and include this repository version whe
 title: "Arithmetic and Fractals"
 type: software
 authors:
-  - name: "Arithmetic and Fractals"
+  - name: "Anonymous"
 version: 0.15.0
 date-released: 2026-12-29
-repository-code: "https://github.com/gouhai65-dot/math-lean-proofs-1"
 abstract: "Bilingual mathematical preprints with Lean proofs for selected results and reproducible verification scripts."
 keywords:
   - fractal geometry

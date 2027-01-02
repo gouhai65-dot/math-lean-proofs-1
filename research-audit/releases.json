@@ -1,0 +1,1517 @@
+[
+  {
+    "tag": "v0.15.0",
+    "name": "Arithmetic and Fractals v0.15.0",
+    "published_at": "2026-12-29T08:09:20Z",
+    "page": "releases/tag/v0.15.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.15.0.zip",
+        "size": 14154174,
+        "digest": "sha256:7307bd89f0244a9a773d2c5ca410f19aa9b15963e389581b0ad0c4831d37012e"
+      },
+      {
+        "name": "bessel-en.pdf",
+        "size": 171976,
+        "digest": "sha256:1bc90e41f39ecbe1e13ca31820c614c74310837c13305525d5766b690e187074"
+      },
+      {
+        "name": "bessel-zh.pdf",
+        "size": 332621,
+        "digest": "sha256:0f0d16351c0b4c1e73cfbbd47d11fea8e33ce6d64ce3db76436e97f929a1bf1c"
+      },
+      {
+        "name": "cylinders-en.pdf",
+        "size": 67240,
+        "digest": "sha256:0a8ae1b20fc5b720577aa17c39afa69c8adca8a5b83b53b745085f40528f2a34"
+      },
+      {
+        "name": "cylinders-zh.pdf",
+        "size": 163542,
+        "digest": "sha256:b4a7689ac37e7d9ad0883a10f714a731ab02180d166cb5a191d0517f46a74630"
+      },
+      {
+        "name": "directions-en.pdf",
+        "size": 333820,
+        "digest": "sha256:ffc65097a1cf2efed619cdbd598ef610cce1d0887b7f7922b34614dab20b772b"
+      },
+      {
+        "name": "directions-zh.pdf",
+        "size": 517833,
+        "digest": "sha256:92cc42228c4037c3bbbb10f66ac3c6d204476fdcc51d6160d0d00e68e0329f0e"
+      },
+      {
+        "name": "ellipses-en.pdf",
+        "size": 129381,
+        "digest": "sha256:1408b8ba36d1c850cae83706ec438a96c9d2bd60368519001e1476e26bec658b"
+      },
+      {
+        "name": "ellipses-zh.pdf",
+        "size": 268761,
+        "digest": "sha256:26043e99867dede7dbe042dbd3a29af4cc20ae8dcc37ca7e1f6819a6610517e4"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "flint-en.pdf",
+        "size": 152937,
+        "digest": "sha256:016938c3a0107fa27e2233317658a08751f82ed7e7a22e42b7c2ff9787d4f1fe"
+      },
+      {
+        "name": "flint-zh.pdf",
+        "size": 309742,
+        "digest": "sha256:2acdc6979c793da54d0831d86972e15774bffcf44e357d7018bd8cbacb612d04"
+      },
+      {
+        "name": "liouvillian-en.pdf",
+        "size": 1322400,
+        "digest": "sha256:bc6ff974a83d00a98d9e13acf9b72085d7bc809286dd8a5b47a0f04b22effa56"
+      },
+      {
+        "name": "liouvillian-zh.pdf",
+        "size": 1486784,
+        "digest": "sha256:b963d773d7a45a9088e06d143c85afcf9eee2ac033bae2da9ecc81e7c05d7ddb"
+      },
+      {
+        "name": "palindromes-en.pdf",
+        "size": 137826,
+        "digest": "sha256:c40979d241d306e1e29c744a92f94e91293a052673aa3d39f339dbf7c4780f95"
+      },
+      {
+        "name": "palindromes-zh.pdf",
+        "size": 287697,
+        "digest": "sha256:e0ddf29a5eea8b2733290a6724a07fc20f78ed969af9283a86b2e7c372d30e6d"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "quadratic-en.pdf",
+        "size": 167132,
+        "digest": "sha256:e53aa23bfaaed002adad8726fd1c9a6857e427ff6506470f11542831e27491d1"
+      },
+      {
+        "name": "quadratic-zh.pdf",
+        "size": 301035,
+        "digest": "sha256:c77ab67f243f8a6084b53d1e616f475f8d806bccba48f77d87b311ed78ed4e3e"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "seven-en.pdf",
+        "size": 87483,
+        "digest": "sha256:978f248a29ec8c46d6568f98924dc33c11c14b29e2e49fb346c136b3cc837d49"
+      },
+      {
+        "name": "seven-zh.pdf",
+        "size": 212453,
+        "digest": "sha256:b0b2a413f0a5533c84e70440828a36ee6821bafa6eecc406316f1eef964431e0"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 2552,
+        "digest": "sha256:98e798c5c32d1f3f86a5b0ef8d547cf8b7f5bad696cd05a285bbffa35d3d7c88"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "6c433043aa4189730e6dbe8ab882ff23a36442a9"
+  },
+  {
+    "tag": "v0.14.0",
+    "name": "Arithmetic and Fractals v0.14.0",
+    "published_at": "2026-12-28T14:39:22Z",
+    "page": "releases/tag/v0.14.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.14.0.zip",
+        "size": 8832583,
+        "digest": "sha256:bb755ffadee86e37fbfa3a16965d2f2ec622aa09d73c586205f9bf78a570d01a"
+      },
+      {
+        "name": "bessel-en.pdf",
+        "size": 171976,
+        "digest": "sha256:1bc90e41f39ecbe1e13ca31820c614c74310837c13305525d5766b690e187074"
+      },
+      {
+        "name": "bessel-zh.pdf",
+        "size": 332621,
+        "digest": "sha256:0f0d16351c0b4c1e73cfbbd47d11fea8e33ce6d64ce3db76436e97f929a1bf1c"
+      },
+      {
+        "name": "cylinders-en.pdf",
+        "size": 67240,
+        "digest": "sha256:0a8ae1b20fc5b720577aa17c39afa69c8adca8a5b83b53b745085f40528f2a34"
+      },
+      {
+        "name": "cylinders-zh.pdf",
+        "size": 163542,
+        "digest": "sha256:b4a7689ac37e7d9ad0883a10f714a731ab02180d166cb5a191d0517f46a74630"
+      },
+      {
+        "name": "directions-en.pdf",
+        "size": 333820,
+        "digest": "sha256:ffc65097a1cf2efed619cdbd598ef610cce1d0887b7f7922b34614dab20b772b"
+      },
+      {
+        "name": "directions-zh.pdf",
+        "size": 517833,
+        "digest": "sha256:92cc42228c4037c3bbbb10f66ac3c6d204476fdcc51d6160d0d00e68e0329f0e"
+      },
+      {
+        "name": "ellipses-en.pdf",
+        "size": 129381,
+        "digest": "sha256:1408b8ba36d1c850cae83706ec438a96c9d2bd60368519001e1476e26bec658b"
+      },
+      {
+        "name": "ellipses-zh.pdf",
+        "size": 268761,
+        "digest": "sha256:26043e99867dede7dbe042dbd3a29af4cc20ae8dcc37ca7e1f6819a6610517e4"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "flint-en.pdf",
+        "size": 152937,
+        "digest": "sha256:016938c3a0107fa27e2233317658a08751f82ed7e7a22e42b7c2ff9787d4f1fe"
+      },
+      {
+        "name": "flint-zh.pdf",
+        "size": 309742,
+        "digest": "sha256:2acdc6979c793da54d0831d86972e15774bffcf44e357d7018bd8cbacb612d04"
+      },
+      {
+        "name": "palindromes-en.pdf",
+        "size": 137826,
+        "digest": "sha256:c40979d241d306e1e29c744a92f94e91293a052673aa3d39f339dbf7c4780f95"
+      },
+      {
+        "name": "palindromes-zh.pdf",
+        "size": 287697,
+        "digest": "sha256:e0ddf29a5eea8b2733290a6724a07fc20f78ed969af9283a86b2e7c372d30e6d"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "quadratic-en.pdf",
+        "size": 167132,
+        "digest": "sha256:e53aa23bfaaed002adad8726fd1c9a6857e427ff6506470f11542831e27491d1"
+      },
+      {
+        "name": "quadratic-zh.pdf",
+        "size": 301035,
+        "digest": "sha256:c77ab67f243f8a6084b53d1e616f475f8d806bccba48f77d87b311ed78ed4e3e"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "seven-en.pdf",
+        "size": 87483,
+        "digest": "sha256:978f248a29ec8c46d6568f98924dc33c11c14b29e2e49fb346c136b3cc837d49"
+      },
+      {
+        "name": "seven-zh.pdf",
+        "size": 212453,
+        "digest": "sha256:b0b2a413f0a5533c84e70440828a36ee6821bafa6eecc406316f1eef964431e0"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 2382,
+        "digest": "sha256:d927086e511f837571d2b063429b58694407b997ac3c21f65f628d77217f2c09"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "11df9a7a139f72b70338f0aaf90912cac61870a4"
+  },
+  {
+    "tag": "v0.13.0",
+    "name": "Arithmetic and Fractals v0.13.0",
+    "published_at": "2026-12-28T14:01:44Z",
+    "page": "releases/tag/v0.13.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.13.0.zip",
+        "size": 8169868,
+        "digest": "sha256:34c9cf4b0c90f9a643b1da460f7a16e601b9488f0b86cbdc05be0c56f58a6898"
+      },
+      {
+        "name": "cylinders-en.pdf",
+        "size": 67240,
+        "digest": "sha256:0a8ae1b20fc5b720577aa17c39afa69c8adca8a5b83b53b745085f40528f2a34"
+      },
+      {
+        "name": "cylinders-zh.pdf",
+        "size": 163542,
+        "digest": "sha256:b4a7689ac37e7d9ad0883a10f714a731ab02180d166cb5a191d0517f46a74630"
+      },
+      {
+        "name": "directions-en.pdf",
+        "size": 333820,
+        "digest": "sha256:ffc65097a1cf2efed619cdbd598ef610cce1d0887b7f7922b34614dab20b772b"
+      },
+      {
+        "name": "directions-zh.pdf",
+        "size": 517833,
+        "digest": "sha256:92cc42228c4037c3bbbb10f66ac3c6d204476fdcc51d6160d0d00e68e0329f0e"
+      },
+      {
+        "name": "ellipses-en.pdf",
+        "size": 129381,
+        "digest": "sha256:1408b8ba36d1c850cae83706ec438a96c9d2bd60368519001e1476e26bec658b"
+      },
+      {
+        "name": "ellipses-zh.pdf",
+        "size": 268761,
+        "digest": "sha256:26043e99867dede7dbe042dbd3a29af4cc20ae8dcc37ca7e1f6819a6610517e4"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "flint-en.pdf",
+        "size": 152937,
+        "digest": "sha256:016938c3a0107fa27e2233317658a08751f82ed7e7a22e42b7c2ff9787d4f1fe"
+      },
+      {
+        "name": "flint-zh.pdf",
+        "size": 309742,
+        "digest": "sha256:2acdc6979c793da54d0831d86972e15774bffcf44e357d7018bd8cbacb612d04"
+      },
+      {
+        "name": "palindromes-en.pdf",
+        "size": 137826,
+        "digest": "sha256:c40979d241d306e1e29c744a92f94e91293a052673aa3d39f339dbf7c4780f95"
+      },
+      {
+        "name": "palindromes-zh.pdf",
+        "size": 287697,
+        "digest": "sha256:e0ddf29a5eea8b2733290a6724a07fc20f78ed969af9283a86b2e7c372d30e6d"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "quadratic-en.pdf",
+        "size": 167132,
+        "digest": "sha256:e53aa23bfaaed002adad8726fd1c9a6857e427ff6506470f11542831e27491d1"
+      },
+      {
+        "name": "quadratic-zh.pdf",
+        "size": 301035,
+        "digest": "sha256:c77ab67f243f8a6084b53d1e616f475f8d806bccba48f77d87b311ed78ed4e3e"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "seven-en.pdf",
+        "size": 87483,
+        "digest": "sha256:978f248a29ec8c46d6568f98924dc33c11c14b29e2e49fb346c136b3cc837d49"
+      },
+      {
+        "name": "seven-zh.pdf",
+        "size": 212453,
+        "digest": "sha256:b0b2a413f0a5533c84e70440828a36ee6821bafa6eecc406316f1eef964431e0"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 2222,
+        "digest": "sha256:a83c587afe430c794765019396f69286af00cf15b77715141082563707993f6a"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "10a3c92fb70f445a7570f8a15b8ea39c713a91ff"
+  },
+  {
+    "tag": "v0.12.0",
+    "name": "Arithmetic and Fractals v0.12.0",
+    "published_at": "2026-12-28T04:21:56Z",
+    "page": "releases/tag/v0.12.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.12.0.zip",
+        "size": 7649387,
+        "digest": "sha256:9cbad0a4e7fb76bd3fe523762c8b6e274286bfe6f253e9cd560dc072faac536c"
+      },
+      {
+        "name": "cylinders-en.pdf",
+        "size": 67240,
+        "digest": "sha256:0a8ae1b20fc5b720577aa17c39afa69c8adca8a5b83b53b745085f40528f2a34"
+      },
+      {
+        "name": "cylinders-zh.pdf",
+        "size": 163542,
+        "digest": "sha256:b4a7689ac37e7d9ad0883a10f714a731ab02180d166cb5a191d0517f46a74630"
+      },
+      {
+        "name": "directions-en.pdf",
+        "size": 333820,
+        "digest": "sha256:ffc65097a1cf2efed619cdbd598ef610cce1d0887b7f7922b34614dab20b772b"
+      },
+      {
+        "name": "directions-zh.pdf",
+        "size": 517833,
+        "digest": "sha256:92cc42228c4037c3bbbb10f66ac3c6d204476fdcc51d6160d0d00e68e0329f0e"
+      },
+      {
+        "name": "ellipses-en.pdf",
+        "size": 129381,
+        "digest": "sha256:1408b8ba36d1c850cae83706ec438a96c9d2bd60368519001e1476e26bec658b"
+      },
+      {
+        "name": "ellipses-zh.pdf",
+        "size": 268761,
+        "digest": "sha256:26043e99867dede7dbe042dbd3a29af4cc20ae8dcc37ca7e1f6819a6610517e4"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "flint-en.pdf",
+        "size": 152937,
+        "digest": "sha256:016938c3a0107fa27e2233317658a08751f82ed7e7a22e42b7c2ff9787d4f1fe"
+      },
+      {
+        "name": "flint-zh.pdf",
+        "size": 309742,
+        "digest": "sha256:2acdc6979c793da54d0831d86972e15774bffcf44e357d7018bd8cbacb612d04"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "quadratic-en.pdf",
+        "size": 167132,
+        "digest": "sha256:e53aa23bfaaed002adad8726fd1c9a6857e427ff6506470f11542831e27491d1"
+      },
+      {
+        "name": "quadratic-zh.pdf",
+        "size": 301035,
+        "digest": "sha256:c77ab67f243f8a6084b53d1e616f475f8d806bccba48f77d87b311ed78ed4e3e"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "seven-en.pdf",
+        "size": 87483,
+        "digest": "sha256:978f248a29ec8c46d6568f98924dc33c11c14b29e2e49fb346c136b3cc837d49"
+      },
+      {
+        "name": "seven-zh.pdf",
+        "size": 212453,
+        "digest": "sha256:b0b2a413f0a5533c84e70440828a36ee6821bafa6eecc406316f1eef964431e0"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 2052,
+        "digest": "sha256:b6ba3ed355241c838f9eb37f38b156ec782fe305c96dcb124ee361fb15499f6d"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "ad59ab4196a2bef2e9cb07a03a31c786bee1473d"
+  },
+  {
+    "tag": "v0.11.0",
+    "name": "Arithmetic and Fractals v0.11.0",
+    "published_at": "2026-12-28T03:48:13Z",
+    "page": "releases/tag/v0.11.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.11.0.zip",
+        "size": 7257872,
+        "digest": "sha256:f5ff5cc5facbbe7bed45915b740d653fd15e1ed5833e10b8e556923e0403f2d9"
+      },
+      {
+        "name": "cylinders-en.pdf",
+        "size": 67240,
+        "digest": "sha256:0a8ae1b20fc5b720577aa17c39afa69c8adca8a5b83b53b745085f40528f2a34"
+      },
+      {
+        "name": "cylinders-zh.pdf",
+        "size": 163542,
+        "digest": "sha256:b4a7689ac37e7d9ad0883a10f714a731ab02180d166cb5a191d0517f46a74630"
+      },
+      {
+        "name": "directions-en.pdf",
+        "size": 333820,
+        "digest": "sha256:ffc65097a1cf2efed619cdbd598ef610cce1d0887b7f7922b34614dab20b772b"
+      },
+      {
+        "name": "directions-zh.pdf",
+        "size": 517833,
+        "digest": "sha256:92cc42228c4037c3bbbb10f66ac3c6d204476fdcc51d6160d0d00e68e0329f0e"
+      },
+      {
+        "name": "ellipses-en.pdf",
+        "size": 129381,
+        "digest": "sha256:1408b8ba36d1c850cae83706ec438a96c9d2bd60368519001e1476e26bec658b"
+      },
+      {
+        "name": "ellipses-zh.pdf",
+        "size": 268761,
+        "digest": "sha256:26043e99867dede7dbe042dbd3a29af4cc20ae8dcc37ca7e1f6819a6610517e4"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "flint-en.pdf",
+        "size": 152937,
+        "digest": "sha256:016938c3a0107fa27e2233317658a08751f82ed7e7a22e42b7c2ff9787d4f1fe"
+      },
+      {
+        "name": "flint-zh.pdf",
+        "size": 309742,
+        "digest": "sha256:2acdc6979c793da54d0831d86972e15774bffcf44e357d7018bd8cbacb612d04"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "quadratic-en.pdf",
+        "size": 167132,
+        "digest": "sha256:e53aa23bfaaed002adad8726fd1c9a6857e427ff6506470f11542831e27491d1"
+      },
+      {
+        "name": "quadratic-zh.pdf",
+        "size": 301035,
+        "digest": "sha256:c77ab67f243f8a6084b53d1e616f475f8d806bccba48f77d87b311ed78ed4e3e"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 1894,
+        "digest": "sha256:2c095d0d6d8124e26c58a159045cff8a451c3635a2ecffa61648361e9e11ce20"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "57e09f44654298ff655340fcdcc239075c7623b0"
+  },
+  {
+    "tag": "v0.10.0",
+    "name": "Arithmetic and Fractals v0.10.0",
+    "published_at": "2026-12-28T02:48:41Z",
+    "page": "releases/tag/v0.10.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.10.0.zip",
+        "size": 6620902,
+        "digest": "sha256:90663e24fc3563c1d48a7dc8da6ae53d0bf3521fb279a5850acbe944e9f1c257"
+      },
+      {
+        "name": "cylinders-en.pdf",
+        "size": 67240,
+        "digest": "sha256:0a8ae1b20fc5b720577aa17c39afa69c8adca8a5b83b53b745085f40528f2a34"
+      },
+      {
+        "name": "cylinders-zh.pdf",
+        "size": 163542,
+        "digest": "sha256:b4a7689ac37e7d9ad0883a10f714a731ab02180d166cb5a191d0517f46a74630"
+      },
+      {
+        "name": "directions-en.pdf",
+        "size": 333820,
+        "digest": "sha256:ffc65097a1cf2efed619cdbd598ef610cce1d0887b7f7922b34614dab20b772b"
+      },
+      {
+        "name": "directions-zh.pdf",
+        "size": 517833,
+        "digest": "sha256:92cc42228c4037c3bbbb10f66ac3c6d204476fdcc51d6160d0d00e68e0329f0e"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "flint-en.pdf",
+        "size": 152937,
+        "digest": "sha256:016938c3a0107fa27e2233317658a08751f82ed7e7a22e42b7c2ff9787d4f1fe"
+      },
+      {
+        "name": "flint-zh.pdf",
+        "size": 309742,
+        "digest": "sha256:2acdc6979c793da54d0831d86972e15774bffcf44e357d7018bd8cbacb612d04"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "quadratic-en.pdf",
+        "size": 167132,
+        "digest": "sha256:e53aa23bfaaed002adad8726fd1c9a6857e427ff6506470f11542831e27491d1"
+      },
+      {
+        "name": "quadratic-zh.pdf",
+        "size": 301035,
+        "digest": "sha256:c77ab67f243f8a6084b53d1e616f475f8d806bccba48f77d87b311ed78ed4e3e"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 1730,
+        "digest": "sha256:97734e62a0326cea28b6b5784b447a1c7dd99c7791278c04b79e5ff52dead16b"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "a7b296c3e65118ff0a434281e10414a4481309b0"
+  },
+  {
+    "tag": "v0.9.0",
+    "name": "Arithmetic and Fractals v0.9.0",
+    "published_at": "2026-12-28T01:50:25Z",
+    "page": "releases/tag/v0.9.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.9.0.zip",
+        "size": 6336712,
+        "digest": "sha256:67072a72c9555f260f2b891a43b9eb6e2cb70593b7c48dbe35c401cecacff559"
+      },
+      {
+        "name": "directions-en.pdf",
+        "size": 333820,
+        "digest": "sha256:ffc65097a1cf2efed619cdbd598ef610cce1d0887b7f7922b34614dab20b772b"
+      },
+      {
+        "name": "directions-zh.pdf",
+        "size": 517833,
+        "digest": "sha256:92cc42228c4037c3bbbb10f66ac3c6d204476fdcc51d6160d0d00e68e0329f0e"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "flint-en.pdf",
+        "size": 152937,
+        "digest": "sha256:016938c3a0107fa27e2233317658a08751f82ed7e7a22e42b7c2ff9787d4f1fe"
+      },
+      {
+        "name": "flint-zh.pdf",
+        "size": 309742,
+        "digest": "sha256:2acdc6979c793da54d0831d86972e15774bffcf44e357d7018bd8cbacb612d04"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "quadratic-en.pdf",
+        "size": 167132,
+        "digest": "sha256:e53aa23bfaaed002adad8726fd1c9a6857e427ff6506470f11542831e27491d1"
+      },
+      {
+        "name": "quadratic-zh.pdf",
+        "size": 301035,
+        "digest": "sha256:c77ab67f243f8a6084b53d1e616f475f8d806bccba48f77d87b311ed78ed4e3e"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 1563,
+        "digest": "sha256:807de259405ec067453978b9bebc1e00dbfb0ee94c2d0942a1539a3323ff28ba"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "058992cbcbc1e05aaf2604ca063e776f0d92540c"
+  },
+  {
+    "tag": "v0.8.0",
+    "name": "Arithmetic and Fractals v0.8.0",
+    "published_at": "2026-12-27T17:15:18Z",
+    "page": "releases/tag/v0.8.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.8.0.zip",
+        "size": 4982422,
+        "digest": "sha256:3045f512041b590ce7662ab227b1d2fc9f56edcdbb064a622b94a45c3e05324a"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "flint-en.pdf",
+        "size": 152937,
+        "digest": "sha256:016938c3a0107fa27e2233317658a08751f82ed7e7a22e42b7c2ff9787d4f1fe"
+      },
+      {
+        "name": "flint-zh.pdf",
+        "size": 309742,
+        "digest": "sha256:2acdc6979c793da54d0831d86972e15774bffcf44e357d7018bd8cbacb612d04"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "quadratic-en.pdf",
+        "size": 167132,
+        "digest": "sha256:e53aa23bfaaed002adad8726fd1c9a6857e427ff6506470f11542831e27491d1"
+      },
+      {
+        "name": "quadratic-zh.pdf",
+        "size": 301035,
+        "digest": "sha256:c77ab67f243f8a6084b53d1e616f475f8d806bccba48f77d87b311ed78ed4e3e"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 1395,
+        "digest": "sha256:1dc388067ee1a239f1f3ada81d9f64e54d794394e115a0a199107ade6651cbac"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "14092623ceeaec896a45b6d180dcd242c32aa740"
+  },
+  {
+    "tag": "v0.7.0",
+    "name": "Arithmetic and Fractals v0.7.0",
+    "published_at": "2026-12-27T13:00:22Z",
+    "page": "releases/tag/v0.7.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.7.0.zip",
+        "size": 4336680,
+        "digest": "sha256:70a76125351e5e7115867439db3b89cc37069d4b99ed0e20514939bdd548d8fa"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "quadratic-en.pdf",
+        "size": 167132,
+        "digest": "sha256:e53aa23bfaaed002adad8726fd1c9a6857e427ff6506470f11542831e27491d1"
+      },
+      {
+        "name": "quadratic-zh.pdf",
+        "size": 301035,
+        "digest": "sha256:c77ab67f243f8a6084b53d1e616f475f8d806bccba48f77d87b311ed78ed4e3e"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 1237,
+        "digest": "sha256:1c46f26002a0f003eb29268416684c9d8f032d261d17fc9a18b783d4c58114cf"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "9bff96a4a3b4a02d33531fc0a68a0c2714ff34de"
+  },
+  {
+    "tag": "v0.6.0",
+    "name": "Arithmetic and Fractals v0.6.0",
+    "published_at": "2026-12-27T11:58:55Z",
+    "page": "releases/tag/v0.6.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.6.0.zip",
+        "size": 3686259,
+        "digest": "sha256:86c5a57d1d56d4689080c70fdc723b751a40988336ce17cc6eed689936074746"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "sector-en.pdf",
+        "size": 116478,
+        "digest": "sha256:00f7a0b0244fd695ae5b6df15c5f596c54d4c41e21b1b3a89765d16ab233f84e"
+      },
+      {
+        "name": "sector-zh.pdf",
+        "size": 235726,
+        "digest": "sha256:06867f4cafbaad0ac73d3cefc8a91789e8d88d26904a2e103a75fe1fc5b4d3ac"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 1071,
+        "digest": "sha256:73e31d90e657ab885ff18f99811359918cecbef60f910aad258eee23e27ae777"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "7bc37cb43eb6d418d7db4e3c3e6ac69a668a3222"
+  },
+  {
+    "tag": "v0.5.0",
+    "name": "Arithmetic and Fractals v0.5.0",
+    "published_at": "2026-12-27T07:13:28Z",
+    "page": "releases/tag/v0.5.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.5.0.zip",
+        "size": 3115279,
+        "digest": "sha256:9cac984dc2509d3fd6d7c430c40d5604d8cd371a6fab6c9343c5d683b4696ea2"
+      },
+      {
+        "name": "exponents-en.pdf",
+        "size": 161269,
+        "digest": "sha256:c9be452b9b6149c230e5272bb725bb613058043a67171e9a8b2aee7b660a936e"
+      },
+      {
+        "name": "exponents-zh.pdf",
+        "size": 313190,
+        "digest": "sha256:03b0fe4ba2b3639563ec9bb55c636103c3312a62d75c2790dbc9c1d5339f7650"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 911,
+        "digest": "sha256:b549ef3f6f6c592b7f0b3e9808325cc549c6e1cdb48ea0d5da8645645d76fce9"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "aaab7627b7485a4cd2caa9a9dbda75b2a3984416"
+  },
+  {
+    "tag": "v0.4.0",
+    "name": "Arithmetic and Fractals v0.4.0",
+    "published_at": "2026-12-27T05:44:24Z",
+    "page": "releases/tag/v0.4.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arcs-en.pdf",
+        "size": 114740,
+        "digest": "sha256:8c70f45e51b834626b50e8463ac340bfb7846792abb0fcd319be180ee9eb2c94"
+      },
+      {
+        "name": "arcs-zh.pdf",
+        "size": 255770,
+        "digest": "sha256:a3eadb8e8674bf8bcd23e52d327bfa763aed0434ee43dc9eca1fa65ebeab4c0d"
+      },
+      {
+        "name": "arithmetic-and-fractals-v0.4.0.zip",
+        "size": 2534580,
+        "digest": "sha256:0e8df87c28631e4613497e1968c33ab717c05f813c1aa4a0d6872602e16a1918"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 745,
+        "digest": "sha256:0344c74c4c2d9b5eb51124f11e09d3b8ac67d6a476e165c6b4b15a854744ecc8"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "a092f7593b4f87ed44f899c54a9a3fb5432999e7"
+  },
+  {
+    "tag": "v0.3.0",
+    "name": "Arithmetic and Fractals v0.3.0",
+    "published_at": "2026-12-27T04:36:59Z",
+    "page": "releases/tag/v0.3.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arithmetic-and-fractals-v0.3.0.zip",
+        "size": 1974675,
+        "digest": "sha256:45fc1a4e81384b21bdd6392a2c200fe252d71a909f68a867c36067074ba652fb"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "radial-en.pdf",
+        "size": 184445,
+        "digest": "sha256:fddfada1cc3385b1d1d83b1701c605c4b6b68cf4a2008a273aa891e6e4008bba"
+      },
+      {
+        "name": "radial-zh.pdf",
+        "size": 332510,
+        "digest": "sha256:7076ce99d746a9439c228e808340cba4e61772825073cc5425cf97d11359fe8b"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 589,
+        "digest": "sha256:47e5d838e927cce498a3d2874ff1d6a87086434c3d75aa165617dfe47ca0f77d"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "50c0ac8d732336f35d624c54e51da549ecb4da14"
+  },
+  {
+    "tag": "v0.2.0",
+    "name": "Arithmetic and Fractals v0.2.0",
+    "published_at": "2026-12-26T13:21:39Z",
+    "page": "releases/tag/v0.2.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arithmetic-and-fractals-v0.2.0.zip",
+        "size": 1335124,
+        "digest": "sha256:e5471ab34754dc2bec329a66131855547d5a1d70d1cbe7a09daf615b2e61e11d"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 429,
+        "digest": "sha256:a5ab7653983da8554cba8a9f66b867b864d068d4953fea64faf32cc5ad14792f"
+      },
+      {
+        "name": "tents-en.pdf",
+        "size": 159627,
+        "digest": "sha256:ae69b0df83ea1cda66dbeaefc114fe83a12d7118a7b0372c70c1f3d113c32d8a"
+      },
+      {
+        "name": "tents-zh.pdf",
+        "size": 336230,
+        "digest": "sha256:e4a128f332431319e9596b0da02f9a37004e7cafa0a3aaae5132833978adfce8"
+      }
+    ],
+    "commit": "5aedda28985d50f2c4d5fa4a3ca42c90d575c838"
+  },
+  {
+    "tag": "v0.1.0",
+    "name": "Arithmetic and Fractals v0.1.0",
+    "published_at": "2026-12-26T12:10:19Z",
+    "page": "releases/tag/v0.1.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "arithmetic-and-fractals-v0.1.0.zip",
+        "size": 542226,
+        "digest": "sha256:2d03882ed1095571b2352675ca368cc540299f48d51abb737a8a0d37b7d062f2"
+      },
+      {
+        "name": "projections-en.pdf",
+        "size": 146811,
+        "digest": "sha256:508d37fc395d07072e1ccb9de512d14382d268063fb54f6ac04c290533b47f73"
+      },
+      {
+        "name": "projections-zh.pdf",
+        "size": 316403,
+        "digest": "sha256:88fdba83f7c4040d60a56a88158950d683c3ad111415ed8160dc3d2d1c724131"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 271,
+        "digest": "sha256:bffa695cd026de3002b1fd3fdf022925e7cb9b1a40715ca8946e80b30e2dbbfb"
+      }
+    ],
+    "commit": "bde15209ebefce3871cbca53e6e64900c25554b4"
+  }
+]
