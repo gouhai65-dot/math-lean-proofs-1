@@ -1,36 +1,86 @@
 cff-version: 1.2.0
-message: "Please cite the paper by title and include this repository version when using its verification materials."
-title: "Arithmetic and Fractals"
+message: Please cite the paper by title and include this repository version when using its verification materials.
+title: Arithmetic and Fractals
 type: software
 authors:
-  - name: "Anonymous"
-version: "0.15.0-audit.1"
-abstract: "Bilingual mathematical preprints with Lean proofs for selected results and reproducible verification scripts."
+- name: Anonymous
+version: 0.15.0-audit.1
+abstract: Bilingual mathematical preprints with Lean proofs for selected results and reproducible verification scripts.
 keywords:
-  - fractal geometry
-  - projection measures
-  - formal verification
-  - Diophantine approximation
-  - divisor sums
-  - Lambert series
-  - symbolic dynamics
-  - combinatorics
-  - power sums
-  - Pell equations
-  - Flint Hills series
-  - algebraic independence
-  - Riesz sums
-  - graph theory
-  - Roman domination
-  - elliptic integrals
-  - isogenies
-  - ellipse perimeters
-  - Dirichlet series
-  - palindromic integers
-  - inverse problems
-  - Riccati equations
-  - Bessel functions
-  - exponential fields
-  - Liouvillian numbers
-  - Lambert W
-  - Lean
+- fractal geometry
+- projection measures
+- formal verification
+- Diophantine approximation
+- divisor sums
+- Lambert series
+- symbolic dynamics
+- combinatorics
+- power sums
+- Pell equations
+- Flint Hills series
+- algebraic independence
+- Riesz sums
+- graph theory
+- Roman domination
+- elliptic integrals
+- isogenies
+- ellipse perimeters
+- Dirichlet series
+- palindromic integers
+- inverse problems
+- Riccati equations
+- Bessel functions
+- exponential fields
+- Liouvillian numbers
+- Lambert W
+- Lean
+repository-code: https://github.com/gouhai65-dot/math-lean-proofs-1
+references:
+- type: unpublished
+  status: preprint
+  title: Fixed ratios of positive Bessel zeros
+  authors:
+  - name: Anonymous
+  version: v2
+  year: 2027
+  url: https://aixiv.online/abs/2701.01297
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01297
+    description: aiXiv preprint identifier
+- type: unpublished
+  status: preprint
+  title: A sharp remainder for zeros of exponential polynomials in a single critical strip
+  authors:
+  - name: Anonymous
+  version: v2
+  year: 2027
+  url: https://aixiv.online/abs/2701.01305
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01305
+    description: aiXiv preprint identifier
+- type: unpublished
+  status: preprint
+  title: Unbounded angular densities of planar digit measures
+  authors:
+  - name: Anonymous
+  version: v1
+  year: 2027
+  url: https://aixiv.online/abs/2701.01309
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01309
+    description: aiXiv preprint identifier
+- type: unpublished
+  status: preprint
+  title: Dyadic cells hit by moving semicircles with a prescribed error budget
+  authors:
+  - name: Anonymous
+  version: v1
+  year: 2027
+  url: https://aixiv.online/abs/2701.01315
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01315
+    description: aiXiv preprint identifier

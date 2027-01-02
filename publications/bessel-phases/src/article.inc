@@ -37,6 +37,8 @@ This includes two zeros of $J_1$ by taking $\sigma=0$. It also covers one zero o
 
 For one fixed nonnegative order other than $1/2$, Binyamini, Kiro, Kozma and Pila \cite[Theorem~1.2]{BKKP} count maximal Bessel special subvarieties in a general algebraic variety. The line $Y=\lambda X$ with $\lambda>0$, $\lambda\ne1$, contains no positive-dimensional such subvariety. Their bound here is $O_\eps(H^\eps)$ for each $\eps>0$, with a power of $\log(1+H)$ for half-integral orders. Their height $\max(1,X,Y)$ is comparable to $X$ for large $X$. For the same order $m+1/2$, $m\ge1$ integral, their Proposition~8.2 gives the stronger algebraic independence of positive zeros under the exponential independence hypothesis stated there. We do not use that hypothesis.
 
+The fixed-order restriction matters here. A transcendental slope still defines an algebraic line over $\C$, so it does not by itself preclude applying their theorem. When both coordinates use the same admissible order, our bound improves the growth rate on this line. For two orders giving genuinely different zero sets, their single-order theorem does not directly apply. Theorem~\ref{four} treats transcendental slopes in both settings.
+
 The restriction to a line permits an arithmetic argument. We apply the classical Hankel expansion \cite[\S\S\,10.17--10.18]{DLMF} to both orders. A quadratic norm handles irrational slopes of degree two. For higher degrees a cancellation among three determinants reduces the problem to a fixed-degree logarithm estimate. A second phase, based on a real solution, gives strict inequalities down to the first zero in Theorem~\ref{adj}. These results appeared together with other questions in the project preprint \cite[\S\S\,6--7]{First}. The extension to transcendental ratios in Theorem~\ref{four} was obtained in this revision. We also give an application to a Riccati equation.
 
 \section{A lattice for each order}
@@ -89,6 +91,8 @@ Here $R(A)=O(A^{-3})$ and $R'(A)=O(A^{-4})$, since $X=\pi A+O(A^{-1})$ and $\dd 
 
 \section{Counting pairs}
 \subsection{Rational and quadratic slopes}
+The Lean verification of the quadratic case starts from the two phase limits. We derive these limits analytically below.
+
 We first check the exceptions of Theorem~\ref{count}. The identities $J_{-n}=(-1)^nJ_n$ for integers $n$ and $J_{-a}=\cos(\pi a)J_a-\sin(\pi a)Y_a$ for nonintegral $a$ show that opposite nonintegral orders have no common positive zero, by the Wronskian \cite[\S\S\,10.4--10.5]{DLMF}. At orders $1/2,-1/2$ the positive zeros, divided by $\pi$, are respectively the positive integers and the positive half-odd-integers \cite[\S\,10.16]{DLMF}. Thus any slope between them must be rational. For $\lambda=p/q$ the equation is
 \[
  qn-pm=p\eps_\kappa-q\eps_\nu,\qquad m,n\in\Z .
@@ -128,6 +132,8 @@ Its degree is $4d$, all roots have bounded modulus, and the leading coefficient 
 \end{prf}
 
 \subsection{Three pairs in a short range}
+Lean checks the determinant identity for the truncated model. The error analysis and height estimate are given here.
+
 \begin{prf}[Completion of the proof of Theorem~\ref{count}]
 Suppose $T\le A_1<A_2<A_3\le T^{1+\eta}$ are three phase coordinates of pairs, where $T$ is large. Put $B_i=F(A_i)$ and define
 \[
@@ -213,6 +219,8 @@ Since $A_i\sim X_i/\pi$, this proves the gap. For an infinite sequence of soluti
 \end{prf}
 
 \section{Excluding consecutive ratios}
+The Lean argument for Theorem~\ref{adj} assumes the phase grids, cutoffs and error estimates. This section establishes the analytic inputs.
+
 The previous argument works at large zeros. To include the first zero, we use a different angle. Assume $-1/2<\sigma\le0$. Use the subscripts $-,+$ for the orders $\sigma,\sigma+1$ respectively, and put
 \[
 \begin{gathered}
@@ -332,7 +340,7 @@ In the Lean sources of \cite{First}, \code{BesselPhase.quadratic_finite} assumes
 \begin{sources}
 \bibitem{First} Arithmetic and Fractals.
 Special points of monomial Riccati equations and ratios of Bessel zeros.
-Project preprint, version 0.14.0, 28 December 2026.
+\href{https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.14.0/papers/bessel/en.pdf}{Project preprint, version 0.14.0}, 28 December 2026.
 \bibitem{Question} Gabriele Benedetti.
 \href{https://mathoverflow.net/questions/310049/is-the-ratio-of-two-distinct-zeros-of-a-bessel-function-of-the-first-kind-an-irr}{Is the ratio of two distinct zeros of a Bessel function of the first kind an irrational number?}
 MathOverflow, question 310049, 7 September 2018.

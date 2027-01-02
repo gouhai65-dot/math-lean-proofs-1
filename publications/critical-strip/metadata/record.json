@@ -45,12 +45,57 @@
   "primary_category": "math.CV",
   "license": "All rights reserved",
   "versions": {
-    "manuscript": "0.2.0"
+    "manuscript": "0.2.0",
+    "aixiv": 2
   },
   "paper_id": "AF-CS",
-  "english_pdf_sha256": "b37661180c6e71ec303eaf4c9c88fd328296f3e9bb2e739b80f99df9e55b893c",
+  "english_pdf_sha256": "df27aff0b366497d43911ccab74dd7d34161fb2c32230aec73699b0c6ebd32cb",
   "summary_sha256": "cd2c81939a3a6e05cd58c9e2ec27635fd79754ccb79e01ab023eb29de20b849f",
   "project": "Arithmetic and Fractals Project",
   "chinese_pdf_sha256": "80162f616703332d70091dbf99b92ed246961e6110a0eeea4af447c4b04b0bb9",
-  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+  "repository_reference_format": "Local repository references use the Git revision:path syntax.",
+  "aixiv": {
+    "id": "2701.01305",
+    "version": 2,
+    "submitted": "2027-01-02T12:05:10.000Z",
+    "content_hash": "sha256:8124781a43c2155f159a58fb5db62fd861ec875036a7f54bc23421793a238e62",
+    "hash_covers": "latex-source-bytes",
+    "pdf_hash": "df27aff0b366497d43911ccab74dd7d34161fb2c32230aec73699b0c6ebd32cb",
+    "abs_url": "https://aixiv.online/abs/2701.01305",
+    "html_url": "https://aixiv.online/html/2701.01305",
+    "source_url": "https://aixiv.online/src/2701.01305v2",
+    "pdf_url": "https://aixiv.online/pdf/2701.01305",
+    "bibtex_url": "https://aixiv.online/bibtex/2701.01305",
+    "license": "All rights reserved",
+    "authors": [
+      "Anonymous"
+    ],
+    "contribution": "ai-authored",
+    "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/critical-strip",
+    "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "category": "math.CV",
+    "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "check": "listed",
+    "listed": true,
+    "status_as_of": "2027-01-02T12:15:48Z",
+    "tex_sha256": "32baaeb2dd842471629ad9aa393ca1d9112cac08c49435b610a2f3c2ddf59cb5",
+    "history": [
+      {
+        "version": 1,
+        "submitted": "2027-01-02T11:31:46.000Z",
+        "content_hash": "sha256:e381f04ac55376e54f7a36b7de408f12750054dc0cf7c7c19abb1d2961e2f879",
+        "pdf_hash": "b37661180c6e71ec303eaf4c9c88fd328296f3e9bb2e739b80f99df9e55b893c",
+        "source_url": "https://aixiv.online/src/2701.01305v1"
+      }
+    ],
+    "first_submitted": "2027-01-02T11:31:46.000Z",
+    "changelog": "The downloadable v1 archive contained the two .inc files, but the check did not see their contents. The full manuscript is now in en.tex and was built independently. We explicitly credit the product obstruction in Example 3.4 and the discussion of Problem 2, spell out the d=0 consequence of distinctness modulo constants, and display the normalized sum, phase shifts and bounded argument of the removed coefficient in the proof of Theorem 3.1. The statements are unchanged.",
+    "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/critical-strip/research-summary.md",
+    "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/critical-strip/README.md"
+  },
+  "source_statement_ids": [
+    "liouvillian-17.1",
+    "liouvillian-17.2",
+    "liouvillian-17.3"
+  ]
 }

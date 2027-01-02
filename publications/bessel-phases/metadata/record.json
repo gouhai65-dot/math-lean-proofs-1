@@ -43,12 +43,58 @@
   "primary_category": "math.CA",
   "license": "All rights reserved",
   "versions": {
-    "manuscript": "0.2.0"
+    "manuscript": "0.2.0",
+    "aixiv": 2
   },
   "paper_id": "AF-BP",
-  "english_pdf_sha256": "ada184ccfb56e859659afac03bccf3870e719a01fa917c171ee965a7e77b7591",
+  "english_pdf_sha256": "0b57f9e43ee4ff951a5bb6b36dd133fde80c20de25fcc403075a7382e6ba4cca",
   "summary_sha256": "7cf9042ed8e663e5c7486ef728f3013621f6e8881dd3b120472b24fe50b92fec",
   "project": "Arithmetic and Fractals Project",
   "chinese_pdf_sha256": "5f4e26c94be7b741e0002f92b323e6a406f650b8bba6315fd1f05c96c21be79d",
-  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+  "repository_reference_format": "Local repository references use the Git revision:path syntax.",
+  "aixiv": {
+    "id": "2701.01297",
+    "version": 2,
+    "submitted": "2027-01-02T11:54:30.000Z",
+    "content_hash": "sha256:4457a5c1dd9b2a636c9f4c8602443a818003de568b88e218de96ad9a42e53dbe",
+    "hash_covers": "latex-source-bytes",
+    "pdf_hash": "0b57f9e43ee4ff951a5bb6b36dd133fde80c20de25fcc403075a7382e6ba4cca",
+    "abs_url": "https://aixiv.online/abs/2701.01297",
+    "html_url": "https://aixiv.online/html/2701.01297",
+    "source_url": "https://aixiv.online/src/2701.01297v2",
+    "pdf_url": "https://aixiv.online/pdf/2701.01297",
+    "bibtex_url": "https://aixiv.online/bibtex/2701.01297",
+    "license": "All rights reserved",
+    "authors": [
+      "Anonymous"
+    ],
+    "contribution": "ai-authored",
+    "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases",
+    "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "category": "math.CA",
+    "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "check": "listed",
+    "listed": true,
+    "status_as_of": "2027-01-02T12:05:30Z",
+    "tex_sha256": "a7b94b84d2b795dd824fc763d42cd7bd93b594697f495ab89cd6b1029990fb5d",
+    "history": [
+      {
+        "version": 1,
+        "submitted": "2027-01-02T11:21:11.000Z",
+        "content_hash": "sha256:2277cad0d1107226135a6c4606285957672e8ce82ac9461cdcaea82b923274a9",
+        "pdf_hash": "ada184ccfb56e859659afac03bccf3870e719a01fa917c171ee965a7e77b7591",
+        "source_url": "https://aixiv.online/src/2701.01297v1"
+      }
+    ],
+    "first_submitted": "2027-01-02T11:21:11.000Z",
+    "changelog": "Version 1 included both .inc files in the downloadable archive, but the automated check did not read them. Version 2 puts the full layout, statements, proofs and references directly in en.tex. It links the earlier project preprint, locates the conditional Lean checks beside the arguments and explains the single-order scope of Binyamini, Kiro, Kozma and Pila. A transcendental slope still gives an algebraic line over the complex numbers. The mathematical results are unchanged.",
+    "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases/research-summary.md",
+    "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases/README.md"
+  },
+  "source_statement_ids": [
+    "bessel-1.1",
+    "bessel-6.1",
+    "bessel-6.2",
+    "bessel-7.1"
+  ]
 }

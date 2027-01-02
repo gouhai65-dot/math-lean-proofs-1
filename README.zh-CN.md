@@ -2,6 +2,17 @@
 
 [English](README.md) · [定理与边界](RESULTS.md) · [Lean 验证范围](FORMALIZATION.md) · [复现说明](docs/reproduce.md)
 
+## aiXiv 预印本
+
+匿名署名 · Arithmetic and Fractals 项目。[分篇论文与复核材料](publications/INDEX.md) · [固定版本](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications)。
+
+项目发起人确定研究方向，数学工作与论文写作由 OpenAI Codex 和 GPT 完成。平台检查和目录收录分别记录。尚无独立人工审稿记录。
+
+- [aiXiv:2701.01297v2](https://aixiv.online/abs/2701.01297) · Fixed ratios of positive Bessel zeros · [PDF](https://aixiv.online/pdf/2701.01297) · [复现说明](publications/bessel-phases/README.md)
+- [aiXiv:2701.01305v2](https://aixiv.online/abs/2701.01305) · A sharp remainder for zeros of exponential polynomials in a single critical strip · [PDF](https://aixiv.online/pdf/2701.01305) · [复现说明](publications/critical-strip/README.md)
+- [aiXiv:2701.01309v1](https://aixiv.online/abs/2701.01309) · Unbounded angular densities of planar digit measures · [PDF](https://aixiv.online/pdf/2701.01309) · [复现说明](publications/digit-observers/README.md)
+- [aiXiv:2701.01315v1](https://aixiv.online/abs/2701.01315) · Dyadic cells hit by moving semicircles with a prescribed error budget · [PDF](https://aixiv.online/pdf/2701.01315) · [复现说明](publications/moving-arcs/README.md)
+
 本项目收录指数方程组与 Liouvillian 闭包、Riccati 方程与贝塞尔零点、回文数狄利克雷级数、椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
 
 ## 已知其余正根，能用普通 Lambert $W$ 找回 $\tan x=x$ 的一个正根吗？

@@ -42,12 +42,53 @@
   "primary_category": "math.DS",
   "license": "All rights reserved",
   "versions": {
-    "manuscript": "0.2.0"
+    "manuscript": "0.2.0",
+    "aixiv": 1
   },
   "paper_id": "AF-MA",
   "english_pdf_sha256": "ce54a9b9994ab1fc06c7e460d49b1e3629b2e9616fdbf2ee7f884d1063a10b7d",
   "summary_sha256": "2aed9564acba81fcbc34041c0dec8391ff03252fc18058ce104a8866132e1f98",
   "project": "Arithmetic and Fractals Project",
   "chinese_pdf_sha256": "eeace940d7516305b38f427816b77c29b4ee4e05e0bf96e5a503020c4689d1db",
-  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+  "repository_reference_format": "Local repository references use the Git revision:path syntax.",
+  "aixiv": {
+    "id": "2701.01315",
+    "version": 1,
+    "submitted": "2027-01-02T12:15:47.000Z",
+    "content_hash": "sha256:1094756f3df8cbd970f2a1845e3ef772f3d5ff76c69a4be9fc5c9bffa146ac9f",
+    "hash_covers": "latex-source-bytes",
+    "pdf_hash": "ce54a9b9994ab1fc06c7e460d49b1e3629b2e9616fdbf2ee7f884d1063a10b7d",
+    "abs_url": "https://aixiv.online/abs/2701.01315",
+    "html_url": "https://aixiv.online/html/2701.01315",
+    "source_url": "https://aixiv.online/src/2701.01315v1",
+    "pdf_url": "https://aixiv.online/pdf/2701.01315",
+    "bibtex_url": "https://aixiv.online/bibtex/2701.01315",
+    "license": "All rights reserved",
+    "authors": [
+      "Anonymous"
+    ],
+    "contribution": "ai-authored",
+    "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs",
+    "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "category": "math.DS",
+    "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "check": "checking",
+    "listed": false,
+    "status_as_of": "2027-01-02T12:15:48Z",
+    "tex_sha256": "99b57ae08acca9d01c549825bf667ae206bb80d3f44c01e5c0ff1c58fbbd3508",
+    "history": [],
+    "first_submitted": "2027-01-02T12:15:47.000Z",
+    "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs/research-summary.md",
+    "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs/README.md"
+  },
+  "source_statement_ids": [
+    "arcs-1.1",
+    "arcs-1.2",
+    "arcs-1.3",
+    "arcs-3.1",
+    "arcs-3.2",
+    "arcs-4.1",
+    "arcs-5.1",
+    "arcs-7.1"
+  ]
 }

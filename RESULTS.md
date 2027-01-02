@@ -1,5 +1,33 @@
 # Results and limits
 
+## Preprints and proof coverage
+
+Each link identifies a versioned preprint. The [index](publications/INDEX.md) separates public access, automated checks and listing status.
+
+### Fixed ratios of positive Bessel zeros
+
+[aiXiv:2701.01297v2](https://aixiv.online/abs/2701.01297) · [Proofs, dependencies and reproduction](publications/bessel-phases/README.md) · [Research summary](publications/bessel-phases/research-summary.md)
+
+L2. Lean verifies the quadratic norm argument assuming the two limits, the model determinant identity and the four order cases assuming the phase bounds. The special-function estimates, the height lower bound and both counting theorems have written proofs.
+
+### A sharp remainder for zeros of exponential polynomials in a single critical strip
+
+[aiXiv:2701.01305v2](https://aixiv.online/abs/2701.01305) · [Proofs, dependencies and reproduction](publications/critical-strip/README.md) · [Research summary](publications/critical-strip/research-summary.md)
+
+L0. Written proofs. No Schanuel input.
+
+### Unbounded angular densities of planar digit measures
+
+[aiXiv:2701.01309v1](https://aixiv.online/abs/2701.01309) · [Proofs, dependencies and reproduction](publications/digit-observers/README.md) · [Research summary](publications/digit-observers/research-summary.md)
+
+L1 for the expanded theorem. The endpoint obstruction and the ternary case have formal components. The all-centre Fourier estimate and general odd bases have written proofs.
+
+### Dyadic cells hit by moving semicircles with a prescribed error budget
+
+[aiXiv:2701.01315v1](https://aixiv.online/abs/2701.01315) · [Proofs, dependencies and reproduction](publications/moving-arcs/README.md) · [Research summary](publications/moving-arcs/research-summary.md)
+
+L3 for the exact maximum and its attainment in Theorem 1.1. The finite binomial formula, one-miss count and zero-budget width threshold have formal proofs. The general width threshold, operation count and fixed-budget asymptotic have written proofs.
+
 See the [statement inventory](research-audit/INVENTORY.md) and the [exponential-graph comparison and reference correction](research-audit/PRIORITY.md) for the evidence behind the release.
 
 ## Independence over Liouvillian numbers and the cost of exponential systems

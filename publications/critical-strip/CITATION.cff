@@ -1,20 +1,26 @@
 cff-version: 1.2.0
 type: software
-title: "A sharp remainder for zeros of exponential polynomials in a single critical strip — reproducibility materials"
-message: "Cite the manuscript version used. Use the preferred citation below."
+title: A sharp remainder for zeros of exponential polynomials in a single critical strip — reproducibility materials
+message: Cite the manuscript version used. Use the preferred citation below.
 authors:
-  - name: "Anonymous"
-version: "0.2.0"
+- name: Anonymous
+version: 0.2.0
 keywords:
-  - "exponential polynomials"
-  - "critical strips"
-  - "zero counting"
-  - "argument principle"
+- exponential polynomials
+- critical strips
+- zero counting
+- argument principle
 preferred-citation:
   type: unpublished
   status: preprint
-  title: "A sharp remainder for zeros of exponential polynomials in a single critical strip"
-  version: "0.2.0"
-  year: 2027
+  title: A sharp remainder for zeros of exponential polynomials in a single critical strip
   authors:
-    - name: "Anonymous"
+  - name: Anonymous
+  version: v2
+  year: 2027
+  url: https://aixiv.online/abs/2701.01305
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01305
+    description: aiXiv preprint identifier
+url: https://aixiv.online/abs/2701.01305

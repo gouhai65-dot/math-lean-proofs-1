@@ -8,6 +8,24 @@ For each prescribed finite p greater than one, sufficiently large odd bases give
 
 [English PDF](en.pdf) · [中文 PDF](zh.pdf) · [Research summary](research-summary.md) · [English source](src/en.tex) · [Bibliography](references.bib)
 
+## aiXiv submission
+
+[aiXiv:2701.01309v1](https://aixiv.online/abs/2701.01309) · 2027-01-02T11:42:29.000Z · Anonymous · AI-authored · All rights reserved
+
+[English PDF](https://aixiv.online/pdf/2701.01309) · [HTML](https://aixiv.online/html/2701.01309) · [LaTeX](https://aixiv.online/src/2701.01309v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/digit-observers) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
+
+Platform check **listed**. Included in the public listings as of 2027-01-02T11:54:44Z.
+
+SHA-256 of the English source archive
+
+    9e6da11852a349db34c53ac73e42b86a583aa89d47199442cee98a563cdd5462
+
+SHA-256 of the deposited PDF
+
+    f0ddb9cccce9ab49262f2512665e3a96872059cd9dbb464accbed5a75ae43a70
+
+The [source archive](https://aixiv.online/src/2701.01309v1) contains a standalone en.tex and references.bib. To reproduce the standalone text from the modular files, replace the two input lines in src/en.tex with the full contents of src/layout.inc and src/article.inc. Use UTF-8 and LF line endings. The output hash is recorded in metadata/record.json.
+
 ## Provenance
 
 [Original project text](../../papers/projections) · §6.

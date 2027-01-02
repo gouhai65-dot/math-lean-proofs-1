@@ -471,7 +471,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01315",
+        "abs_url": "https://aixiv.online/abs/2701.01315",
+        "pdf_url": "https://aixiv.online/pdf/2701.01315",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs",
+        "submitted": "2027-01-02T12:15:47.000Z",
+        "check": "checking",
+        "listed": false,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "arcs-1.2",
@@ -512,7 +523,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01315",
+        "abs_url": "https://aixiv.online/abs/2701.01315",
+        "pdf_url": "https://aixiv.online/pdf/2701.01315",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs",
+        "submitted": "2027-01-02T12:15:47.000Z",
+        "check": "checking",
+        "listed": false,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "arcs-1.3",
@@ -553,7 +575,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01315",
+        "abs_url": "https://aixiv.online/abs/2701.01315",
+        "pdf_url": "https://aixiv.online/pdf/2701.01315",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs",
+        "submitted": "2027-01-02T12:15:47.000Z",
+        "check": "checking",
+        "listed": false,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "arcs-2.1",
@@ -631,7 +664,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01315",
+        "abs_url": "https://aixiv.online/abs/2701.01315",
+        "pdf_url": "https://aixiv.online/pdf/2701.01315",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs",
+        "submitted": "2027-01-02T12:15:47.000Z",
+        "check": "checking",
+        "listed": false,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "arcs-3.2",
@@ -670,7 +714,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01315",
+        "abs_url": "https://aixiv.online/abs/2701.01315",
+        "pdf_url": "https://aixiv.online/pdf/2701.01315",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs",
+        "submitted": "2027-01-02T12:15:47.000Z",
+        "check": "checking",
+        "listed": false,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "arcs-4.1",
@@ -709,7 +764,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01315",
+        "abs_url": "https://aixiv.online/abs/2701.01315",
+        "pdf_url": "https://aixiv.online/pdf/2701.01315",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs",
+        "submitted": "2027-01-02T12:15:47.000Z",
+        "check": "checking",
+        "listed": false,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "arcs-5.1",
@@ -748,7 +814,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01315",
+        "abs_url": "https://aixiv.online/abs/2701.01315",
+        "pdf_url": "https://aixiv.online/pdf/2701.01315",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs",
+        "submitted": "2027-01-02T12:15:47.000Z",
+        "check": "checking",
+        "listed": false,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "arcs-6.1",
@@ -827,7 +904,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01315",
+        "abs_url": "https://aixiv.online/abs/2701.01315",
+        "pdf_url": "https://aixiv.online/pdf/2701.01315",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs",
+        "submitted": "2027-01-02T12:15:47.000Z",
+        "check": "checking",
+        "listed": false,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "arcs-8.1",
@@ -938,7 +1026,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01297",
+        "abs_url": "https://aixiv.online/abs/2701.01297",
+        "pdf_url": "https://aixiv.online/pdf/2701.01297",
+        "version": 2,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases",
+        "submitted": "2027-01-02T11:54:30.000Z",
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T12:05:30Z"
+      }
     },
     {
       "id": "bessel-1.2",
@@ -1303,7 +1402,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01297",
+        "abs_url": "https://aixiv.online/abs/2701.01297",
+        "pdf_url": "https://aixiv.online/pdf/2701.01297",
+        "version": 2,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases",
+        "submitted": "2027-01-02T11:54:30.000Z",
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T12:05:30Z"
+      }
     },
     {
       "id": "bessel-6.2",
@@ -1344,7 +1454,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01297",
+        "abs_url": "https://aixiv.online/abs/2701.01297",
+        "pdf_url": "https://aixiv.online/pdf/2701.01297",
+        "version": 2,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases",
+        "submitted": "2027-01-02T11:54:30.000Z",
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T12:05:30Z"
+      }
     },
     {
       "id": "bessel-7.1",
@@ -1381,7 +1502,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01297",
+        "abs_url": "https://aixiv.online/abs/2701.01297",
+        "pdf_url": "https://aixiv.online/pdf/2701.01297",
+        "version": 2,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases",
+        "submitted": "2027-01-02T11:54:30.000Z",
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T12:05:30Z"
+      }
     },
     {
       "id": "bessel-8.1",
@@ -7031,7 +7163,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01305",
+        "abs_url": "https://aixiv.online/abs/2701.01305",
+        "pdf_url": "https://aixiv.online/pdf/2701.01305",
+        "version": 2,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/critical-strip",
+        "submitted": "2027-01-02T12:05:10.000Z",
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "liouvillian-17.2",
@@ -7072,7 +7215,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01305",
+        "abs_url": "https://aixiv.online/abs/2701.01305",
+        "pdf_url": "https://aixiv.online/pdf/2701.01305",
+        "version": 2,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/critical-strip",
+        "submitted": "2027-01-02T12:05:10.000Z",
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "liouvillian-17.3",
@@ -7122,7 +7276,18 @@
       ],
       "computations": "topic checks only",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01305",
+        "abs_url": "https://aixiv.online/abs/2701.01305",
+        "pdf_url": "https://aixiv.online/pdf/2701.01305",
+        "version": 2,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/critical-strip",
+        "submitted": "2027-01-02T12:05:10.000Z",
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T12:15:48Z"
+      }
     },
     {
       "id": "liouvillian-17.4",
@@ -13019,7 +13184,18 @@
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01309",
+        "abs_url": "https://aixiv.online/abs/2701.01309",
+        "pdf_url": "https://aixiv.online/pdf/2701.01309",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/digit-observers",
+        "submitted": "2027-01-02T11:42:29.000Z",
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T11:54:44Z"
+      }
     },
     {
       "id": "projections-6.2",
@@ -13057,7 +13233,18 @@
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
-      "coverage_guide": "FORMALIZATION.md"
+      "coverage_guide": "FORMALIZATION.md",
+      "related_preprint": {
+        "id": "2701.01309",
+        "abs_url": "https://aixiv.online/abs/2701.01309",
+        "pdf_url": "https://aixiv.online/pdf/2701.01309",
+        "version": 1,
+        "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/digit-observers",
+        "submitted": "2027-01-02T11:42:29.000Z",
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T11:54:44Z"
+      }
     },
     {
       "id": "quadratic-1.1",

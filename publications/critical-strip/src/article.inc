@@ -16,7 +16,7 @@ In an exterior domain let
  A_j(z)=\sum_\nu b_{j\nu}(z)e^{Q_{j\nu}(z)},\quad
  \deg Q_{j\nu}\le d=q-p,\quad 1\le p\le q .
 \end{equation}
-Here $q,p$ are integers, the $m\ge2$ complex numbers $a_j$ are distinct, the $b_{j\nu}$ are nonzero meromorphic germs at infinity, and each inner sum is finite and nonempty. Within each sum the polynomials are distinct modulo constants. Shrink the domain so that all coefficients are finite and nonzero. We count up to $|z|\le R$ from a fixed large inner circle. An angle $\theta_*$ is critical if the maximum of $\Re(a_je^{\ii q\theta_*})$ is attained at least twice. Let $a_-,a_+$ be the maximizers just before and just after it, in increasing angular order. For angular distance modulo $2\pi$ put
+Here $q,p$ are integers, the $m\ge2$ complex numbers $a_j$ are distinct, the $b_{j\nu}$ are nonzero meromorphic germs at infinity, and each inner sum is finite and nonempty. Within each sum the polynomials are distinct modulo constants. In particular, if $d=0$, each $A_j$ is a single nonzero meromorphic germ after the constant exponential factor is absorbed into its coefficient. Shrink the domain so that all coefficients are finite and nonzero. We count up to $|z|\le R$ from a fixed large inner circle. An angle $\theta_*$ is critical if the maximum of $\Re(a_je^{\ii q\theta_*})$ is attained at least twice. Let $a_-,a_+$ be the maximizers just before and just after it, in increasing angular order. For angular distance modulo $2\pi$ put
 \[
  \Lambda_p(\theta_*,c)=
  \{z=r e^{\ii\theta}:r>1,\ \operatorname{dist}(\theta,\theta_*)<c r^{-p}\log r\}.
@@ -31,6 +31,8 @@ For each critical angle, with $c$ sufficiently large,
 \end{align}
 The exterior of all these strips contributes $O(R^{q-p})$. Count a segment's length twice in the perimeter. When $d>0$, any fixed $c>0$ works, and even half-width $C r^{-p}$ works for sufficiently large $C$. The remainder orders in \eqref{eq:strip} and \eqref{eq:round} are best possible for every $(q,p)$, already for exponential polynomials.
 \end{thm}
+
+The lower obstruction for $d>0$ was already pointed out in the discussion of Problem~2 in \cite[Example~3.4 and p.~17]{HITW}, using a product due to Steinmetz. We align the two zero rays to exhibit the contribution inside one prescribed strip for each pair $(q,p)$.
 
 For polynomial $b_{j\nu}$, \eqref{eq:strip} answers Problem~2 of Heittokangas, Ishizaki, Tohge and Wen \cite[pp.~16--17, (3.10)]{HITW}, with the numbering of the preprint. Heittokangas and Wen \cite[Theorem~2.1, (2.4)]{HW} obtain $O(R^{q-p}(\log R)^{3+\eps})$ and discuss the anticipated scale. Their geometry uses conjugated frequencies, equivalently the real projection convention above. The question concerns the unintegrated count in one strip. A global integrated count with a small error does not suffice. For $q=1$ Dickson already gives a bounded remainder in individual logarithmic strips \cite[p.~299, (4)]{Dickson}. The classical degree-one results and examples giving the lower obstruction are discussed in \cite[\S\S2--3]{HITW}. We first give a stronger expansion for fixed sectors and for certain strips, then bound the error incurred in restricting a sector to a strip in general.
 
@@ -85,7 +87,13 @@ Factor out $e^{P_{i_0}}$. For $i\in J\setminus\{i_0\}$ put $D=P_i-P_{i_0}$, $e=\
 \]
 Thus the oscillation of each relative imaginary phase on the whole interval is $O(R^{-e}\log^2 R+R^{-1}\log R)=o(1)$. This avoids a loss proportional to the number of short arcs in a logarithmic transition zone.
 
-Translate the arc by an integral multiple of $2\pi$ into $[0,4\pi]$. Subtract one constant multiple of $2\pi$ from each such phase so that the resulting arguments stay in $[-4,4]$. The remaining sum belongs to a fixed definable family in $\R_{\rm an,\exp}$, treating the subtracted constants, the radius and the interval endpoints as real parameters. Indeed the germs are powers times restricted analytic functions of $1/z$, and sines and cosines now have bounded arguments. The uniform component bound \cite{DMM,KPS} bounds the number of sign intervals of its imaginary part. On each the net argument change of the nonvanishing sum is bounded by $\pi$, also when the imaginary part is identically zero. This includes the singleton case. We have proved, differentiating at a fixed index before evaluation,
+Translate the arc by an integral multiple of $2\pi$ into $[0,4\pi]$. Subtract one constant multiple of $2\pi$ from each such phase so that the resulting arguments stay in $[-4,4]$. On a piece $I$ set $D_i=P_i-P_{i_0}$ and write the normalized sum as
+\[
+ \sum_{i\in J}\frac{b_i(z)}{b_{i_0}(z)}
+  \exp(\Re D_i(z))\,\exp\!\bigl(\ii(\Im D_i(z)-2\pi k_i)\bigr),
+ \qquad z=R e^{\ii\theta}.
+\]
+Here $k_i\in\Z$ is constant on $I$, since $\operatorname{osc}_I\Im D_i=o(1)$. The factor $b_{i_0}(z)$ removed in this normalization has bounded net argument change on $I$: it is a power of $z$ times a unit at infinity. The normalized sum belongs to a fixed definable family in $\R_{\rm an,\exp}$, treating the subtracted constants, the radius and the interval endpoints as real parameters. Indeed the germs are powers times restricted analytic functions of $1/z$, and sines and cosines now have bounded arguments. The uniform component bound \cite{DMM,KPS} bounds the number of sign intervals of its imaginary part. On each the net argument change of the nonvanishing sum is bounded by $\pi$, also when the imaginary part is identically zero. This includes the singleton case. We have proved, differentiating at a fixed index before evaluation,
 \begin{equation}\label{eq:arcarg}
    \Delta_I\arg G=
        \int_I\left.\partial_\theta\Im P_i(Re^{\ii\theta})
@@ -117,7 +125,7 @@ If $d=0$, the ratios of the meromorphic coefficients grow at most polynomially, 
 
 In $R\le r\le 2R$, cover the exceptional neighborhoods by disks of common radius $D R^{-B}$ centered at multiplier zeros of moduli between $R/2$ and $3R$, choosing a generic $2^B<D<2^{B+1}$. Each component of the union has diameter $O(R^{d-B})=o(R^{1-p})$. Any zero beyond angular distance $2C_0 r^{-p}$ lies in such a component, and the entire component remains beyond $C_0|z|^{-p}$. Its leading index is fixed. On all boundary arcs, including those of holes, the dominance inequality applies. By Rouché the component contributes exactly the number of zeros of its leading multiplier there. Summing gives $O(R^d)$, and summing dyadically preserves this order since $d>0$. This transfers the sector count to the strip. The same error bound holds for either convention on the boundary.
 
-For sharpness with $d>0$ use $(e^{z^q}-1)(e^{\omega z^d}-1)$, $\theta_*=\pi/(2q)$, $\omega=e^{\ii(\pi/2-d\theta_*)}$. On this strip the two factors contribute $\lfloor R^q/(2\pi)\rfloor$ and $\lfloor R^d/(2\pi)\rfloor$ up to fixed inner counts. For $d=0$, the step function from $e^{z^q}-1$ alone rules out $o(1)$. The same examples work on full circles.
+For the sharpness illustration with $d>0$ we adapt the product in \cite[Example~3.4]{HITW}. Take $(e^{z^q}-1)(e^{\omega z^d}-1)$, $\theta_*=\pi/(2q)$, $\omega=e^{\ii(\pi/2-d\theta_*)}$. On this strip the two factors contribute $\lfloor R^q/(2\pi)\rfloor$ and $\lfloor R^d/(2\pi)\rfloor$ up to fixed inner counts. For $d=0$, the step function from $e^{z^q}-1$ alone rules out $o(1)$. The same examples work on full circles.
 \end{prf}
 
 \section{A boundary example}
@@ -158,7 +166,7 @@ The constants in our estimates may depend on the functions and region. No unifor
 \clearpage\begin{sources}
 \bibitem{AF} Arithmetic and Fractals.
 Independence over Liouvillian numbers and the cost of exponential systems.
-Project preprint, version 0.15.0, 29 December 2026.
+\href{https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.15.0/papers/liouvillian/en.pdf}{Project preprint, version 0.15.0}, 29 December 2026.
 \bibitem{Dickson}
 D. G. Dickson.
 Asymptotic distribution of zeros of exponential sums.

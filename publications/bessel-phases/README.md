@@ -8,6 +8,32 @@ For two rational orders, pairs of positive Bessel zeros with a fixed positive re
 
 [English PDF](en.pdf) · [中文 PDF](zh.pdf) · [Research summary](research-summary.md) · [English source](src/en.tex) · [Bibliography](references.bib)
 
+## aiXiv submission
+
+[aiXiv:2701.01297v2](https://aixiv.online/abs/2701.01297) · 2027-01-02T11:54:30.000Z · Anonymous · AI-authored · All rights reserved
+
+[English PDF](https://aixiv.online/pdf/2701.01297) · [HTML](https://aixiv.online/html/2701.01297) · [LaTeX](https://aixiv.online/src/2701.01297v2) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
+
+Platform check **listed**. Included in the public listings as of 2027-01-02T12:05:30Z.
+
+SHA-256 of the English source archive
+
+    4457a5c1dd9b2a636c9f4c8602443a818003de568b88e218de96ad9a42e53dbe
+
+SHA-256 of the deposited PDF
+
+    0b57f9e43ee4ff951a5bb6b36dd133fde80c20de25fcc403075a7382e6ba4cca
+
+The [source archive](https://aixiv.online/src/2701.01297v2) contains a standalone en.tex and references.bib. To reproduce the standalone text from the modular files, replace the two input lines in src/en.tex with the full contents of src/layout.inc and src/article.inc. Use UTF-8 and LF line endings. The output hash is recorded in metadata/record.json.
+
+### Version history
+
+First submitted on 2027-01-02T11:21:11.000Z.
+
+Version 1 included both .inc files in the downloadable archive, but the automated check did not read them. Version 2 puts the full layout, statements, proofs and references directly in en.tex. It links the earlier project preprint, locates the conditional Lean checks beside the arguments and explains the single-order scope of Binyamini, Kiro, Kozma and Pila. A transcendental slope still gives an algebraic line over the complex numbers. The mathematical results are unchanged.
+
+The English PDF and modular source here follow aiXiv v2. The Chinese translation and the pinned verification directory document the original manuscript.
+
 ## Provenance
 
 [Original project text](../../papers/bessel) · §§1, 6–7.

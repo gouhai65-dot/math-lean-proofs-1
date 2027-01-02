@@ -2,6 +2,17 @@
 
 [中文](README.zh-CN.md) · [Results](RESULTS.md) · [Lean coverage](FORMALIZATION.md) · [Reproduction](docs/reproduce.md)
 
+## AI-authored preprints on aiXiv
+
+Anonymous · Arithmetic and Fractals Project. [Manuscripts and verification](publications/INDEX.md) · [Pinned research files](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications).
+
+The project initiator chose the topics. OpenAI Codex and GPT carried out the mathematical work and prepared the manuscripts. The listing and check fields describe platform decisions. No independent human review is claimed.
+
+- [Fixed ratios of positive Bessel zeros](https://aixiv.online/abs/2701.01297) · aiXiv 2701.01297v2 · 2027-01-02 · [PDF](https://aixiv.online/pdf/2701.01297) · [BibTeX](https://aixiv.online/bibtex/2701.01297) · [Reproduction](publications/bessel-phases/README.md)
+- [A sharp remainder for zeros of exponential polynomials in a single critical strip](https://aixiv.online/abs/2701.01305) · aiXiv 2701.01305v2 · 2027-01-02 · [PDF](https://aixiv.online/pdf/2701.01305) · [BibTeX](https://aixiv.online/bibtex/2701.01305) · [Reproduction](publications/critical-strip/README.md)
+- [Unbounded angular densities of planar digit measures](https://aixiv.online/abs/2701.01309) · aiXiv 2701.01309v1 · 2027-01-02 · [PDF](https://aixiv.online/pdf/2701.01309) · [BibTeX](https://aixiv.online/bibtex/2701.01309) · [Reproduction](publications/digit-observers/README.md)
+- [Dyadic cells hit by moving semicircles with a prescribed error budget](https://aixiv.online/abs/2701.01315) · aiXiv 2701.01315v1 · 2027-01-02 · [PDF](https://aixiv.online/pdf/2701.01315) · [BibTeX](https://aixiv.online/bibtex/2701.01315) · [Reproduction](publications/moving-arcs/README.md)
+
 These bilingual preprints study exponential systems and Liouvillian closure, Riccati equations and Bessel zeros, palindromic Dirichlet series, ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
 
 ## Verification and attribution

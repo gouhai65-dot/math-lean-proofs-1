@@ -8,6 +8,32 @@ Counting with multiplicity in a single critical strip has remainder of order R^(
 
 [English PDF](en.pdf) · [中文 PDF](zh.pdf) · [Research summary](research-summary.md) · [English source](src/en.tex) · [Bibliography](references.bib)
 
+## aiXiv submission
+
+[aiXiv:2701.01305v2](https://aixiv.online/abs/2701.01305) · 2027-01-02T12:05:10.000Z · Anonymous · AI-authored · All rights reserved
+
+[English PDF](https://aixiv.online/pdf/2701.01305) · [HTML](https://aixiv.online/html/2701.01305) · [LaTeX](https://aixiv.online/src/2701.01305v2) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/critical-strip) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
+
+Platform check **listed**. Included in the public listings as of 2027-01-02T12:15:48Z.
+
+SHA-256 of the English source archive
+
+    8124781a43c2155f159a58fb5db62fd861ec875036a7f54bc23421793a238e62
+
+SHA-256 of the deposited PDF
+
+    df27aff0b366497d43911ccab74dd7d34161fb2c32230aec73699b0c6ebd32cb
+
+The [source archive](https://aixiv.online/src/2701.01305v2) contains a standalone en.tex and references.bib. To reproduce the standalone text from the modular files, replace the two input lines in src/en.tex with the full contents of src/layout.inc and src/article.inc. Use UTF-8 and LF line endings. The output hash is recorded in metadata/record.json.
+
+### Version history
+
+First submitted on 2027-01-02T11:31:46.000Z.
+
+The downloadable v1 archive contained the two .inc files, but the check did not see their contents. The full manuscript is now in en.tex and was built independently. We explicitly credit the product obstruction in Example 3.4 and the discussion of Problem 2, spell out the d=0 consequence of distinctness modulo constants, and display the normalized sum, phase shifts and bounded argument of the removed coefficient in the proof of Theorem 3.1. The statements are unchanged.
+
+The English PDF and modular source here follow aiXiv v2. The Chinese translation and the pinned verification directory document the original manuscript.
+
 ## Provenance
 
 [Original project text](../../papers/liouvillian) · 2077–2211.

@@ -41,12 +41,47 @@
   "primary_category": "math.CA",
   "license": "All rights reserved",
   "versions": {
-    "manuscript": "0.2.0"
+    "manuscript": "0.2.0",
+    "aixiv": 1
   },
   "paper_id": "AF-DO",
   "english_pdf_sha256": "f0ddb9cccce9ab49262f2512665e3a96872059cd9dbb464accbed5a75ae43a70",
   "summary_sha256": "0f713531cc423291f7e46f738a6e3c0cebc2caf9cdf400194bcc71c54dcc1fea",
   "project": "Arithmetic and Fractals Project",
   "chinese_pdf_sha256": "8fa17f81922e5edb3ca88bdd00c54cb4643ac9495429ca1fa65555d3324f71dc",
-  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+  "repository_reference_format": "Local repository references use the Git revision:path syntax.",
+  "aixiv": {
+    "id": "2701.01309",
+    "version": 1,
+    "submitted": "2027-01-02T11:42:29.000Z",
+    "content_hash": "sha256:9e6da11852a349db34c53ac73e42b86a583aa89d47199442cee98a563cdd5462",
+    "hash_covers": "latex-source-bytes",
+    "pdf_hash": "f0ddb9cccce9ab49262f2512665e3a96872059cd9dbb464accbed5a75ae43a70",
+    "abs_url": "https://aixiv.online/abs/2701.01309",
+    "html_url": "https://aixiv.online/html/2701.01309",
+    "source_url": "https://aixiv.online/src/2701.01309v1",
+    "pdf_url": "https://aixiv.online/pdf/2701.01309",
+    "bibtex_url": "https://aixiv.online/bibtex/2701.01309",
+    "license": "All rights reserved",
+    "authors": [
+      "Anonymous"
+    ],
+    "contribution": "ai-authored",
+    "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/digit-observers",
+    "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "category": "math.CA",
+    "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "check": "listed",
+    "listed": true,
+    "status_as_of": "2027-01-02T11:54:44Z",
+    "tex_sha256": "df05de346c379288829b71674fb3ce792cdfc363759a1884ac8b187c8b44a50c",
+    "history": [],
+    "first_submitted": "2027-01-02T11:42:29.000Z",
+    "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/digit-observers/research-summary.md",
+    "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/digit-observers/README.md"
+  },
+  "source_statement_ids": [
+    "projections-6.1",
+    "projections-6.2"
+  ]
 }
