@@ -1,0 +1,53 @@
+{
+  "title": "Dyadic cells hit by moving semicircles with a prescribed error budget",
+  "creators": [
+    {
+      "name": "Anonymous"
+    }
+  ],
+  "version": "0.2.0",
+  "resource_type": "publication-preprint",
+  "abstract": "At each of the first $L$ iterates of the doubling map, including time zero, prescribe a closed semicircle. We determine the maximum number of closed dyadic cells of length $2^{-L}$ containing a point that misses at most $r$ of the semicircles. The missed times may vary from cell to cell. The maximum is computable in $O(L^2)$ integer operations and grows as $2L^{r+1}/(r+1)!$ for fixed $r$. We bound the gain from exceptional branches in a binary tree and realize equality by pairing adjacent cells. Enlarging the first semicircle by one cell adds exactly one hit unless all cells can already be hit.",
+  "description": "For the doubling map, the maximum number of closed dyadic cells meeting the prescribed error budget for moving semicircles is given by a quadratic-time integer recursion. Enlarging the first arc by one grid cell adds exactly one hit unless every cell can already be hit. The project initiator guided the choice of topics, framed questions for comparison with earlier work and set the scope of the proof checks. OpenAI Codex and GPT generated all the mathematical results and wrote the manuscript. They searched the literature, developed and checked the proofs, wrote the code and any Lean formalizations, and handled translation and typesetting. The accompanying materials describe the checks. No independent human verification or external peer review is claimed.",
+  "languages": [
+    "eng",
+    "zho"
+  ],
+  "msc2020": [
+    "37E10",
+    "05C05",
+    "05A10"
+  ],
+  "keywords": [
+    "doubling map",
+    "dyadic cells",
+    "binary trees",
+    "binomial coefficients"
+  ],
+  "original": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/arcs",
+  "original_sections": "§§1, 3–5, 7",
+  "verification": "L3 for the exact maximum and its attainment in Theorem 1.1. The finite binomial formula, one-miss count and zero-budget width threshold have formal proofs. The general width threshold, operation count and fixed-budget asymptotic have written proofs.",
+  "manuscript_date": "2027-01-02",
+  "rights": "All rights reserved where applicable. Public inspection and citation only, subject to existing rights.",
+  "rights_source": "6c433043aa4189730e6dbe8ab882ff23a36442a9:NOTICE.md",
+  "references": [
+    "https://arxiv.org/abs/0909.0029v1",
+    "https://arxiv.org/abs/1011.1115v1",
+    "https://arxiv.org/abs/2605.06962v1",
+    "a092f7593b4f87ed44f899c54a9a3fb5432999e7:lean/ExactResults",
+    "a092f7593b4f87ed44f899c54a9a3fb5432999e7:papers/arcs"
+  ],
+  "ai_contribution": "ai-authored",
+  "ai_models": "OpenAI Codex, GPT",
+  "primary_category": "math.DS",
+  "license": "All rights reserved",
+  "versions": {
+    "manuscript": "0.2.0"
+  },
+  "paper_id": "AF-MA",
+  "english_pdf_sha256": "ce54a9b9994ab1fc06c7e460d49b1e3629b2e9616fdbf2ee7f884d1063a10b7d",
+  "summary_sha256": "2aed9564acba81fcbc34041c0dec8391ff03252fc18058ce104a8866132e1f98",
+  "project": "Arithmetic and Fractals Project",
+  "chinese_pdf_sha256": "eeace940d7516305b38f427816b77c29b4ee4e05e0bf96e5a503020c4689d1db",
+  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+}

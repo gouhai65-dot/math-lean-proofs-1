@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+title: "Dyadic cells hit by moving semicircles with a prescribed error budget — reproducibility materials"
+message: "Cite the manuscript version used. Use the preferred citation below."
+authors:
+  - name: "Anonymous"
+version: "0.2.0"
+keywords:
+  - "doubling map"
+  - "dyadic cells"
+  - "binary trees"
+  - "binomial coefficients"
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: "Dyadic cells hit by moving semicircles with a prescribed error budget"
+  version: "0.2.0"
+  year: 2027
+  authors:
+    - name: "Anonymous"

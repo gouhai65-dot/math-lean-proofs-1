@@ -1,0 +1,1 @@
+-- Entry point for the package. Check Matching.lean directly.

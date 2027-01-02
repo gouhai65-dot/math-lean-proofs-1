@@ -1,0 +1,56 @@
+{
+  "title": "A sharp remainder for zeros of exponential polynomials in a single critical strip",
+  "creators": [
+    {
+      "name": "Anonymous"
+    }
+  ],
+  "version": "0.2.0",
+  "resource_type": "publication-preprint",
+  "abstract": "We count zeros with multiplicities up to radius $R$ around one critical ray of an exponential polynomial of degree $q$. If the lower exponents in each leading group have degree at most $q-p$, the unintegrated count has remainder $O(R^{q-p})$. This order is optimal for every $1\\le p\\le q$. We control the net argument on transition arcs by uniform finiteness in an o-minimal structure. A separate comparison around zeros of multipliers then transfers the count from a fixed sector to the shrinking strip.",
+  "description": "Counting with multiplicity in a single critical strip has remainder of order R^(q-p). The sector expansion and the example concerning low-degree ties delimit the result. The project initiator guided the choice of topics, framed questions for comparison with earlier work and set the scope of the proof checks. OpenAI Codex and GPT generated all the mathematical results and wrote the manuscript. They searched the literature, developed and checked the proofs, wrote the code and any Lean formalizations, and handled translation and typesetting. The accompanying materials describe the checks. No independent human verification or external peer review is claimed.",
+  "languages": [
+    "eng",
+    "zho"
+  ],
+  "msc2020": [
+    "30C15",
+    "30D10"
+  ],
+  "keywords": [
+    "exponential polynomials",
+    "critical strips",
+    "zero counting",
+    "argument principle"
+  ],
+  "original": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/liouvillian",
+  "original_sections": "2077–2211",
+  "verification": "L0. Written proofs. No Schanuel input.",
+  "manuscript_date": "2027-01-02",
+  "rights": "All rights reserved where applicable. Public inspection and citation only, subject to existing rights.",
+  "rights_source": "6c433043aa4189730e6dbe8ab882ff23a36442a9:NOTICE.md",
+  "references": [
+    "https://arxiv.org/abs/1905.08919v2",
+    "https://arxiv.org/abs/2202.01574v2",
+    "https://doi.org/10.1007/s40315-020-00336-7",
+    "https://doi.org/10.1090/S0002-9947-1986-0833698-1",
+    "https://doi.org/10.1112/blms.12719",
+    "https://doi.org/10.2307/2118545",
+    "https://doi.org/10.5486/PMD.1964.11.1-4.33",
+    "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/liouvillian/en.pdf",
+    "https://publi.math.unideb.hu/paper/2944/download/10_5486_PMD_1964_11_1-4_33.pdf"
+  ],
+  "ai_contribution": "ai-authored",
+  "ai_models": "OpenAI Codex, GPT",
+  "primary_category": "math.CV",
+  "license": "All rights reserved",
+  "versions": {
+    "manuscript": "0.2.0"
+  },
+  "paper_id": "AF-CS",
+  "english_pdf_sha256": "b37661180c6e71ec303eaf4c9c88fd328296f3e9bb2e739b80f99df9e55b893c",
+  "summary_sha256": "cd2c81939a3a6e05cd58c9e2ec27635fd79754ccb79e01ab023eb29de20b849f",
+  "project": "Arithmetic and Fractals Project",
+  "chinese_pdf_sha256": "80162f616703332d70091dbf99b92ed246961e6110a0eeea4af447c4b04b0bb9",
+  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+}

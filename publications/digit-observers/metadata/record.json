@@ -1,0 +1,52 @@
+{
+  "title": "Unbounded angular densities of planar digit measures",
+  "creators": [
+    {
+      "name": "Anonymous"
+    }
+  ],
+  "version": "0.2.0",
+  "resource_type": "publication-preprint",
+  "abstract": "For any prescribed finite $p>1$ we construct a planar measure with independent uniform digits whose radial projections have $L^p$ densities at every centre. Nevertheless, for a dense $G_\\delta$ set of area zero in a fixed open square outside the support, the density is essentially unbounded on each open subarc of a fixed interval. This rules out even extended-valued upper semicontinuous versions. The measures can have dimension arbitrarily close to two, and the same centres work for all sufficiently large odd bases. The proof combines rational linear projections with an integrated Fourier estimate. A different alphabet gives an obstruction to $L^p$ integrability including the critical exponent.",
+  "description": "For each prescribed finite p greater than one, sufficiently large odd bases give radial densities in L^p for all centres. On a common dense G-delta set of area zero in a fixed open square outside the support, the densities are essentially unbounded on every open subarc of a specified interval. The project initiator guided the choice of topics, framed questions for comparison with earlier work and set the scope of the proof checks. OpenAI Codex and GPT generated all the mathematical results and wrote the manuscript. They searched the literature, developed and checked the proofs, wrote the code and any Lean formalizations, and handled translation and typesetting. The accompanying materials describe the checks. No independent human verification or external peer review is claimed.",
+  "languages": [
+    "eng",
+    "zho"
+  ],
+  "msc2020": [
+    "28A80",
+    "28A78",
+    "42B10"
+  ],
+  "keywords": [
+    "radial projection",
+    "planar digit measure",
+    "Fourier decay",
+    "upper semicontinuity"
+  ],
+  "original": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/projections",
+  "original_sections": "§6",
+  "verification": "L1 for the expanded theorem. The endpoint obstruction and the ternary case have formal components. The all-centre Fourier estimate and general odd bases have written proofs.",
+  "manuscript_date": "2027-01-02",
+  "rights": "All rights reserved where applicable. Public inspection and citation only, subject to existing rights.",
+  "rights_source": "6c433043aa4189730e6dbe8ab882ff23a36442a9:NOTICE.md",
+  "references": [
+    "https://arxiv.org/abs/0905.3850v1",
+    "https://arxiv.org/abs/2309.01298v1",
+    "bde15209ebefce3871cbca53e6e64900c25554b4:papers/projections/en.pdf",
+    "6c433043aa4189730e6dbe8ab882ff23a36442a9:lean/ExactResults"
+  ],
+  "ai_contribution": "ai-authored",
+  "ai_models": "OpenAI Codex, GPT",
+  "primary_category": "math.CA",
+  "license": "All rights reserved",
+  "versions": {
+    "manuscript": "0.2.0"
+  },
+  "paper_id": "AF-DO",
+  "english_pdf_sha256": "f0ddb9cccce9ab49262f2512665e3a96872059cd9dbb464accbed5a75ae43a70",
+  "summary_sha256": "0f713531cc423291f7e46f738a6e3c0cebc2caf9cdf400194bcc71c54dcc1fea",
+  "project": "Arithmetic and Fractals Project",
+  "chinese_pdf_sha256": "8fa17f81922e5edb3ca88bdd00c54cb4643ac9495429ca1fa65555d3324f71dc",
+  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+}

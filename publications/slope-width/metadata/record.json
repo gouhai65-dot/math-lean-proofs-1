@@ -1,0 +1,60 @@
+{
+  "title": "The minimum width of exponential systems for zeros with algebraic frequencies",
+  "creators": [
+    {
+      "name": "Anonymous"
+    }
+  ],
+  "version": "0.2.0",
+  "resource_type": "publication-preprint",
+  "abstract": "Let $f(z)=\\sum_a p_a(z)\\mathrm{e}^{az}$ have algebraic frequencies and algebraic polynomial coefficients. Suppose its Laurent polynomial is irreducible, with at least two frequencies and some nonconstant coefficient. Assuming the complex Schanuel inequality, we show that each nonzero root requires exactly $\\dim_{\\mathbb{Q}}\\langle a-a'\\rangle$ simultaneous unknowns in an isolated exponential system, even with arbitrarily many auxiliary steps. For several zeros the costs add in a single system after identifying algebraic multiples. We give a finite test for all such identifications between two complete zero sets.",
+  "description": "For the stated irreducible mixed Laurent equations with algebraic frequencies the rank of the frequency differences is the minimum serial width under the numerical Schanuel inequality. The note treats joint costs and finite tests for proportional roots. The project initiator guided the choice of topics, framed questions for comparison with earlier work and set the scope of the proof checks. OpenAI Codex and GPT generated all the mathematical results and wrote the manuscript. They searched the literature, developed and checked the proofs, wrote the code and any Lean formalizations, and handled translation and typesetting. The accompanying materials describe the checks. No independent human verification or external peer review is claimed.",
+  "languages": [
+    "eng",
+    "zho"
+  ],
+  "msc2020": [
+    "11J81",
+    "11J85",
+    "30C15"
+  ],
+  "keywords": [
+    "exponential polynomials",
+    "algebraic frequencies",
+    "isolated systems",
+    "Newton polytopes"
+  ],
+  "original": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/liouvillian",
+  "original_sections": "§§2, 10, 15",
+  "verification": "L0 for the new results. Conditional on the numerical Schanuel inequality. Earlier Lean proofs cover selected structural ingredients only.",
+  "manuscript_date": "2027-01-02",
+  "rights": "All rights reserved where applicable. Public inspection and citation only, subject to existing rights.",
+  "rights_source": "6c433043aa4189730e6dbe8ab882ff23a36442a9:NOTICE.md",
+  "references": [
+    "https://aixiv.online/html/2612.13819v1",
+    "https://arxiv.org/abs/2503.20345v1",
+    "https://doi.org/10.1080/00029890.1999.12005066",
+    "https://doi.org/10.2140/ant.2013.7.943",
+    "https://doi.org/10.5281/zenodo.25138081",
+    "https://doi.org/10.5281/zenodo.25138599",
+    "https://doi.org/10.5281/zenodo.25436024",
+    "https://doi.org/10.5281/zenodo.25436067",
+    "https://doi.org/10.5281/zenodo.25453093",
+    "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/liouvillian/en.pdf",
+    "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Schanuel.lean",
+    "https://www.jstor.org/stable/43836165"
+  ],
+  "ai_contribution": "ai-authored",
+  "ai_models": "OpenAI Codex, GPT",
+  "primary_category": "math.NT",
+  "license": "All rights reserved",
+  "versions": {
+    "manuscript": "0.2.0"
+  },
+  "paper_id": "AF-SW",
+  "english_pdf_sha256": "a50d40ba22dc71d5fc9a7173a634f9b4b32596f065b0dee1f8337f90399ca21a",
+  "summary_sha256": "c1c239f6c8d8461b3fdd651c571cb264669008dc0ff2cb48782006aedb18a9f9",
+  "project": "Arithmetic and Fractals Project",
+  "chinese_pdf_sha256": "eab73ad99bca957195f7ab58c52d9239159f7eb580bf27b30079180415021fe6",
+  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+}

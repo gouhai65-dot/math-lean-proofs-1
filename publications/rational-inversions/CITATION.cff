@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+title: "Divisor constraints on rational exponential inversions — reproducibility materials"
+message: "Cite the manuscript version used. Use the preferred citation below."
+authors:
+  - name: "Anonymous"
+version: "0.2.0"
+keywords:
+  - "Lambert W"
+  - "exponential inversion"
+  - "divisor"
+  - "algebraic independence"
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: "Divisor constraints on rational exponential inversions"
+  version: "0.2.0"
+  year: 2027
+  authors:
+    - name: "Anonymous"

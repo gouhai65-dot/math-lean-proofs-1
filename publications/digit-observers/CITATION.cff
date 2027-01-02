@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+title: "Unbounded angular densities of planar digit measures — reproducibility materials"
+message: "Cite the manuscript version used. Use the preferred citation below."
+authors:
+  - name: "Anonymous"
+version: "0.2.0"
+keywords:
+  - "radial projection"
+  - "planar digit measure"
+  - "Fourier decay"
+  - "upper semicontinuity"
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: "Unbounded angular densities of planar digit measures"
+  version: "0.2.0"
+  year: 2027
+  authors:
+    - name: "Anonymous"

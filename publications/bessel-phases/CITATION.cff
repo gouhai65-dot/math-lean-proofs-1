@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+title: "Fixed ratios of positive Bessel zeros — reproducibility materials"
+message: "Cite the manuscript version used. Use the preferred citation below."
+authors:
+  - name: "Anonymous"
+version: "0.2.0"
+keywords:
+  - "Bessel zeros"
+  - "Hankel phase"
+  - "Diophantine approximation"
+  - "Riccati equation"
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: "Fixed ratios of positive Bessel zeros"
+  version: "0.2.0"
+  year: 2027
+  authors:
+    - name: "Anonymous"
