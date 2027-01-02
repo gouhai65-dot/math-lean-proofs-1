@@ -1,0 +1,3 @@
+'InversionMatching.match_of_first_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InversionMatching.cardinal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InversionMatching.mixed_orders' depends on axioms: [propext, Classical.choice, Quot.sound]

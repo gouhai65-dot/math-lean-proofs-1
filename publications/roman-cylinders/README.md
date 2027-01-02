@@ -16,7 +16,7 @@ Two triples attain the integer lower bound for [k]-Roman domination on cylindric
 
 Same-cycle deficit distribution gives the layer bound. Summing the slacks gives the integer classification. The positive solution of a tridiagonal recurrence gives the fixed-length profile and both uniform constants. The final rigidity corollary uses Brezovnik and Žerovnik, Theorem 2.
 
-L3 for Theorems 1.1 and 1.2. The fixed-length profile and its minimization are written proofs. The finite script is an independent check.
+L3 for Theorems 1.1 and 1.2. FixedLength.lean proves the lower bound from legal labellings for a root of the quadratic in (-1,0). Sharpness at each fixed length and minimization over lengths have written proofs. The finite script is an independent check.
 
 ## Reproduction
 
@@ -27,6 +27,12 @@ From the src directory run the following command three times with XeLaTeX and a 
 Additional verification commands below run from this paper directory unless specified otherwise. Python checks require Python 3.11 or newer.
 
 In lean/ run lake build after obtaining the pinned dependencies. This directory includes the transitive local imports of Cylinders.
+
+The [research summary](research-summary.md) describes the manuscript at the time of writing. A later [Lean supplement](lean/FixedLength.lean) proves the fixed-length lower bound under the root hypothesis. After the build, run the following command in lean/ to check the supplement.
+
+    lake env lean FixedLength.lean
+
+The [axiom report](verification/FixedLength-axioms.txt) covers six theorems. The final theorem starts from the legality predicate. Existence of the root, the rounding argument for sharpness and the minimization over lengths remain outside this theorem.
 
     python -B research-audit/referee-reports/special/cylinder_certificate.py
 

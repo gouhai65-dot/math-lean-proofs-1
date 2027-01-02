@@ -1,0 +1,6 @@
+'ExactResults.Cylinders.FixedLength.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactResults.Cylinders.FixedLength.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactResults.Cylinders.FixedLength.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactResults.Cylinders.FixedLength.power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactResults.Cylinders.FixedLength.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactResults.Cylinders.FixedLength.fixed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

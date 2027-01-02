@@ -77,7 +77,7 @@
     "language": "en",
     "category": "math.CO",
     "contribution": "ai-authored",
-    "scope": "L3 for Theorems 1.1 and 1.2. The fixed-length profile and its minimization are written proofs. The finite script is an independent check.",
+    "scope": "L3 for Theorems 1.1 and 1.2. FixedLength.lean proves the lower bound from legal labellings for a root of the quadratic in (-1,0). Sharpness at each fixed length and minimization over lengths have written proofs. The finite script is an independent check.",
     "prior_project_text": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/cylinders",
     "version": "0.2.0",
     "sha256": "0a749792ef6e8b552fc03ce9babf901735abf834df269b1b793b80ee4d210001",
