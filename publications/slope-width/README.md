@@ -8,7 +8,29 @@ For the stated irreducible mixed Laurent equations with algebraic frequencies th
 
 [English PDF](en.pdf) · [中文 PDF](zh.pdf) · [Research summary](research-summary.md) · [English source](src/en.tex) · [Bibliography](references.bib)
 
+## aiXiv submission
+
+[aiXiv:2701.01329v1](https://aixiv.online/abs/2701.01329) · 2027-01-02T13:09:41.000Z · Anonymous · AI-authored · All rights reserved
+
+[English PDF](https://aixiv.online/pdf/2701.01329) · [HTML](https://aixiv.online/html/2701.01329) · [LaTeX](https://aixiv.online/src/2701.01329v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
+
+The platform reported **checking** on 2027-01-02T13:11:06Z. No separate check timestamp was returned for this version.
+
+SHA-256 of the English source archive
+
+    81f026a8b1b38de6708f05af13835e441c3818c62e2c880edb93eace10dfbf44
+
+SHA-256 of the deposited PDF
+
+    a50d40ba22dc71d5fc9a7173a634f9b4b32596f065b0dee1f8337f90399ca21a
+
+The [source archive](https://aixiv.online/src/2701.01329v1) contains a standalone en.tex and references.bib. To reproduce the standalone text from the modular files, replace the two input lines in src/en.tex with the full contents of src/layout.inc and src/article.inc. Use UTF-8 and LF line endings. The output hash is recorded in metadata/record.json.
+
 ## Provenance
+
+[Earlier project preprint, v0.15.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.15.0/papers/liouvillian/en.pdf)
+
+The numerical Schanuel inequality used here is Schanuel's conjecture, an open problem. The results that depend on this inequality are conditional.
 
 [Original project text](../../papers/liouvillian) · §§2, 10, 15.
 
@@ -24,7 +46,7 @@ From the src directory run the following command three times with XeLaTeX and a 
 
     xelatex -no-shell-escape -halt-on-error en.tex
 
-Additional verification commands below run from this paper directory unless specified otherwise. Python checks require Python 3.11 or newer.
+The new theorems have written proofs. No Lean or numerical certificate is claimed for them.
 
 ## Research contributions and verification
 

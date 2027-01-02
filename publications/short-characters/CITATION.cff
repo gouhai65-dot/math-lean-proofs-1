@@ -1,20 +1,26 @@
 cff-version: 1.2.0
 type: software
-title: "Short characters on subvarieties of algebraic tori — reproducibility materials"
-message: "Cite the manuscript version used. Use the preferred citation below."
+title: Short characters on subvarieties of algebraic tori — reproducibility materials
+message: Cite the manuscript version used. Use the preferred citation below.
 authors:
-  - name: "Anonymous"
-version: "0.2.0"
+- name: Anonymous
+version: 0.2.0
 keywords:
-  - "algebraic tori"
-  - "anomalous intersections"
-  - "logarithmic differentials"
-  - "successive minima"
+- algebraic tori
+- anomalous intersections
+- logarithmic differentials
+- successive minima
 preferred-citation:
   type: unpublished
   status: preprint
-  title: "Short characters on subvarieties of algebraic tori"
-  version: "0.2.0"
-  year: 2027
+  title: Short characters on subvarieties of algebraic tori
   authors:
-    - name: "Anonymous"
+  - name: Anonymous
+  version: v1
+  year: 2027
+  url: https://aixiv.online/abs/2701.01326
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01326
+    description: aiXiv preprint identifier
+url: https://aixiv.online/abs/2701.01326

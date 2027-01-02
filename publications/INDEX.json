@@ -34,8 +34,9 @@
       "category": "math.CA",
       "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
       "check": "listed",
+      "checked_utc": "2027-01-02T12:01:54.000Z",
       "listed": true,
-      "status_as_of": "2027-01-02T12:05:30Z",
+      "status_as_of": "2027-01-02T13:10:40Z",
       "tex_sha256": "a7b94b84d2b795dd824fc763d42cd7bd93b594697f495ab89cd6b1029990fb5d",
       "history": [
         {
@@ -93,8 +94,9 @@
       "category": "math.CV",
       "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
       "check": "listed",
+      "checked_utc": "2027-01-02T12:11:11.000Z",
       "listed": true,
-      "status_as_of": "2027-01-02T12:15:48Z",
+      "status_as_of": "2027-01-02T13:10:42Z",
       "tex_sha256": "32baaeb2dd842471629ad9aa393ca1d9112cac08c49435b610a2f3c2ddf59cb5",
       "history": [
         {
@@ -151,8 +153,9 @@
       "category": "math.CA",
       "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
       "check": "listed",
+      "checked_utc": "2027-01-02T11:48:38.000Z",
       "listed": true,
-      "status_as_of": "2027-01-02T11:54:44Z",
+      "status_as_of": "2027-01-02T13:10:43Z",
       "tex_sha256": "df05de346c379288829b71674fb3ce792cdfc363759a1884ac8b187c8b44a50c",
       "history": [],
       "first_submitted": "2027-01-02T11:42:29.000Z",
@@ -175,18 +178,18 @@
     "scope": "L3 for the exact maximum and its attainment in Theorem 1.1. The finite binomial formula, one-miss count and zero-budget width threshold have formal proofs. The general width threshold, operation count and fixed-budget asymptotic have written proofs.",
     "prior_project_text": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/arcs",
     "version": "0.2.0",
-    "sha256": "ce54a9b9994ab1fc06c7e460d49b1e3629b2e9616fdbf2ee7f884d1063a10b7d",
+    "sha256": "a21025f0160430e7b07f63f41f2c05af1e2aaba2a9118072b0666040edc797f8",
     "project": "Arithmetic and Fractals Project",
     "aixiv": {
       "id": "2701.01315",
-      "version": 1,
-      "submitted": "2027-01-02T12:15:47.000Z",
-      "content_hash": "sha256:1094756f3df8cbd970f2a1845e3ef772f3d5ff76c69a4be9fc5c9bffa146ac9f",
+      "version": 2,
+      "submitted": "2027-01-02T12:48:20.000Z",
+      "content_hash": "sha256:25efad96bd1463dbc8d6fda70238a1fce1daa51ca6101a6d5faab00c5f043220",
       "hash_covers": "latex-source-bytes",
-      "pdf_hash": "ce54a9b9994ab1fc06c7e460d49b1e3629b2e9616fdbf2ee7f884d1063a10b7d",
+      "pdf_hash": "a21025f0160430e7b07f63f41f2c05af1e2aaba2a9118072b0666040edc797f8",
       "abs_url": "https://aixiv.online/abs/2701.01315",
       "html_url": "https://aixiv.online/html/2701.01315",
-      "source_url": "https://aixiv.online/src/2701.01315v1",
+      "source_url": "https://aixiv.online/src/2701.01315v2",
       "pdf_url": "https://aixiv.online/pdf/2701.01315",
       "bibtex_url": "https://aixiv.online/bibtex/2701.01315",
       "license": "All rights reserved",
@@ -198,12 +201,22 @@
       "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
       "category": "math.DS",
       "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
-      "check": "checking",
-      "listed": false,
-      "status_as_of": "2027-01-02T12:15:48Z",
-      "tex_sha256": "99b57ae08acca9d01c549825bf667ae206bb80d3f44c01e5c0ff1c58fbbd3508",
-      "history": [],
+      "check": "listed",
+      "checked_utc": "2027-01-02T12:52:58.000Z",
+      "listed": true,
+      "status_as_of": "2027-01-02T13:10:45Z",
+      "tex_sha256": "add05eace3518382b3b91dbcd0d49f4c46001c5a7f660e4ebf3f5315b6daa02b",
+      "history": [
+        {
+          "version": 1,
+          "submitted": "2027-01-02T12:15:47.000Z",
+          "content_hash": "sha256:1094756f3df8cbd970f2a1845e3ef772f3d5ff76c69a4be9fc5c9bffa146ac9f",
+          "pdf_hash": "ce54a9b9994ab1fc06c7e460d49b1e3629b2e9616fdbf2ee7f884d1063a10b7d",
+          "source_url": "https://aixiv.online/src/2701.01315v1"
+        }
+      ],
       "first_submitted": "2027-01-02T12:15:47.000Z",
+      "changelog": "Corrected the page reference for Brown's Definition 2.5 and Theorem 2.7 to pp. 7–8 of arXiv:2605.06962v1 and distinguished closed petals from the half-open intervals used in the complexity count. The proof of Lemma 2.2 now spells out the even-center distance argument. Added a stable link to the earlier project paper. No result or hypothesis changed.",
       "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs/research-summary.md",
       "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs/README.md"
     },
@@ -230,7 +243,42 @@
     "prior_project_text": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/liouvillian",
     "version": "0.2.0",
     "sha256": "1e52925b873ec426c33ad5a31e2d16b5662186b558d94b9eb8a86af335b888d0",
-    "project": "Arithmetic and Fractals Project"
+    "project": "Arithmetic and Fractals Project",
+    "aixiv": {
+      "id": "2701.01317",
+      "version": 1,
+      "submitted": "2027-01-02T12:26:35.000Z",
+      "content_hash": "sha256:52d740b833dd94a2fa20319e36099ee3a55e80e4c135a9ad996004ac9eff37bb",
+      "hash_covers": "latex-source-bytes",
+      "pdf_hash": "1e52925b873ec426c33ad5a31e2d16b5662186b558d94b9eb8a86af335b888d0",
+      "abs_url": "https://aixiv.online/abs/2701.01317",
+      "html_url": "https://aixiv.online/html/2701.01317",
+      "source_url": "https://aixiv.online/src/2701.01317v1",
+      "pdf_url": "https://aixiv.online/pdf/2701.01317",
+      "bibtex_url": "https://aixiv.online/bibtex/2701.01317",
+      "license": "All rights reserved",
+      "authors": [
+        "Anonymous"
+      ],
+      "contribution": "ai-authored",
+      "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/rational-inversions",
+      "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+      "category": "math.NT",
+      "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+      "check": "listed",
+      "checked_utc": "2027-01-02T12:37:59.000Z",
+      "listed": true,
+      "status_as_of": "2027-01-02T13:10:46Z",
+      "tex_sha256": "08cf60a43a79440811cd1a64c0fe8fd984e8c49fc5c1e8aecbe60904c80adbd5",
+      "history": [],
+      "first_submitted": "2027-01-02T12:26:35.000Z",
+      "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/rational-inversions/research-summary.md",
+      "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/rational-inversions/README.md"
+    },
+    "source_statement_ids": [
+      "liouvillian-41.4",
+      "liouvillian-41.5"
+    ]
   },
   {
     "id": "AF-RC",
@@ -244,7 +292,45 @@
     "prior_project_text": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/cylinders",
     "version": "0.2.0",
     "sha256": "0a749792ef6e8b552fc03ce9babf901735abf834df269b1b793b80ee4d210001",
-    "project": "Arithmetic and Fractals Project"
+    "project": "Arithmetic and Fractals Project",
+    "aixiv": {
+      "id": "2701.01320",
+      "version": 1,
+      "submitted": "2027-01-02T12:37:40.000Z",
+      "content_hash": "sha256:c32206aadd3ac9806a2e7e770c44826be411e78b5fab80f6bdaf1ecd54b75a3b",
+      "hash_covers": "latex-source-bytes",
+      "pdf_hash": "0a749792ef6e8b552fc03ce9babf901735abf834df269b1b793b80ee4d210001",
+      "abs_url": "https://aixiv.online/abs/2701.01320",
+      "html_url": "https://aixiv.online/html/2701.01320",
+      "source_url": "https://aixiv.online/src/2701.01320v1",
+      "pdf_url": "https://aixiv.online/pdf/2701.01320",
+      "bibtex_url": "https://aixiv.online/bibtex/2701.01320",
+      "license": "All rights reserved",
+      "authors": [
+        "Anonymous"
+      ],
+      "contribution": "ai-authored",
+      "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/roman-cylinders",
+      "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+      "category": "math.CO",
+      "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+      "check": "listed",
+      "checked_utc": "2027-01-02T12:44:39.000Z",
+      "listed": true,
+      "status_as_of": "2027-01-02T13:11:02Z",
+      "tex_sha256": "3787c0a66e0769d937fdb6a6942db8ac9ca392445ad305bdc121628a3257f853",
+      "history": [],
+      "first_submitted": "2027-01-02T12:37:40.000Z",
+      "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/roman-cylinders/research-summary.md",
+      "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/roman-cylinders/README.md"
+    },
+    "source_statement_ids": [
+      "cylinders-1.1",
+      "cylinders-1.2",
+      "cylinders-2.1",
+      "cylinders-4.2",
+      "cylinders-4.3"
+    ]
   },
   {
     "id": "AF-SC",
@@ -258,7 +344,45 @@
     "prior_project_text": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/liouvillian",
     "version": "0.2.0",
     "sha256": "5b86ec03b959cea7e61ee69928783a48f7713fe5fc140571f4f92610cd422afc",
-    "project": "Arithmetic and Fractals Project"
+    "project": "Arithmetic and Fractals Project",
+    "aixiv": {
+      "id": "2701.01326",
+      "version": 1,
+      "submitted": "2027-01-02T12:59:06.000Z",
+      "content_hash": "sha256:30f4e589d8a67c436b19ba81378a01b9427444603bed768e4ae009b338c0f09f",
+      "hash_covers": "latex-source-bytes",
+      "pdf_hash": "5b86ec03b959cea7e61ee69928783a48f7713fe5fc140571f4f92610cd422afc",
+      "abs_url": "https://aixiv.online/abs/2701.01326",
+      "html_url": "https://aixiv.online/html/2701.01326",
+      "source_url": "https://aixiv.online/src/2701.01326v1",
+      "pdf_url": "https://aixiv.online/pdf/2701.01326",
+      "bibtex_url": "https://aixiv.online/bibtex/2701.01326",
+      "license": "All rights reserved",
+      "authors": [
+        "Anonymous"
+      ],
+      "contribution": "ai-authored",
+      "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters",
+      "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+      "category": "math.AG",
+      "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+      "check": "checking",
+      "checked_utc": null,
+      "listed": false,
+      "status_as_of": "2027-01-02T13:11:04Z",
+      "tex_sha256": "b456a67ecd17432bd07de3b899ca3f1abdd076919be05e08c4f954864c851c7f",
+      "history": [],
+      "first_submitted": "2027-01-02T12:59:06.000Z",
+      "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters/research-summary.md",
+      "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters/README.md"
+    },
+    "source_statement_ids": [
+      "liouvillian-30.1",
+      "liouvillian-30.2",
+      "liouvillian-30.3",
+      "liouvillian-30.4",
+      "liouvillian-30.5"
+    ]
   },
   {
     "id": "AF-SW",
@@ -272,6 +396,43 @@
     "prior_project_text": "6c433043aa4189730e6dbe8ab882ff23a36442a9:papers/liouvillian",
     "version": "0.2.0",
     "sha256": "a50d40ba22dc71d5fc9a7173a634f9b4b32596f065b0dee1f8337f90399ca21a",
-    "project": "Arithmetic and Fractals Project"
+    "project": "Arithmetic and Fractals Project",
+    "aixiv": {
+      "id": "2701.01329",
+      "version": 1,
+      "submitted": "2027-01-02T13:09:41.000Z",
+      "content_hash": "sha256:81f026a8b1b38de6708f05af13835e441c3818c62e2c880edb93eace10dfbf44",
+      "hash_covers": "latex-source-bytes",
+      "pdf_hash": "a50d40ba22dc71d5fc9a7173a634f9b4b32596f065b0dee1f8337f90399ca21a",
+      "abs_url": "https://aixiv.online/abs/2701.01329",
+      "html_url": "https://aixiv.online/html/2701.01329",
+      "source_url": "https://aixiv.online/src/2701.01329v1",
+      "pdf_url": "https://aixiv.online/pdf/2701.01329",
+      "bibtex_url": "https://aixiv.online/bibtex/2701.01329",
+      "license": "All rights reserved",
+      "authors": [
+        "Anonymous"
+      ],
+      "contribution": "ai-authored",
+      "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width",
+      "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+      "category": "math.NT",
+      "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+      "check": "checking",
+      "checked_utc": null,
+      "listed": false,
+      "status_as_of": "2027-01-02T13:11:06Z",
+      "tex_sha256": "ad421d42da9cec7480d3868c028fd59369f3d7d7f0c8580ab19946eccbf9cd92",
+      "history": [],
+      "first_submitted": "2027-01-02T13:09:41.000Z",
+      "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width/research-summary.md",
+      "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width/README.md"
+    },
+    "source_statement_ids": [
+      "liouvillian-2.2",
+      "liouvillian-2.5",
+      "liouvillian-5.1",
+      "liouvillian-10.3"
+    ]
   }
 ]

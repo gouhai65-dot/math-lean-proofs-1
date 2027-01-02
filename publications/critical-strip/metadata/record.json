@@ -76,8 +76,9 @@
     "category": "math.CV",
     "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
     "check": "listed",
+    "checked_utc": "2027-01-02T12:11:11.000Z",
     "listed": true,
-    "status_as_of": "2027-01-02T12:15:48Z",
+    "status_as_of": "2027-01-02T13:10:42Z",
     "tex_sha256": "32baaeb2dd842471629ad9aa393ca1d9112cac08c49435b610a2f3c2ddf59cb5",
     "history": [
       {

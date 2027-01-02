@@ -1,20 +1,26 @@
 cff-version: 1.2.0
 type: software
-title: "Sharp boundary terms for Roman domination on cylindrical grids — reproducibility materials"
-message: "Cite the manuscript version used. Use the preferred citation below."
+title: Sharp boundary terms for Roman domination on cylindrical grids — reproducibility materials
+message: Cite the manuscript version used. Use the preferred citation below.
 authors:
-  - name: "Anonymous"
-version: "0.2.0"
+- name: Anonymous
+version: 0.2.0
 keywords:
-  - "Roman domination"
-  - "cylindrical grids"
-  - "Cartesian products"
-  - "sharp bound"
+- Roman domination
+- cylindrical grids
+- Cartesian products
+- sharp bound
 preferred-citation:
   type: unpublished
   status: preprint
-  title: "Sharp boundary terms for Roman domination on cylindrical grids"
-  version: "0.2.0"
-  year: 2027
+  title: Sharp boundary terms for Roman domination on cylindrical grids
   authors:
-    - name: "Anonymous"
+  - name: Anonymous
+  version: v1
+  year: 2027
+  url: https://aixiv.online/abs/2701.01320
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01320
+    description: aiXiv preprint identifier
+url: https://aixiv.online/abs/2701.01320

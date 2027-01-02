@@ -14,7 +14,7 @@ For two rational orders, pairs of positive Bessel zeros with a fixed positive re
 
 [English PDF](https://aixiv.online/pdf/2701.01297) · [HTML](https://aixiv.online/html/2701.01297) · [LaTeX](https://aixiv.online/src/2701.01297v2) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
 
-Platform check **listed**. Included in the public listings as of 2027-01-02T12:05:30Z.
+The platform reported **listed** on 2027-01-02T13:10:40Z. Check timestamp 2027-01-02T12:01:54.000Z.
 
 SHA-256 of the English source archive
 
@@ -35,6 +35,10 @@ Version 1 included both .inc files in the downloadable archive, but the automate
 The English PDF and modular source here follow aiXiv v2. The Chinese translation and the pinned verification directory document the original manuscript.
 
 ## Provenance
+
+[Earlier project preprint, v0.14.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.14.0/papers/bessel/en.pdf)
+
+In the four-point determinant of Theorem 3.3 the exponents on the ordered positive arguments are a permutation of −4, −2, 0 and 2. Pairing the exponents in increasing order with the arguments bounds every product. This puts the column g in row 1, f in row 2 and w in row 4. The bound uses the sum of the 24 absolute values.
 
 [Original project text](../../papers/bessel) · §§1, 6–7.
 

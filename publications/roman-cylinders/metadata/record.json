@@ -40,12 +40,51 @@
   "primary_category": "math.CO",
   "license": "All rights reserved",
   "versions": {
-    "manuscript": "0.2.0"
+    "manuscript": "0.2.0",
+    "aixiv": 1
   },
   "paper_id": "AF-RC",
   "english_pdf_sha256": "0a749792ef6e8b552fc03ce9babf901735abf834df269b1b793b80ee4d210001",
   "summary_sha256": "279b438718575c0092c9bd6bcfb67640e3b33da548ea4e612b81b0c08544a51a",
   "project": "Arithmetic and Fractals Project",
   "chinese_pdf_sha256": "fea482768469086e62f2230651e70c76e28e9c76926d5a9f54a2e6cf04a38651",
-  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+  "repository_reference_format": "Local repository references use the Git revision:path syntax.",
+  "aixiv": {
+    "id": "2701.01320",
+    "version": 1,
+    "submitted": "2027-01-02T12:37:40.000Z",
+    "content_hash": "sha256:c32206aadd3ac9806a2e7e770c44826be411e78b5fab80f6bdaf1ecd54b75a3b",
+    "hash_covers": "latex-source-bytes",
+    "pdf_hash": "0a749792ef6e8b552fc03ce9babf901735abf834df269b1b793b80ee4d210001",
+    "abs_url": "https://aixiv.online/abs/2701.01320",
+    "html_url": "https://aixiv.online/html/2701.01320",
+    "source_url": "https://aixiv.online/src/2701.01320v1",
+    "pdf_url": "https://aixiv.online/pdf/2701.01320",
+    "bibtex_url": "https://aixiv.online/bibtex/2701.01320",
+    "license": "All rights reserved",
+    "authors": [
+      "Anonymous"
+    ],
+    "contribution": "ai-authored",
+    "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/roman-cylinders",
+    "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "category": "math.CO",
+    "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "check": "listed",
+    "checked_utc": "2027-01-02T12:44:39.000Z",
+    "listed": true,
+    "status_as_of": "2027-01-02T13:11:02Z",
+    "tex_sha256": "3787c0a66e0769d937fdb6a6942db8ac9ca392445ad305bdc121628a3257f853",
+    "history": [],
+    "first_submitted": "2027-01-02T12:37:40.000Z",
+    "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/roman-cylinders/research-summary.md",
+    "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/roman-cylinders/README.md"
+  },
+  "source_statement_ids": [
+    "cylinders-1.1",
+    "cylinders-1.2",
+    "cylinders-2.1",
+    "cylinders-4.2",
+    "cylinders-4.3"
+  ]
 }

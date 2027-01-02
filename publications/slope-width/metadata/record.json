@@ -49,12 +49,50 @@
   "primary_category": "math.NT",
   "license": "All rights reserved",
   "versions": {
-    "manuscript": "0.2.0"
+    "manuscript": "0.2.0",
+    "aixiv": 1
   },
   "paper_id": "AF-SW",
   "english_pdf_sha256": "a50d40ba22dc71d5fc9a7173a634f9b4b32596f065b0dee1f8337f90399ca21a",
   "summary_sha256": "c1c239f6c8d8461b3fdd651c571cb264669008dc0ff2cb48782006aedb18a9f9",
   "project": "Arithmetic and Fractals Project",
   "chinese_pdf_sha256": "eab73ad99bca957195f7ab58c52d9239159f7eb580bf27b30079180415021fe6",
-  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+  "repository_reference_format": "Local repository references use the Git revision:path syntax.",
+  "aixiv": {
+    "id": "2701.01329",
+    "version": 1,
+    "submitted": "2027-01-02T13:09:41.000Z",
+    "content_hash": "sha256:81f026a8b1b38de6708f05af13835e441c3818c62e2c880edb93eace10dfbf44",
+    "hash_covers": "latex-source-bytes",
+    "pdf_hash": "a50d40ba22dc71d5fc9a7173a634f9b4b32596f065b0dee1f8337f90399ca21a",
+    "abs_url": "https://aixiv.online/abs/2701.01329",
+    "html_url": "https://aixiv.online/html/2701.01329",
+    "source_url": "https://aixiv.online/src/2701.01329v1",
+    "pdf_url": "https://aixiv.online/pdf/2701.01329",
+    "bibtex_url": "https://aixiv.online/bibtex/2701.01329",
+    "license": "All rights reserved",
+    "authors": [
+      "Anonymous"
+    ],
+    "contribution": "ai-authored",
+    "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width",
+    "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "category": "math.NT",
+    "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "check": "checking",
+    "checked_utc": null,
+    "listed": false,
+    "status_as_of": "2027-01-02T13:11:06Z",
+    "tex_sha256": "ad421d42da9cec7480d3868c028fd59369f3d7d7f0c8580ab19946eccbf9cd92",
+    "history": [],
+    "first_submitted": "2027-01-02T13:09:41.000Z",
+    "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width/research-summary.md",
+    "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width/README.md"
+  },
+  "source_statement_ids": [
+    "liouvillian-2.2",
+    "liouvillian-2.5",
+    "liouvillian-5.1",
+    "liouvillian-10.3"
+  ]
 }

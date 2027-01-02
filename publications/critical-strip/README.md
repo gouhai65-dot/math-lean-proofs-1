@@ -14,7 +14,7 @@ Counting with multiplicity in a single critical strip has remainder of order R^(
 
 [English PDF](https://aixiv.online/pdf/2701.01305) · [HTML](https://aixiv.online/html/2701.01305) · [LaTeX](https://aixiv.online/src/2701.01305v2) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/critical-strip) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
 
-Platform check **listed**. Included in the public listings as of 2027-01-02T12:15:48Z.
+The platform reported **listed** on 2027-01-02T13:10:42Z. Check timestamp 2027-01-02T12:11:11.000Z.
 
 SHA-256 of the English source archive
 
@@ -36,6 +36,10 @@ The English PDF and modular source here follow aiXiv v2. The Chinese translation
 
 ## Provenance
 
+[Earlier project preprint, v0.15.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.15.0/papers/liouvillian/en.pdf)
+
+The optimal remainder in Theorem 1.1 is measured from the displayed leading term alone. When p = q the bound is O(1). The expansion in a fixed sector in Theorem 3.1 can retain additional lower powers. The product obstruction for positive q − p was already known.
+
 [Original project text](../../papers/liouvillian) · 2077–2211.
 
 ## Proof dependencies and coverage
@@ -50,7 +54,7 @@ From the src directory run the following command three times with XeLaTeX and a 
 
     xelatex -no-shell-escape -halt-on-error en.tex
 
-Additional verification commands below run from this paper directory unless specified otherwise. Python checks require Python 3.11 or newer.
+The new theorems have written proofs. No Lean or numerical certificate is claimed for them.
 
 ## Research contributions and verification
 

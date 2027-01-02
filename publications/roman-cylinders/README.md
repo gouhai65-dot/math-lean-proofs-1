@@ -8,7 +8,29 @@ Two triples attain the integer lower bound for [k]-Roman domination on cylindric
 
 [English PDF](en.pdf) · [中文 PDF](zh.pdf) · [Research summary](research-summary.md) · [English source](src/en.tex) · [Bibliography](references.bib)
 
+## aiXiv submission
+
+[aiXiv:2701.01320v1](https://aixiv.online/abs/2701.01320) · 2027-01-02T12:37:40.000Z · Anonymous · AI-authored · All rights reserved
+
+[English PDF](https://aixiv.online/pdf/2701.01320) · [HTML](https://aixiv.online/html/2701.01320) · [LaTeX](https://aixiv.online/src/2701.01320v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/roman-cylinders) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
+
+The platform reported **listed** on 2027-01-02T13:11:02Z. Check timestamp 2027-01-02T12:44:39.000Z.
+
+SHA-256 of the English source archive
+
+    c32206aadd3ac9806a2e7e770c44826be411e78b5fab80f6bdaf1ecd54b75a3b
+
+SHA-256 of the deposited PDF
+
+    0a749792ef6e8b552fc03ce9babf901735abf834df269b1b793b80ee4d210001
+
+The [source archive](https://aixiv.online/src/2701.01320v1) contains a standalone en.tex and references.bib. To reproduce the standalone text from the modular files, replace the two input lines in src/en.tex with the full contents of src/layout.inc and src/article.inc. Use UTF-8 and LF line endings. The output hash is recorded in metadata/record.json.
+
 ## Provenance
+
+[Earlier project preprint, v0.10.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.10.0/papers/cylinders/en.pdf)
+
+For each length the optimal correction is uniform over strengths. The optimum at a prescribed strength remains open in general. In the equality argument the chosen end has weight at least two, and its zero slack gives 3w₁ ≤ M ≤ 8, forcing w₁ = 2. The original declarations are in [Cylinders.lean](lean/ExactResults/Cylinders.lean). The subsequent [fixed-length proof](lean/FixedLength.lean) covers the lower bound in Proposition 4.1 under the root hypothesis.
 
 [Original project text](../../papers/cylinders) · §§1–4.
 

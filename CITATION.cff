@@ -77,10 +77,58 @@ references:
   title: Dyadic cells hit by moving semicircles with a prescribed error budget
   authors:
   - name: Anonymous
-  version: v1
+  version: v2
   year: 2027
   url: https://aixiv.online/abs/2701.01315
   identifiers:
   - type: other
     value: aiXiv:2701.01315
+    description: aiXiv preprint identifier
+- type: unpublished
+  status: preprint
+  title: Divisor constraints on rational exponential inversions
+  authors:
+  - name: Anonymous
+  version: v1
+  year: 2027
+  url: https://aixiv.online/abs/2701.01317
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01317
+    description: aiXiv preprint identifier
+- type: unpublished
+  status: preprint
+  title: Sharp boundary terms for Roman domination on cylindrical grids
+  authors:
+  - name: Anonymous
+  version: v1
+  year: 2027
+  url: https://aixiv.online/abs/2701.01320
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01320
+    description: aiXiv preprint identifier
+- type: unpublished
+  status: preprint
+  title: Short characters on subvarieties of algebraic tori
+  authors:
+  - name: Anonymous
+  version: v1
+  year: 2027
+  url: https://aixiv.online/abs/2701.01326
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01326
+    description: aiXiv preprint identifier
+- type: unpublished
+  status: preprint
+  title: The minimum width of exponential systems for zeros with algebraic frequencies
+  authors:
+  - name: Anonymous
+  version: v1
+  year: 2027
+  url: https://aixiv.online/abs/2701.01329
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01329
     description: aiXiv preprint identifier

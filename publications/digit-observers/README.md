@@ -14,7 +14,7 @@ For each prescribed finite p greater than one, sufficiently large odd bases give
 
 [English PDF](https://aixiv.online/pdf/2701.01309) · [HTML](https://aixiv.online/html/2701.01309) · [LaTeX](https://aixiv.online/src/2701.01309v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/digit-observers) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
 
-Platform check **listed**. Included in the public listings as of 2027-01-02T11:54:44Z.
+The platform reported **listed** on 2027-01-02T13:10:43Z. Check timestamp 2027-01-02T11:48:38.000Z.
 
 SHA-256 of the English source archive
 
@@ -27,6 +27,10 @@ SHA-256 of the deposited PDF
 The [source archive](https://aixiv.online/src/2701.01309v1) contains a standalone en.tex and references.bib. To reproduce the standalone text from the modular files, replace the two input lines in src/en.tex with the full contents of src/layout.inc and src/article.inc. Use UTF-8 and LF line endings. The output hash is recorded in metadata/record.json.
 
 ## Provenance
+
+[Earlier project preprint, v0.1.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.1.0/papers/projections/en.pdf)
+
+The two digit alphabets in Proposition 4.1 differ from those of Theorem 1.1. For the proposition, p = 2 gives the condition b ≥ 4, so the least admissible odd base is 5. In that case the dimension is log(6)/log(5) and the external centre is (−1, 0).
 
 [Original project text](../../papers/projections) · §6.
 
@@ -42,7 +46,7 @@ From the src directory run the following command three times with XeLaTeX and a 
 
     xelatex -no-shell-escape -halt-on-error en.tex
 
-Additional verification commands below run from this paper directory unless specified otherwise. Python checks require Python 3.11 or newer.
+The Lean checks below cover the statements identified in the proof coverage section.
 
 In lean/ run lake build after obtaining the pinned dependencies. This directory includes the transitive local imports of Angular, Endpoint, DigitPlane, CantorFourier, LinearMass, Observers, NullObservers.
 

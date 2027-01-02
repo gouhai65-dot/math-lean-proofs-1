@@ -49,12 +49,51 @@
   "primary_category": "math.AG",
   "license": "All rights reserved",
   "versions": {
-    "manuscript": "0.2.0"
+    "manuscript": "0.2.0",
+    "aixiv": 1
   },
   "paper_id": "AF-SC",
   "english_pdf_sha256": "5b86ec03b959cea7e61ee69928783a48f7713fe5fc140571f4f92610cd422afc",
   "summary_sha256": "e04a8e222685c4cfb0573c8b505e0d3cf0e9394d32ff4a75f1b5fa836be01b94",
   "project": "Arithmetic and Fractals Project",
   "chinese_pdf_sha256": "0e754953c9e96d2dd155f21f2375e4e3ceb6213e3334fd7ab1d1238a72725201",
-  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+  "repository_reference_format": "Local repository references use the Git revision:path syntax.",
+  "aixiv": {
+    "id": "2701.01326",
+    "version": 1,
+    "submitted": "2027-01-02T12:59:06.000Z",
+    "content_hash": "sha256:30f4e589d8a67c436b19ba81378a01b9427444603bed768e4ae009b338c0f09f",
+    "hash_covers": "latex-source-bytes",
+    "pdf_hash": "5b86ec03b959cea7e61ee69928783a48f7713fe5fc140571f4f92610cd422afc",
+    "abs_url": "https://aixiv.online/abs/2701.01326",
+    "html_url": "https://aixiv.online/html/2701.01326",
+    "source_url": "https://aixiv.online/src/2701.01326v1",
+    "pdf_url": "https://aixiv.online/pdf/2701.01326",
+    "bibtex_url": "https://aixiv.online/bibtex/2701.01326",
+    "license": "All rights reserved",
+    "authors": [
+      "Anonymous"
+    ],
+    "contribution": "ai-authored",
+    "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters",
+    "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "category": "math.AG",
+    "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "check": "checking",
+    "checked_utc": null,
+    "listed": false,
+    "status_as_of": "2027-01-02T13:11:04Z",
+    "tex_sha256": "b456a67ecd17432bd07de3b899ca3f1abdd076919be05e08c4f954864c851c7f",
+    "history": [],
+    "first_submitted": "2027-01-02T12:59:06.000Z",
+    "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters/research-summary.md",
+    "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters/README.md"
+  },
+  "source_statement_ids": [
+    "liouvillian-30.1",
+    "liouvillian-30.2",
+    "liouvillian-30.3",
+    "liouvillian-30.4",
+    "liouvillian-30.5"
+  ]
 }

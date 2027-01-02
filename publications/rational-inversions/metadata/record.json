@@ -40,12 +40,48 @@
   "primary_category": "math.NT",
   "license": "All rights reserved",
   "versions": {
-    "manuscript": "0.2.0"
+    "manuscript": "0.2.0",
+    "aixiv": 1
   },
   "paper_id": "AF-RI",
   "english_pdf_sha256": "1e52925b873ec426c33ad5a31e2d16b5662186b558d94b9eb8a86af335b888d0",
   "summary_sha256": "46db86659c28e7a62d35a86d6c68adcf78b772b5dd27b764e1da0c723fae7215",
   "project": "Arithmetic and Fractals Project",
   "chinese_pdf_sha256": "8ccd568e42905a51bb6caf49944e86e3878a8e6f048e03d19e9abf549c98d086",
-  "repository_reference_format": "Local repository references use the Git revision:path syntax."
+  "repository_reference_format": "Local repository references use the Git revision:path syntax.",
+  "aixiv": {
+    "id": "2701.01317",
+    "version": 1,
+    "submitted": "2027-01-02T12:26:35.000Z",
+    "content_hash": "sha256:52d740b833dd94a2fa20319e36099ee3a55e80e4c135a9ad996004ac9eff37bb",
+    "hash_covers": "latex-source-bytes",
+    "pdf_hash": "1e52925b873ec426c33ad5a31e2d16b5662186b558d94b9eb8a86af335b888d0",
+    "abs_url": "https://aixiv.online/abs/2701.01317",
+    "html_url": "https://aixiv.online/html/2701.01317",
+    "source_url": "https://aixiv.online/src/2701.01317v1",
+    "pdf_url": "https://aixiv.online/pdf/2701.01317",
+    "bibtex_url": "https://aixiv.online/bibtex/2701.01317",
+    "license": "All rights reserved",
+    "authors": [
+      "Anonymous"
+    ],
+    "contribution": "ai-authored",
+    "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/rational-inversions",
+    "pin": "14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "category": "math.NT",
+    "commit_url": "https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224",
+    "check": "listed",
+    "checked_utc": "2027-01-02T12:37:59.000Z",
+    "listed": true,
+    "status_as_of": "2027-01-02T13:10:46Z",
+    "tex_sha256": "08cf60a43a79440811cd1a64c0fe8fd984e8c49fc5c1e8aecbe60904c80adbd5",
+    "history": [],
+    "first_submitted": "2027-01-02T12:26:35.000Z",
+    "research_summary": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/rational-inversions/research-summary.md",
+    "reproduction": "https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/rational-inversions/README.md"
+  },
+  "source_statement_ids": [
+    "liouvillian-41.4",
+    "liouvillian-41.5"
+  ]
 }

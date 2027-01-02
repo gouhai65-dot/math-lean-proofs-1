@@ -11,7 +11,11 @@
 - [aiXiv:2701.01297v2](https://aixiv.online/abs/2701.01297) · Fixed ratios of positive Bessel zeros · [PDF](https://aixiv.online/pdf/2701.01297) · [复现说明](publications/bessel-phases/README.md)
 - [aiXiv:2701.01305v2](https://aixiv.online/abs/2701.01305) · A sharp remainder for zeros of exponential polynomials in a single critical strip · [PDF](https://aixiv.online/pdf/2701.01305) · [复现说明](publications/critical-strip/README.md)
 - [aiXiv:2701.01309v1](https://aixiv.online/abs/2701.01309) · Unbounded angular densities of planar digit measures · [PDF](https://aixiv.online/pdf/2701.01309) · [复现说明](publications/digit-observers/README.md)
-- [aiXiv:2701.01315v1](https://aixiv.online/abs/2701.01315) · Dyadic cells hit by moving semicircles with a prescribed error budget · [PDF](https://aixiv.online/pdf/2701.01315) · [复现说明](publications/moving-arcs/README.md)
+- [aiXiv:2701.01315v2](https://aixiv.online/abs/2701.01315) · Dyadic cells hit by moving semicircles with a prescribed error budget · [PDF](https://aixiv.online/pdf/2701.01315) · [复现说明](publications/moving-arcs/README.md)
+- [aiXiv:2701.01317v1](https://aixiv.online/abs/2701.01317) · Divisor constraints on rational exponential inversions · [PDF](https://aixiv.online/pdf/2701.01317) · [复现说明](publications/rational-inversions/README.md)
+- [aiXiv:2701.01320v1](https://aixiv.online/abs/2701.01320) · Sharp boundary terms for Roman domination on cylindrical grids · [PDF](https://aixiv.online/pdf/2701.01320) · [复现说明](publications/roman-cylinders/README.md)
+- [aiXiv:2701.01326v1](https://aixiv.online/abs/2701.01326) · Short characters on subvarieties of algebraic tori · [PDF](https://aixiv.online/pdf/2701.01326) · [复现说明](publications/short-characters/README.md)
+- [aiXiv:2701.01329v1](https://aixiv.online/abs/2701.01329) · The minimum width of exponential systems for zeros with algebraic frequencies · [PDF](https://aixiv.online/pdf/2701.01329) · [复现说明](publications/slope-width/README.md)
 
 本项目收录指数方程组与 Liouvillian 闭包、Riccati 方程与贝塞尔零点、回文数狄利克雷级数、椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
 

@@ -41,7 +41,7 @@ Replace only the first upper bound by $|I_0|<1/2+2^{1-L}$. The maximum is then $
 For instance, $A(4,1)=16$, whereas deleting one test in advance gives at most twelve hits. We justify this distinction in Section~\ref{counts}. The optimizing arcs may depend on the budget.
 
 \subsection{Related questions}
-Brown \cite[p.~6, Definition~2.5 and Theorem~2.7]{Brown} bounds the complexity of invariant sets in a fixed flower using half-open intervals. Her example for $[0,1/2]$ already gives the lower bound $2L$ for closed cells. Indeed $0$ and the points $2^{-s}$ for $1\le s\le L$ pass every test. The adjacent cells at grid vertices $0,1,2,4,\ldots,2^{L-1}$ have $2L$ distinct indices.
+Brown \cite[pp.~7--8, Definition~2.5 and Theorem~2.7]{Brown} counts complexity in a fixed flower with half-open $d$-adic intervals. The petals are closed. Her example for $[0,1/2]$ already gives the lower bound $2L$ for closed cells. Indeed $0$ and the points $2^{-s}$ for $1\le s\le L$ pass every test. The adjacent cells at grid vertices $0,1,2,4,\ldots,2^{L-1}$ have $2L$ distinct indices.
 
 The dynamical balls of Rousseau, Varandas and Zhao \cite[Definitions~2.1--2.2]{RVZ} permit a sublinear number of errors relative to a reference orbit. Here the arc centers vary freely and the budget is arbitrary. Counting objects by errors also occurs in the covering games of Cooper and Ellis \cite[Section~2.1]{CE}. For semicircles the geometry imposes a specific constraint on how many branches can preserve the cost twice at a given step. This note gives a self-contained treatment of that optimization and its first width threshold from the project preprint \cite[Theorems~1.1--1.3]{AF}.
 
@@ -63,7 +63,7 @@ Among these $M+2$ consecutive indices at most two residue classes modulo $M$ occ
 At each step choose any occupied cost $a_j$ in \eqref{update}. Semicircles can realize exactly $u^{(j)}_k$ pairs of cost $k$ at every level. The cells of a pair meet at an even integer where both minima are attained.
 \end{lem}
 \begin{prf}
-Pair $[c-1,c]$ with $[c,c+1]$ for even $c$, using periodic indices. Start with $[0,1]$ modulo two. Choose a common endpoint $c$ of cost $a_j$ and prepend $[c,c+M]$ modulo $2M$. The endpoints $c,c+M$ preserve the cost on all four adjacent cells. For every other pair, one lifted center lies inside and one outside, both at distance at least two from the boundary. Thus one entire pair passes and the other fails. All minima are still attained at the indicated centers. This gives \eqref{update}. Every occupied cost persists and the largest increases by at most one, so all costs from zero to the largest are available.
+Pair $[c-1,c]$ with $[c,c+1]$ for even $c$, using periodic indices. Start with $[0,1]$ modulo two. Choose a common endpoint $c$ of cost $a_j$ and prepend $[c,c+M]$ modulo $2M$. The endpoints $c,c+M$ preserve the cost on all four adjacent cells. Other centers $c'$ are even and distinct from $c,c+M$ modulo $2M$, hence at least two units from either endpoint. One lift of $[c'-1,c'+1]$ lies wholly inside, the other wholly outside. All minima are still attained at the indicated centers. This gives \eqref{update}. Every occupied cost persists and the largest increases by at most one, so all costs from zero to the largest are available.
 \end{prf}
 
 \section{Why the choice is optimal}
@@ -172,7 +172,7 @@ The mixed-base problem and the asymptotic threshold for hitting every cell are t
 \begin{sources}
 \bibitem{AF} Arithmetic and Fractals.
 How many cells can moving semicircles hit?
-Project preprint, version 0.4.0, 27 December 2026.
+\href{https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.4.0/papers/arcs/en.pdf}{Project preprint, version 0.4.0}, 27 December 2026.
 \bibitem{Brown} Margaret Brown.
 Expanding maps on flowers, interval exchange transformations, and ergodic optimization.
 Preprint (2026). \RefArxiv{2605.06962v1}.

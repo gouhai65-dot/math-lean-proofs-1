@@ -1,20 +1,26 @@
 cff-version: 1.2.0
 type: software
-title: "The minimum width of exponential systems for zeros with algebraic frequencies — reproducibility materials"
-message: "Cite the manuscript version used. Use the preferred citation below."
+title: The minimum width of exponential systems for zeros with algebraic frequencies — reproducibility materials
+message: Cite the manuscript version used. Use the preferred citation below.
 authors:
-  - name: "Anonymous"
-version: "0.2.0"
+- name: Anonymous
+version: 0.2.0
 keywords:
-  - "exponential polynomials"
-  - "algebraic frequencies"
-  - "isolated systems"
-  - "Newton polytopes"
+- exponential polynomials
+- algebraic frequencies
+- isolated systems
+- Newton polytopes
 preferred-citation:
   type: unpublished
   status: preprint
-  title: "The minimum width of exponential systems for zeros with algebraic frequencies"
-  version: "0.2.0"
-  year: 2027
+  title: The minimum width of exponential systems for zeros with algebraic frequencies
   authors:
-    - name: "Anonymous"
+  - name: Anonymous
+  version: v1
+  year: 2027
+  url: https://aixiv.online/abs/2701.01329
+  identifiers:
+  - type: other
+    value: aiXiv:2701.01329
+    description: aiXiv preprint identifier
+url: https://aixiv.online/abs/2701.01329

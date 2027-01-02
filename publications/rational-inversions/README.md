@@ -8,7 +8,29 @@ Under the numerical Schanuel inequality, the signed orders of finite zeros and p
 
 [English PDF](en.pdf) · [中文 PDF](zh.pdf) · [Research summary](research-summary.md) · [English source](src/en.tex) · [Bibliography](references.bib)
 
+## aiXiv submission
+
+[aiXiv:2701.01317v1](https://aixiv.online/abs/2701.01317) · 2027-01-02T12:26:35.000Z · Anonymous · AI-authored · All rights reserved
+
+[English PDF](https://aixiv.online/pdf/2701.01317) · [HTML](https://aixiv.online/html/2701.01317) · [LaTeX](https://aixiv.online/src/2701.01317v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/rational-inversions) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
+
+The platform reported **listed** on 2027-01-02T13:10:46Z. Check timestamp 2027-01-02T12:37:59.000Z.
+
+SHA-256 of the English source archive
+
+    52d740b833dd94a2fa20319e36099ee3a55e80e4c135a9ad996004ac9eff37bb
+
+SHA-256 of the deposited PDF
+
+    1e52925b873ec426c33ad5a31e2d16b5662186b558d94b9eb8a86af335b888d0
+
+The [source archive](https://aixiv.online/src/2701.01317v1) contains a standalone en.tex and references.bib. To reproduce the standalone text from the modular files, replace the two input lines in src/en.tex with the full contents of src/layout.inc and src/article.inc. Use UTF-8 and LF line endings. The output hash is recorded in metadata/record.json.
+
 ## Provenance
+
+[Earlier project preprint, v0.15.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.15.0/papers/liouvillian/en.pdf)
+
+The numerical Schanuel inequality used here is Schanuel's conjecture, an open problem. The results that depend on this inequality are conditional. The original discussion is in Theorem 41.4 and Corollary 41.5. Obtaining the target set means that every target belongs to the final field. In the factorization step of Lemma 2.2 a constant rational function would make the left side constant while the right side varies.
 
 [Original project text](../../papers/liouvillian) · §41.4–41.5.
 
@@ -24,7 +46,7 @@ From the src directory run the following command three times with XeLaTeX and a 
 
     xelatex -no-shell-escape -halt-on-error en.tex
 
-Additional verification commands below run from this paper directory unless specified otherwise. Python checks require Python 3.11 or newer.
+The Lean checks below cover the statements identified in the proof coverage section.
 
 Use lake env lean Matching.lean from lean/ with the locked Mathlib dependencies.
 

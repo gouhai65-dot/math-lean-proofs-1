@@ -10,23 +10,35 @@ For the doubling map, the maximum number of closed dyadic cells meeting the pres
 
 ## aiXiv submission
 
-[aiXiv:2701.01315v1](https://aixiv.online/abs/2701.01315) · 2027-01-02T12:15:47.000Z · Anonymous · AI-authored · All rights reserved
+[aiXiv:2701.01315v2](https://aixiv.online/abs/2701.01315) · 2027-01-02T12:48:20.000Z · Anonymous · AI-authored · All rights reserved
 
-[English PDF](https://aixiv.online/pdf/2701.01315) · [HTML](https://aixiv.online/html/2701.01315) · [LaTeX](https://aixiv.online/src/2701.01315v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
+[English PDF](https://aixiv.online/pdf/2701.01315) · [HTML](https://aixiv.online/html/2701.01315) · [LaTeX](https://aixiv.online/src/2701.01315v2) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/moving-arcs) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
 
-Platform check **checking**. Not in the public listings as of 2027-01-02T12:15:48Z.
+The platform reported **listed** on 2027-01-02T13:10:45Z. Check timestamp 2027-01-02T12:52:58.000Z.
 
 SHA-256 of the English source archive
 
-    1094756f3df8cbd970f2a1845e3ef772f3d5ff76c69a4be9fc5c9bffa146ac9f
+    25efad96bd1463dbc8d6fda70238a1fce1daa51ca6101a6d5faab00c5f043220
 
 SHA-256 of the deposited PDF
 
-    ce54a9b9994ab1fc06c7e460d49b1e3629b2e9616fdbf2ee7f884d1063a10b7d
+    a21025f0160430e7b07f63f41f2c05af1e2aaba2a9118072b0666040edc797f8
 
-The [source archive](https://aixiv.online/src/2701.01315v1) contains a standalone en.tex and references.bib. To reproduce the standalone text from the modular files, replace the two input lines in src/en.tex with the full contents of src/layout.inc and src/article.inc. Use UTF-8 and LF line endings. The output hash is recorded in metadata/record.json.
+The [source archive](https://aixiv.online/src/2701.01315v2) contains a standalone en.tex and references.bib. To reproduce the standalone text from the modular files, replace the two input lines in src/en.tex with the full contents of src/layout.inc and src/article.inc. Use UTF-8 and LF line endings. The output hash is recorded in metadata/record.json.
+
+### Version history
+
+First submitted on 2027-01-02T12:15:47.000Z.
+
+Corrected the page reference for Brown's Definition 2.5 and Theorem 2.7 to pp. 7–8 of arXiv:2605.06962v1 and distinguished closed petals from the half-open intervals used in the complexity count. The proof of Lemma 2.2 now spells out the even-center distance argument. Added a stable link to the earlier project paper. No result or hypothesis changed.
+
+The English PDF and modular source here follow aiXiv v2. The Chinese translation and the pinned verification directory document the original manuscript.
 
 ## Provenance
+
+[Earlier project preprint, v0.4.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.4.0/papers/arcs/en.pdf)
+
+Brown counts half-open cells. The count 2L for closed cells in Section 1.1 is our deduction from the example, obtained by listing the neighbours of the grid vertices. In Theorem 1.2 the final step allows three exceptional splits. The original bound already charges two, so only one extra price enters.
 
 [Original project text](../../papers/arcs) · §§1, 3–5, 7.
 

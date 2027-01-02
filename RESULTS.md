@@ -24,9 +24,33 @@ L1 for the expanded theorem. The endpoint obstruction and the ternary case have 
 
 ### Dyadic cells hit by moving semicircles with a prescribed error budget
 
-[aiXiv:2701.01315v1](https://aixiv.online/abs/2701.01315) · [Proofs, dependencies and reproduction](publications/moving-arcs/README.md) · [Research summary](publications/moving-arcs/research-summary.md)
+[aiXiv:2701.01315v2](https://aixiv.online/abs/2701.01315) · [Proofs, dependencies and reproduction](publications/moving-arcs/README.md) · [Research summary](publications/moving-arcs/research-summary.md)
 
 L3 for the exact maximum and its attainment in Theorem 1.1. The finite binomial formula, one-miss count and zero-budget width threshold have formal proofs. The general width threshold, operation count and fixed-budget asymptotic have written proofs.
+
+### Divisor constraints on rational exponential inversions
+
+[aiXiv:2701.01317v1](https://aixiv.online/abs/2701.01317) · [Proofs, dependencies and reproduction](publications/rational-inversions/README.md) · [Research summary](publications/rational-inversions/research-summary.md)
+
+L1. The field argument assumes the numerical Schanuel inequality. Matching.lean checks the injection given the transition hypotheses, the cardinal inequality and the integer sign obstruction.
+
+### Sharp boundary terms for Roman domination on cylindrical grids
+
+[aiXiv:2701.01320v1](https://aixiv.online/abs/2701.01320) · [Proofs, dependencies and reproduction](publications/roman-cylinders/README.md) · [Research summary](publications/roman-cylinders/research-summary.md)
+
+L3 for Theorems 1.1 and 1.2. FixedLength.lean proves the lower bound from legal labellings for a root of the quadratic in (-1,0). Sharpness at each fixed length and minimization over lengths have written proofs. The finite script is an independent check.
+
+### Short characters on subvarieties of algebraic tori
+
+[aiXiv:2701.01326v1](https://aixiv.online/abs/2701.01326) · [Proofs, dependencies and reproduction](publications/short-characters/README.md) · [Research summary](publications/short-characters/research-summary.md)
+
+L0. Written proofs over the complex numbers. No Schanuel hypothesis.
+
+### The minimum width of exponential systems for zeros with algebraic frequencies
+
+[aiXiv:2701.01329v1](https://aixiv.online/abs/2701.01329) · [Proofs, dependencies and reproduction](publications/slope-width/README.md) · [Research summary](publications/slope-width/research-summary.md)
+
+L0 for the new results. Conditional on the numerical Schanuel inequality. Earlier Lean proofs cover selected structural ingredients only.
 
 See the [statement inventory](research-audit/INVENTORY.md) and the [exponential-graph comparison and reference correction](research-audit/PRIORITY.md) for the evidence behind the release.
 
