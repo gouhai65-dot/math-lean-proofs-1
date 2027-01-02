@@ -5,15 +5,11 @@ import json, re, subprocess
 ROOT=Path(__file__).resolve().parents[2]
 OUT=ROOT/'research-audit'
 BASE='6c433043aa4189730e6dbe8ab882ff23a36442a9'
-TYPE=dict(thm='定理',lem='引理',cor='推论',prop='命题',rem='注',exmp='例')
+TYPE=dict(thm='theorems',lem='lemmas',cor='corollaries',prop='propositions',rem='remarks',exmp='examples')
 K='|'.join(TYPE)
 ENV=re.compile(r'\\begin\{('+K+r')\}(.*?)\\end\{\1\}',re.S)
 EVENT=re.compile(r'\\appendix\b|\\section\{|\\begin\{(?:'+K+r')\}')
-TOPIC=dict(arcs='移动圆弧与有限轨道',bessel='Riccati 方程与 Bessel 零点',cylinders='圆柱图罗马支配',
- directions='约数和与不规则取样',ellipses='椭圆周长关系',exponents='稀疏分母与指定指数',
- flint='Flint–Hills 值的独立性',liouvillian='指数代数、反演、零点与插值',palindromes='回文级数与数字耦合',
- projections='数字测度与投影',quadratic='移动二次靶',radial='Lambert 级数与逃逸集',
- sector='三相位极值',seven='七个周长与模导数',tents='三角权与符号检验')
+TOPIC='arcs bessel cylinders directions ellipses exponents flint liouvillian palindromes projections quadratic radial sector seven tents'.split()
 TEST=dict(directions=['ratio','signs'],ellipses=['ellipses','ellipse_calculators'])
 REVIEW={'liouvillian':'independence',**dict.fromkeys(['bessel','palindromes','ellipses','seven','cylinders'],'special')}
 
@@ -96,23 +92,21 @@ def run():
     old=read('../docs/liouvillian/RESULTS.json')
     oldentries={e['number']:e for e in old['entries']}
     oldgroups={g['id']:g for g in old['groups']}
-    grades=read('assessments.json') if (OUT/'assessments.json').exists() else {}
     topics={}
     inventory=[]
-    pages=['# 原稿逐项清单','', '编号固定绑定 [v0.15.0](../README.md)。每行链接到原文，连同该节定义、前提及引用公式阅读。JSON 另存双语原句、英文规格化文本、引用边、证明位置、来源提交及审查字段。','',
-           '证明定位只抓紧随或有标题回指的证明。分节证明及正文推导须查全文。E 表示单项证据仍不足。例、注及未编号线索另计。原稿分组只供定位。L0–L4 采用本次口径。','']
+    pages=['# Index of the released preprints','',
+           'See the [audit notes](BASELINE.md) for the counting convention. The [JSON index](INVENTORY.json) includes English statements, context, proof locations and the earliest commit with the exact source wording. Read each statement with the definitions and assumptions in its section.','']
     for src,vs in sorted(versions.items()):
         topic=src.split('/')[1]
         s=vs[-1][1]
         name=group(s,re.search(r'\\def\\PaperName\{',s).end()-1)[0]
         bib=src.replace('article.inc','references.bib')
         tests=['verification/test_'+x+'.py' for x in TEST.get(topic,[topic]) if 'verification/test_'+x+'.py' in files]
-        topics[topic]=dict(subject=TOPIC[topic],title=select(name),title_zh=select(name,True),
+        topics[topic]=dict(title=select(name),
             first_path_commit=vs[0][0],release=release_of(vs[0][0]),sources=[src,bib],
             bibliography=re.findall(r'^@\w+\{([^,]+),',git('show',BASE+':'+bib),re.M),
-            tests=tests,coverage='FORMALIZATION.md',review='referee-reports/'+REVIEW.get(topic,'analysis')+'.md')
-        pages.extend(['## '+TOPIC[topic]+' · '+topic,'',select(name,True),'',
-                      '|编号及原文|类型|主题或节名|证明定位|原创性 / 发表|','|---|---|---|---|---|'])
+            tests=tests,coverage='FORMALIZATION.md')
+        pages.extend(['## '+select(name),'','|Original text|Type|Section|Proof lines|','|---|---|---|---|'])
         index={m[1]:line(s,m.start()) for m in re.finditer(r'\\label\{([^}]+)\}',s)}
         proofs=list(re.finditer(r'\\begin\{prf\}(.*?)\\end\{prf\}',s,re.S))
         sec=n=0
@@ -126,7 +120,7 @@ def run():
             if e[0].startswith(r'\section'):
                 sec+=1
                 n=0
-                heading=select(group(s,e.end()-1)[0],True)
+                heading=select(group(s,e.end()-1)[0])
                 context=line(s,e.start())
                 continue
             n+=1
@@ -141,7 +135,7 @@ def run():
             if oid:
                 assert oid['kind']==kind and oid['lines']==[start,end], (num,oid,start,end)
                 label=oid['label']
-            header=oid.get('subject',heading)
+            header=heading
             groups=oid.get('groups',[])
             selected=[]
             for pf in proofs:
@@ -154,30 +148,25 @@ def run():
             h=next(h for h,t in vs if m[0] in t)
             proof_lines=[[line(s,p.start()),line(s,p.end())] for p in selected]
             evidence=m[0]+' '.join(p[0] for p in selected)
-            a=grades.get(aid,{})
             normalized=' '.join(re.sub(r'\\label\{[^}]*\}','',select(m[2])).split())
             row=dict(id=aid,topic=topic,kind=kind,number=num,subject=header,source=src,lines=[start,end],label=label,
                      first_exact_commit=h,first_path_commit=vs[0][0],first_release_containing_text=release_of(h),
-                     original=m[0],normalized_en_tex=normalized,section=heading,section_start=context,
-                     definitions_and_references={k:index.get(k) for k in refs(evidence)},theorem_dependencies=a.get('depends',[]),
-                     prior_keys=citations(evidence),prior_search=topics[topic]['review'],edition_groups=groups,
-                     section_inputs=sorted({oldgroups[k]['input'] for k in groups}),assumptions=a.get('assumptions','See statement, standing hypotheses and referenced definitions'),
+                     english_tex=select(m[2]),normalized_en_tex=normalized,section=heading,section_start=context,
+                     definitions_and_references={k:index.get(k) for k in refs(evidence)},
+                     prior_keys=citations(evidence),edition_groups=groups,
+                     section_inputs=sorted({oldgroups[k]['input'] for k in groups}),
                      proof_locations=proof_lines,proof_status='linked written proof' if proof_lines else 'in context or deferred, check text',
                      verification_scripts=tests,computations='topic checks only' if tests else 'no dedicated unit suite mapped',
                      formal_signatures_to_compare=sorted({t for k in groups for t in oldgroups[k]['lean']}),
-                     lean=a.get('lean','unmatched, see FORMALIZATION.md'),originality=a.get('originality','E'),
-                     publication_grade=a.get('value','E'),reason=a.get('reason','需逐项核对，专题意见不可自动移用于本条。'),
-                     destination=a.get('paper'),reviewed=bool(a))
+                     coverage_guide='FORMALIZATION.md')
             inventory.append(row)
-            pages.append(f"|[{aid}](../{src}#L{start}-L{end})|{TYPE[kind]}|"+header.replace('|','&#124;')+
-                         '|'+(', '.join(str(t[0]) for t in proof_lines) or '随文核')+f"|{row['originality']} / {row['publication_grade']}|")
+            locs=', '.join(str(u)+'-'+str(v) for u,v in proof_lines) or 'see text'
+            pages.append(f"|[{aid}](../{src}#L{start}-L{end})|{kind}|"+header.replace('|','&#124;')+'|'+locs+'|')
         pages.append('')
     assert set(topics)==set(TOPIC) and len({r['id'] for r in inventory})==len(inventory)
-    assert not set(grades)-{r['id'] for r in inventory}
     stats=dict(Counter(r['kind'] for r in inventory))
     stats['total']=len(inventory)
-    stats['assessed']=sum(r['reviewed'] for r in inventory)
-    pages[2:2]=[' · '.join(f'{TYPE[t]} {stats[t]}' for t in TYPE)+f"。共 {len(inventory)} 项，含 {stats['assessed']} 条有单项判词的记录。按排版环境统计，不直接用于计算原创贡献数。",'']
+    pages[2:2]=[', '.join(f'{stats[t]} {TYPE[t]} ({t})' for t in TYPE)+'.','']
     dump('INVENTORY.json',dict(base=BASE,summary=stats,topics=topics,entries=inventory))
     (OUT/'INVENTORY.md').write_text('\n'.join(pages).rstrip()+'\n',encoding='utf8',newline='\n')
     print(stats,len(files),len(declarations))
