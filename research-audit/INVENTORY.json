@@ -496,8 +496,17 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          231,
+          271
+        ],
+        [
+          272,
+          325
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_arcs.py"
       ],
@@ -845,8 +854,13 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          371,
+          377
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_arcs.py"
       ],
@@ -881,7 +895,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_arcs.py"
       ],
@@ -912,8 +926,13 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          575,
+          576
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_bessel.py"
       ],
@@ -1350,8 +1369,13 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          504,
+          576
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_bessel.py"
       ],
@@ -1382,8 +1406,13 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          588,
+          609
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_bessel.py"
       ],
@@ -1882,8 +1911,13 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          115,
+          116
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_ratio.py",
         "verification/test_signs.py"
@@ -3349,8 +3383,17 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          91,
+          302
+        ],
+        [
+          303,
+          313
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -3543,7 +3586,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -3575,7 +3618,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -3608,7 +3651,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -3638,7 +3681,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -3830,7 +3873,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -5608,7 +5651,7 @@
         "SC"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -6305,7 +6348,7 @@
         "SC"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -6345,7 +6388,7 @@
         "SC"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -7343,7 +7386,7 @@
         "M"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -7378,8 +7421,13 @@
       "section_inputs": [
         "U"
       ],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          2540,
+          2590
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -7414,8 +7462,17 @@
       "section_inputs": [
         "U"
       ],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          2526,
+          2535
+        ],
+        [
+          2592,
+          2595
+        ]
+      ],
+      "proof_status": "specialization of 19.1",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -7771,7 +7828,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -7890,8 +7947,13 @@
       "section_inputs": [
         "U"
       ],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          2916,
+          2982
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -8204,7 +8266,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -8239,8 +8301,13 @@
       "section_inputs": [
         "U"
       ],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          3254,
+          3392
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -8517,7 +8584,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -8603,7 +8670,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -8820,7 +8887,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -8905,7 +8972,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -9201,7 +9268,7 @@
         "M"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -9239,7 +9306,7 @@
         "M"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -9319,7 +9386,7 @@
         "M"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -9639,7 +9706,7 @@
         "SC"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -10083,7 +10150,7 @@
         "M"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -10211,8 +10278,13 @@
       "section_inputs": [
         "M"
       ],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          5067,
+          5108
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -10431,8 +10503,13 @@
       "section_inputs": [
         "M"
       ],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          5261,
+          5335
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -10604,8 +10681,13 @@
       "section_inputs": [
         "U"
       ],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          5485,
+          5528
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -10779,8 +10861,13 @@
       "section_inputs": [
         "U"
       ],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          5616,
+          6154
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -10816,7 +10903,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -11207,7 +11294,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -11637,7 +11724,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -11678,7 +11765,7 @@
         "U"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -11866,7 +11953,7 @@
         "M"
       ],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -12044,8 +12131,13 @@
       "section_inputs": [
         "SC"
       ],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          6940,
+          6973
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [
         "verification/test_liouvillian.py"
       ],
@@ -12470,7 +12562,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_palindromes.py"
       ],
@@ -12692,8 +12784,17 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          275,
+          322
+        ],
+        [
+          323,
+          382
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -12877,7 +12978,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -13287,7 +13388,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -13492,8 +13593,17 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          275,
+          336
+        ],
+        [
+          687,
+          689
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -13562,8 +13672,17 @@
       "prior_keys": [],
       "edition_groups": [],
       "section_inputs": [],
-      "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_locations": [
+        [
+          338,
+          476
+        ],
+        [
+          477,
+          764
+        ]
+      ],
+      "proof_status": "section or in-text argument",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -13595,7 +13714,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -14287,7 +14406,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [],
       "computations": "no dedicated unit suite mapped",
       "formal_signatures_to_compare": [],
@@ -14777,7 +14896,7 @@
       "edition_groups": [],
       "section_inputs": [],
       "proof_locations": [],
-      "proof_status": "in context or deferred, check text",
+      "proof_status": "example or remark",
       "verification_scripts": [
         "verification/test_tents.py"
       ],

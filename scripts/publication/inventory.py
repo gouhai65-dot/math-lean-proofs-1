@@ -16,6 +16,19 @@ REVIEW={'liouvillian':'independence',**dict.fromkeys(['bessel','palindromes','el
 def git(*args):
     return subprocess.check_output(['git',*args],cwd=ROOT).decode('utf8')
 
+# Manually located in the fixed edition. A span can include surrounding arguments.
+SECTIONS={
+    'arcs-1.2':[[231,271],[272,325]],'arcs-8.1':[[371,377]],
+    'bessel-1.1':[[575,576]],'bessel-7.1':[[504,576]],'bessel-8.1':[[588,609]],
+    'directions-1.4':[[115,116]],'exponents-1.1':[[91,302],[303,313]],
+    'liouvillian-19.1':[[2540,2590]],'liouvillian-19.2':[[2526,2535],[2592,2595]],
+    'liouvillian-21.1':[[2916,2982]],'liouvillian-23.1':[[3254,3392]],
+    'liouvillian-31.1':[[5067,5108]],'liouvillian-32.1':[[5261,5335]],
+    'liouvillian-33.3':[[5485,5528]],'liouvillian-34.1':[[5616,6154]],
+    'liouvillian-41.1':[[6940,6973]],'projections-1.2':[[275,322],[323,382]],
+    'radial-1.1':[[275,336],[687,689]],'radial-1.3':[[338,476],[477,764]]
+}
+
 def dump(name,data):
     (OUT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
 
@@ -95,7 +108,7 @@ def run():
     topics={}
     inventory=[]
     pages=['# Index of the released preprints','',
-           'See the [audit notes](BASELINE.md) for the counting convention. The [JSON index](INVENTORY.json) includes English statements, context, proof locations and the earliest commit with the exact source wording. Read each statement with the definitions and assumptions in its section.','']
+           'See the [audit notes](BASELINE.md) for the counting convention. The [JSON index](INVENTORY.json) includes English statements, context, proof locations and the earliest commit with the exact source wording. Nineteen references point to sections, specializations or in-text arguments. These locations identify where to look and do not certify the reasoning. Read each statement with the definitions and assumptions in its section.','']
     for src,vs in sorted(versions.items()):
         topic=src.split('/')[1]
         s=vs[-1][1]
@@ -146,7 +159,7 @@ def run():
                 if near or named:
                     selected.append(pf)
             h=next(h for h,t in vs if m[0] in t)
-            proof_lines=[[line(s,p.start()),line(s,p.end())] for p in selected]
+            proof_lines=[[line(s,p.start()),line(s,p.end())] for p in selected] or SECTIONS.get(aid,[])
             evidence=m[0]+' '.join(p[0] for p in selected)
             normalized=' '.join(re.sub(r'\\label\{[^}]*\}','',select(m[2])).split())
             row=dict(id=aid,topic=topic,kind=kind,number=num,subject=header,source=src,lines=[start,end],label=label,
@@ -155,7 +168,9 @@ def run():
                      definitions_and_references={k:index.get(k) for k in refs(evidence)},
                      prior_keys=citations(evidence),edition_groups=groups,
                      section_inputs=sorted({oldgroups[k]['input'] for k in groups}),
-                     proof_locations=proof_lines,proof_status='linked written proof' if proof_lines else 'in context or deferred, check text',
+                     proof_locations=proof_lines,proof_status=('specialization of 19.1' if aid=='liouvillian-19.2' else
+                              'section or in-text argument' if aid in SECTIONS else
+                              'linked written proof' if proof_lines else 'example or remark'),
                      verification_scripts=tests,computations='topic checks only' if tests else 'no dedicated unit suite mapped',
                      formal_signatures_to_compare=sorted({t for k in groups for t in oldgroups[k]['lean']}),
                      coverage_guide='FORMALIZATION.md')

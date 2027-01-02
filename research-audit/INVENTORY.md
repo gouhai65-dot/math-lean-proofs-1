@@ -2,14 +2,14 @@
 
 109 theorems (thm), 94 lemmas (lem), 54 corollaries (cor), 54 propositions (prop), 6 remarks (rem), 26 examples (exmp).
 
-See the [audit notes](BASELINE.md) for the counting convention. The [JSON index](INVENTORY.json) includes English statements, context, proof locations and the earliest commit with the exact source wording. Read each statement with the definitions and assumptions in its section.
+See the [audit notes](BASELINE.md) for the counting convention. The [JSON index](INVENTORY.json) includes English statements, context, proof locations and the earliest commit with the exact source wording. Nineteen references point to sections, specializations or in-text arguments. These locations identify where to look and do not certify the reasoning. Read each statement with the definitions and assumptions in its section.
 
 ## How many cells can moving semicircles hit?
 
 |Original text|Type|Section|Proof lines|
 |---|---|---|---|
 |[arcs-1.1](../papers/arcs/article.inc#L71-L79)|thm|The two meanings of one miss|210-229|
-|[arcs-1.2](../papers/arcs/article.inc#L84-L96)|thm|The two meanings of one miss|see text|
+|[arcs-1.2](../papers/arcs/article.inc#L84-L96)|thm|The two meanings of one miss|231-271, 272-325|
 |[arcs-1.3](../papers/arcs/article.inc#L98-L101)|thm|The two meanings of one miss|345-351|
 |[arcs-2.1](../papers/arcs/article.inc#L114-L127)|thm|Prescribed tests in mixed bases|129-140|
 |[arcs-3.1](../papers/arcs/article.inc#L149-L152)|lem|A tree of costs and a geometric construction|154-157|
@@ -18,14 +18,14 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 |[arcs-5.1](../papers/arcs/article.inc#L241-L249)|lem|One trajectory for every budget|250-256|
 |[arcs-6.1](../papers/arcs/article.inc#L306-L309)|lem|How far full coverage is from the trivial budget|310-321|
 |[arcs-7.1](../papers/arcs/article.inc#L330-L333)|lem|Widening by one cell|334-343|
-|[arcs-8.1](../papers/arcs/article.inc#L361-L369)|prop|Independent finite checks|see text|
+|[arcs-8.1](../papers/arcs/article.inc#L361-L369)|prop|Independent finite checks|371-377|
 |[arcs-8.2](../papers/arcs/article.inc#L396-L412)|exmp|Independent finite checks|see text|
 
 ## Special points of monomial Riccati equations and ratios of Bessel zeros
 
 |Original text|Type|Section|Proof lines|
 |---|---|---|---|
-|[bessel-1.1](../papers/bessel/article.inc#L30-L38)|thm|Two problems about one equation|see text|
+|[bessel-1.1](../papers/bessel/article.inc#L30-L38)|thm|Two problems about one equation|575-576|
 |[bessel-1.2](../papers/bessel/article.inc#L75-L78)|thm|Two problems about one equation|239-242|
 |[bessel-2.1](../papers/bessel/article.inc#L113-L116)|lem|Independence over a curve|117-132|
 |[bessel-2.2](../papers/bessel/article.inc#L142-L145)|prop|Independence over a curve|146-166|
@@ -36,8 +36,8 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 |[bessel-5.1](../papers/bessel/article.inc#L326-L334)|thm|A sharp power for affine relations|336-384|
 |[bessel-6.1](../papers/bessel/article.inc#L396-L399)|thm|A ratio that never occurs|452-475|
 |[bessel-6.2](../papers/bessel/article.inc#L477-L487)|cor|A ratio that never occurs|488-491|
-|[bessel-7.1](../papers/bessel/article.inc#L494-L503)|thm|Quadratic slopes and a three-point estimate|see text|
-|[bessel-8.1](../papers/bessel/article.inc#L582-L585)|prop|What happens at algebraic arguments|see text|
+|[bessel-7.1](../papers/bessel/article.inc#L494-L503)|thm|Quadratic slopes and a three-point estimate|504-576|
+|[bessel-8.1](../papers/bessel/article.inc#L582-L585)|prop|What happens at algebraic arguments|588-609|
 |[bessel-8.2](../papers/bessel/article.inc#L611-L622)|thm|What happens at algebraic arguments|623-634|
 |[bessel-9.1](../papers/bessel/article.inc#L656-L659)|thm|Special arguments and a conditional deduction|660-672|
 
@@ -59,7 +59,7 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 |[directions-1.1](../papers/directions/article.inc#L40-L46)|thm|Two growth exponents|296-327|
 |[directions-1.2](../papers/directions/article.inc#L60-L84)|thm|Two growth exponents|581-668|
 |[directions-1.3](../papers/directions/article.inc#L89-L99)|thm|Two growth exponents|1804-1824|
-|[directions-1.4](../papers/directions/article.inc#L101-L113)|cor|Two growth exponents|see text|
+|[directions-1.4](../papers/directions/article.inc#L101-L113)|cor|Two growth exponents|115-116|
 |[directions-1.5](../papers/directions/article.inc#L137-L149)|thm|Two growth exponents|675-689, 707-715, 719-740|
 |[directions-1.6](../papers/directions/article.inc#L160-L172)|thm|Two growth exponents|828-875|
 |[directions-1.7](../papers/directions/article.inc#L174-L182)|thm|Two growth exponents|879-997|
@@ -103,7 +103,7 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 
 |Original text|Type|Section|Proof lines|
 |---|---|---|---|
-|[exponents-1.1](../papers/exponents/article.inc#L60-L75)|thm|The approximation problem|see text|
+|[exponents-1.1](../papers/exponents/article.inc#L60-L75)|thm|The approximation problem|91-302, 303-313|
 |[exponents-2.1](../papers/exponents/article.inc#L132-L144)|lem|Preparing a full measure cover at each stage|146-166|
 |[exponents-3.1](../papers/exponents/article.inc#L196-L205)|lem|Excluding better approximations|207-248|
 |[exponents-5.1](../papers/exponents/article.inc#L318-L334)|cor|Dimension, variants and boundary examples|336-339|
@@ -204,8 +204,8 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 |[liouvillian-18.2](../papers/liouvillian/article.inc#L2423-L2439)|thm|Global counts and fine phases for nested equations|2440-2478|
 |[liouvillian-18.3](../papers/liouvillian/article.inc#L2481-L2489)|prop|Global counts and fine phases for nested equations|2490-2493|
 |[liouvillian-18.4](../papers/liouvillian/article.inc#L2495-L2519)|exmp|Global counts and fine phases for nested equations|see text|
-|[liouvillian-19.1](../papers/liouvillian/article.inc#L2526-L2535)|thm|A uniform bound by the dimension of the phase image|see text|
-|[liouvillian-19.2](../papers/liouvillian/article.inc#L2592-L2595)|cor|A uniform bound by the dimension of the phase image|see text|
+|[liouvillian-19.1](../papers/liouvillian/article.inc#L2526-L2535)|thm|A uniform bound by the dimension of the phase image|2540-2590|
+|[liouvillian-19.2](../papers/liouvillian/article.inc#L2592-L2595)|cor|A uniform bound by the dimension of the phase image|2526-2535, 2592-2595|
 |[liouvillian-19.3](../papers/liouvillian/article.inc#L2599-L2607)|thm|A uniform bound by the dimension of the phase image|2609-2641|
 |[liouvillian-19.4](../papers/liouvillian/article.inc#L2645-L2648)|thm|A uniform bound by the dimension of the phase image|2650-2673|
 |[liouvillian-20.1](../papers/liouvillian/article.inc#L2680-L2699)|thm|Few isolated points on a proper locus|2825-2831|
@@ -216,7 +216,7 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 |[liouvillian-20.6](../papers/liouvillian/article.inc#L2810-L2813)|rem|Few isolated points on a proper locus|see text|
 |[liouvillian-20.7](../papers/liouvillian/article.inc#L2835-L2838)|lem|Few isolated points on a proper locus|2839-2842|
 |[liouvillian-20.8](../papers/liouvillian/article.inc#L2844-L2847)|cor|Few isolated points on a proper locus|2848-2851|
-|[liouvillian-21.1](../papers/liouvillian/article.inc#L2899-L2914)|thm|The mean distribution of exponential intersections|see text|
+|[liouvillian-21.1](../papers/liouvillian/article.inc#L2899-L2914)|thm|The mean distribution of exponential intersections|2916-2982|
 |[liouvillian-22.1](../papers/liouvillian/article.inc#L2994-L3008)|thm|From a mean to every translate|3109-3126|
 |[liouvillian-22.2](../papers/liouvillian/article.inc#L3015-L3023)|lem|From a mean to every translate|3025-3084|
 |[liouvillian-22.3](../papers/liouvillian/article.inc#L3088-L3095)|lem|From a mean to every translate|3096-3107|
@@ -224,7 +224,7 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 |[liouvillian-22.5](../papers/liouvillian/article.inc#L3168-L3177)|lem|From a mean to every translate|3179-3197|
 |[liouvillian-22.6](../papers/liouvillian/article.inc#L3199-L3207)|prop|From a mean to every translate|3208-3223|
 |[liouvillian-22.7](../papers/liouvillian/article.inc#L3225-L3236)|rem|From a mean to every translate|see text|
-|[liouvillian-23.1](../papers/liouvillian/article.inc#L3249-L3252)|thm|An additive hypersurface and a moving multiplicative curve|see text|
+|[liouvillian-23.1](../papers/liouvillian/article.inc#L3249-L3252)|thm|An additive hypersurface and a moving multiplicative curve|3254-3392|
 |[liouvillian-24.1](../papers/liouvillian/article.inc#L3416-L3424)|thm|Several algebraic characters and one remaining equation|3545-3554|
 |[liouvillian-24.2](../papers/liouvillian/article.inc#L3457-L3467)|lem|Several algebraic characters and one remaining equation|3468-3477|
 |[liouvillian-24.3](../papers/liouvillian/article.inc#L3513-L3525)|prop|Several algebraic characters and one remaining equation|3526-3543|
@@ -269,20 +269,20 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 |[liouvillian-30.4](../papers/liouvillian/article.inc#L4976-L4992)|exmp|Effective exclusion on the multiplicative side|see text|
 |[liouvillian-30.5](../papers/liouvillian/article.inc#L4994-L5002)|cor|Effective exclusion on the multiplicative side|5003-5017|
 |[liouvillian-30.6](../papers/liouvillian/article.inc#L5021-L5027)|cor|Effective exclusion on the multiplicative side|5029-5050|
-|[liouvillian-31.1](../papers/liouvillian/article.inc#L5062-L5065)|prop|Excluding low relative rank|see text|
+|[liouvillian-31.1](../papers/liouvillian/article.inc#L5062-L5065)|prop|Excluding low relative rank|5067-5108|
 |[liouvillian-31.2](../papers/liouvillian/article.inc#L5111-L5118)|lem|Excluding low relative rank|5119-5122|
 |[liouvillian-31.3](../papers/liouvillian/article.inc#L5124-L5134)|prop|Excluding low relative rank|5136-5142|
 |[liouvillian-31.4](../papers/liouvillian/article.inc#L5161-L5164)|lem|Excluding low relative rank|5166-5177|
 |[liouvillian-31.5](../papers/liouvillian/article.inc#L5181-L5184)|thm|Excluding low relative rank|5186-5243|
-|[liouvillian-32.1](../papers/liouvillian/article.inc#L5253-L5259)|thm|Strong points for flags of step at most three|see text|
+|[liouvillian-32.1](../papers/liouvillian/article.inc#L5253-L5259)|thm|Strong points for flags of step at most three|5261-5335|
 |[liouvillian-32.2](../papers/liouvillian/article.inc#L5338-L5355)|thm|Strong points for flags of step at most three|5357-5375|
 |[liouvillian-33.1](../papers/liouvillian/article.inc#L5392-L5404)|lem|Specialization and a moving multiplicative translate|5406-5430|
 |[liouvillian-33.2](../papers/liouvillian/article.inc#L5437-L5445)|lem|Specialization and a moving multiplicative translate|5447-5455|
-|[liouvillian-33.3](../papers/liouvillian/article.inc#L5474-L5483)|thm|Specialization and a moving multiplicative translate|see text|
+|[liouvillian-33.3](../papers/liouvillian/article.inc#L5474-L5483)|thm|Specialization and a moving multiplicative translate|5485-5528|
 |[liouvillian-33.4](../papers/liouvillian/article.inc#L5531-L5534)|cor|Specialization and a moving multiplicative translate|5535-5538|
 |[liouvillian-33.5](../papers/liouvillian/article.inc#L5540-L5543)|cor|Specialization and a moving multiplicative translate|5544-5552|
 |[liouvillian-33.6](../papers/liouvillian/article.inc#L5554-L5562)|prop|Specialization and a moving multiplicative translate|5564-5591|
-|[liouvillian-34.1](../papers/liouvillian/article.inc#L5598-L5614)|thm|A dimension bound for rationally varying powers|see text|
+|[liouvillian-34.1](../papers/liouvillian/article.inc#L5598-L5614)|thm|A dimension bound for rationally varying powers|5616-6154|
 |[liouvillian-34.2](../papers/liouvillian/article.inc#L5616-L5622)|exmp|A dimension bound for rationally varying powers|see text|
 |[liouvillian-34.3](../papers/liouvillian/article.inc#L5624-L5627)|cor|A dimension bound for rationally varying powers|5628-5631|
 |[liouvillian-34.4](../papers/liouvillian/article.inc#L5633-L5642)|cor|A dimension bound for rationally varying powers|5643-5646|
@@ -310,7 +310,7 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 |[liouvillian-40.3](../papers/liouvillian/article.inc#L6705-L6714)|prop|Two ways to find points on an additive surface|6715-6733|
 |[liouvillian-40.4](../papers/liouvillian/article.inc#L6753-L6762)|thm|Two ways to find points on an additive surface|6764-6902|
 |[liouvillian-40.5](../papers/liouvillian/article.inc#L6904-L6913)|cor|Two ways to find points on an additive surface|6914-6917|
-|[liouvillian-41.1](../papers/liouvillian/article.inc#L6929-L6938)|thm|Questions about zeros, interpolation and formulas|see text|
+|[liouvillian-41.1](../papers/liouvillian/article.inc#L6929-L6938)|thm|Questions about zeros, interpolation and formulas|6940-6973|
 |[liouvillian-41.2](../papers/liouvillian/article.inc#L7001-L7016)|cor|Questions about zeros, interpolation and formulas|7018-7041|
 |[liouvillian-41.3](../papers/liouvillian/article.inc#L7043-L7046)|cor|Questions about zeros, interpolation and formulas|7047-7050|
 |[liouvillian-41.4](../papers/liouvillian/article.inc#L7065-L7068)|thm|Questions about zeros, interpolation and formulas|7070-7088|
@@ -336,7 +336,7 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 |Original text|Type|Section|Proof lines|
 |---|---|---|---|
 |[projections-1.1](../papers/projections/article.inc#L48-L51)|thm|Every centre in the plane|385-391|
-|[projections-1.2](../papers/projections/article.inc#L63-L72)|thm|Every centre in the plane|see text|
+|[projections-1.2](../papers/projections/article.inc#L63-L72)|thm|Every centre in the plane|275-322, 323-382|
 |[projections-2.1](../papers/projections/article.inc#L148-L156)|lem|Cylinders and a uniform estimate for the dense digits|158-180|
 |[projections-3.1](../papers/projections/article.inc#L193-L202)|lem|Fourier decay at a sequence of slopes|204-230|
 |[projections-3.2](../papers/projections/article.inc#L236-L243)|prop|Fourier decay at a sequence of slopes|245-273|
@@ -366,9 +366,9 @@ See the [audit notes](BASELINE.md) for the counting convention. The [JSON index]
 
 |Original text|Type|Section|Proof lines|
 |---|---|---|---|
-|[radial-1.1](../papers/radial/article.inc#L47-L67)|thm|The sampling problem|see text|
+|[radial-1.1](../papers/radial/article.inc#L47-L67)|thm|The sampling problem|275-336, 687-689|
 |[radial-1.2](../papers/radial/article.inc#L69-L84)|thm|The sampling problem|252-273|
-|[radial-1.3](../papers/radial/article.inc#L123-L133)|thm|The sampling problem|see text|
+|[radial-1.3](../papers/radial/article.inc#L123-L133)|thm|The sampling problem|338-476, 477-764|
 |[radial-1.4](../papers/radial/article.inc#L137-L140)|exmp|The sampling problem|see text|
 |[radial-2.1](../papers/radial/article.inc#L177-L197)|lem|A kernel on reduced fractions|199-229|
 |[radial-2.2](../papers/radial/article.inc#L231-L244)|lem|A kernel on reduced fractions|245-248|
