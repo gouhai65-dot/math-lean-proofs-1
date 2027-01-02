@@ -14,7 +14,7 @@ For the stated irreducible mixed Laurent equations with algebraic frequencies th
 
 [English PDF](https://aixiv.online/pdf/2701.01329) · [HTML](https://aixiv.online/html/2701.01329) · [LaTeX](https://aixiv.online/src/2701.01329v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
 
-The platform reported **checking** on 2027-01-02T13:11:06Z. No separate check timestamp was returned for this version.
+The platform reported **listed** on 2027-01-02T13:16:26Z. Check timestamp 2027-01-02T13:13:52.000Z.
 
 SHA-256 of the English source archive
 
@@ -31,6 +31,10 @@ The [source archive](https://aixiv.online/src/2701.01329v1) contains a standalon
 [Earlier project preprint, v0.15.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.15.0/papers/liouvillian/en.pdf)
 
 The numerical Schanuel inequality used here is Schanuel's conjecture, an open problem. The results that depend on this inequality are conditional.
+
+[Earlier text at the verification commit](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/papers/liouvillian/en.pdf)
+
+In Lemma 2.2 the substituted equations have coefficients in $K_T$, since the entries of $v$ and $\exp v$ belong to that field. They vanish at the tuple defining its algebraic locus, so they lie in the defining ideal over $K_T$. The argument takes (SC) as a hypothesis throughout. It does not use the cited external Lean file to establish (SC). The two references to Henriksson use the titles on the PDFs [Roots-v1.pdf](https://doi.org/10.5281/zenodo.25138081) and [Powers-v1.pdf](https://doi.org/10.5281/zenodo.25138599).
 
 [Original project text](../../papers/liouvillian) · §§2, 10, 15.
 

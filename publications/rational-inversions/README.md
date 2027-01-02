@@ -14,7 +14,7 @@ Under the numerical Schanuel inequality, the signed orders of finite zeros and p
 
 [English PDF](https://aixiv.online/pdf/2701.01317) · [HTML](https://aixiv.online/html/2701.01317) · [LaTeX](https://aixiv.online/src/2701.01317v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/rational-inversions) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
 
-The platform reported **listed** on 2027-01-02T13:10:46Z. Check timestamp 2027-01-02T12:37:59.000Z.
+The platform reported **listed** on 2027-01-02T13:16:18Z. Check timestamp 2027-01-02T12:37:59.000Z.
 
 SHA-256 of the English source archive
 
@@ -30,7 +30,9 @@ The [source archive](https://aixiv.online/src/2701.01317v1) contains a standalon
 
 [Earlier project preprint, v0.15.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.15.0/papers/liouvillian/en.pdf)
 
-The numerical Schanuel inequality used here is Schanuel's conjecture, an open problem. The results that depend on this inequality are conditional. The original discussion is in Theorem 41.4 and Corollary 41.5. Obtaining the target set means that every target belongs to the final field. In the factorization step of Lemma 2.2 a constant rational function would make the left side constant while the right side varies.
+The numerical Schanuel inequality used here is Schanuel's conjecture, an open problem. The results that depend on this inequality are conditional.
+
+[Earlier text at the verification commit](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/papers/liouvillian/en.pdf) The original discussion is in Theorem 41.4 and Corollary 41.5. Obtaining the target set means that every target belongs to the final field. In the factorization step of Lemma 2.2 a constant rational function would make the left side constant while the right side varies.
 
 [Original project text](../../papers/liouvillian) · §41.4–41.5.
 

@@ -481,7 +481,7 @@
         "submitted": "2027-01-02T12:48:20.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:45Z"
+        "status_as_of": "2027-01-02T13:16:16Z"
       }
     },
     {
@@ -533,7 +533,7 @@
         "submitted": "2027-01-02T12:48:20.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:45Z"
+        "status_as_of": "2027-01-02T13:16:16Z"
       }
     },
     {
@@ -585,7 +585,7 @@
         "submitted": "2027-01-02T12:48:20.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:45Z"
+        "status_as_of": "2027-01-02T13:16:16Z"
       }
     },
     {
@@ -674,7 +674,7 @@
         "submitted": "2027-01-02T12:48:20.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:45Z"
+        "status_as_of": "2027-01-02T13:16:16Z"
       }
     },
     {
@@ -724,7 +724,7 @@
         "submitted": "2027-01-02T12:48:20.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:45Z"
+        "status_as_of": "2027-01-02T13:16:16Z"
       }
     },
     {
@@ -774,7 +774,7 @@
         "submitted": "2027-01-02T12:48:20.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:45Z"
+        "status_as_of": "2027-01-02T13:16:16Z"
       }
     },
     {
@@ -824,7 +824,7 @@
         "submitted": "2027-01-02T12:48:20.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:45Z"
+        "status_as_of": "2027-01-02T13:16:16Z"
       }
     },
     {
@@ -914,7 +914,7 @@
         "submitted": "2027-01-02T12:48:20.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:45Z"
+        "status_as_of": "2027-01-02T13:16:16Z"
       }
     },
     {
@@ -1036,7 +1036,7 @@
         "submitted": "2027-01-02T11:54:30.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:40Z"
+        "status_as_of": "2027-01-02T13:15:52Z"
       }
     },
     {
@@ -1412,7 +1412,7 @@
         "submitted": "2027-01-02T11:54:30.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:40Z"
+        "status_as_of": "2027-01-02T13:15:52Z"
       }
     },
     {
@@ -1464,7 +1464,7 @@
         "submitted": "2027-01-02T11:54:30.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:40Z"
+        "status_as_of": "2027-01-02T13:15:52Z"
       }
     },
     {
@@ -1512,7 +1512,7 @@
         "submitted": "2027-01-02T11:54:30.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:40Z"
+        "status_as_of": "2027-01-02T13:15:52Z"
       }
     },
     {
@@ -1680,7 +1680,7 @@
         "submitted": "2027-01-02T12:37:40.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:11:02Z"
+        "status_as_of": "2027-01-02T13:16:20Z"
       }
     },
     {
@@ -1731,7 +1731,7 @@
         "submitted": "2027-01-02T12:37:40.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:11:02Z"
+        "status_as_of": "2027-01-02T13:16:20Z"
       }
     },
     {
@@ -1784,7 +1784,7 @@
         "submitted": "2027-01-02T12:37:40.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:11:02Z"
+        "status_as_of": "2027-01-02T13:16:20Z"
       }
     },
     {
@@ -1872,7 +1872,7 @@
         "submitted": "2027-01-02T12:37:40.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:11:02Z"
+        "status_as_of": "2027-01-02T13:16:20Z"
       }
     },
     {
@@ -1925,7 +1925,7 @@
         "submitted": "2027-01-02T12:37:40.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:11:02Z"
+        "status_as_of": "2027-01-02T13:16:20Z"
       }
     },
     {
@@ -4683,9 +4683,9 @@
         "version": 1,
         "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width",
         "submitted": "2027-01-02T13:09:41.000Z",
-        "check": "checking",
-        "listed": false,
-        "status_as_of": "2027-01-02T13:11:06Z"
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T13:16:26Z"
       }
     },
     {
@@ -4843,9 +4843,9 @@
         "version": 1,
         "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width",
         "submitted": "2027-01-02T13:09:41.000Z",
-        "check": "checking",
-        "listed": false,
-        "status_as_of": "2027-01-02T13:11:06Z"
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T13:16:26Z"
       }
     },
     {
@@ -5364,9 +5364,9 @@
         "version": 1,
         "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width",
         "submitted": "2027-01-02T13:09:41.000Z",
-        "check": "checking",
-        "listed": false,
-        "status_as_of": "2027-01-02T13:11:06Z"
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T13:16:26Z"
       }
     },
     {
@@ -6214,9 +6214,9 @@
         "version": 1,
         "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/slope-width",
         "submitted": "2027-01-02T13:09:41.000Z",
-        "check": "checking",
-        "listed": false,
-        "status_as_of": "2027-01-02T13:11:06Z"
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T13:16:26Z"
       }
     },
     {
@@ -7272,7 +7272,7 @@
         "submitted": "2027-01-02T12:05:10.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:42Z"
+        "status_as_of": "2027-01-02T13:15:53Z"
       }
     },
     {
@@ -7324,7 +7324,7 @@
         "submitted": "2027-01-02T12:05:10.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:42Z"
+        "status_as_of": "2027-01-02T13:15:53Z"
       }
     },
     {
@@ -7385,7 +7385,7 @@
         "submitted": "2027-01-02T12:05:10.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:42Z"
+        "status_as_of": "2027-01-02T13:15:53Z"
       }
     },
     {
@@ -10304,9 +10304,9 @@
         "version": 1,
         "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters",
         "submitted": "2027-01-02T12:59:06.000Z",
-        "check": "checking",
-        "listed": false,
-        "status_as_of": "2027-01-02T13:11:04Z"
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T13:16:22Z"
       }
     },
     {
@@ -10360,9 +10360,9 @@
         "version": 1,
         "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters",
         "submitted": "2027-01-02T12:59:06.000Z",
-        "check": "checking",
-        "listed": false,
-        "status_as_of": "2027-01-02T13:11:04Z"
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T13:16:22Z"
       }
     },
     {
@@ -10412,9 +10412,9 @@
         "version": 1,
         "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters",
         "submitted": "2027-01-02T12:59:06.000Z",
-        "check": "checking",
-        "listed": false,
-        "status_as_of": "2027-01-02T13:11:04Z"
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T13:16:22Z"
       }
     },
     {
@@ -10461,9 +10461,9 @@
         "version": 1,
         "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters",
         "submitted": "2027-01-02T12:59:06.000Z",
-        "check": "checking",
-        "listed": false,
-        "status_as_of": "2027-01-02T13:11:04Z"
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T13:16:22Z"
       }
     },
     {
@@ -10515,9 +10515,9 @@
         "version": 1,
         "directory": "https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters",
         "submitted": "2027-01-02T12:59:06.000Z",
-        "check": "checking",
-        "listed": false,
-        "status_as_of": "2027-01-02T13:11:04Z"
+        "check": "listed",
+        "listed": true,
+        "status_as_of": "2027-01-02T13:16:22Z"
       }
     },
     {
@@ -12608,7 +12608,7 @@
         "submitted": "2027-01-02T12:26:35.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:46Z"
+        "status_as_of": "2027-01-02T13:16:18Z"
       }
     },
     {
@@ -12662,7 +12662,7 @@
         "submitted": "2027-01-02T12:26:35.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:46Z"
+        "status_as_of": "2027-01-02T13:16:18Z"
       }
     },
     {
@@ -13370,7 +13370,7 @@
         "submitted": "2027-01-02T11:42:29.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:43Z"
+        "status_as_of": "2027-01-02T13:16:08Z"
       }
     },
     {
@@ -13419,7 +13419,7 @@
         "submitted": "2027-01-02T11:42:29.000Z",
         "check": "listed",
         "listed": true,
-        "status_as_of": "2027-01-02T13:10:43Z"
+        "status_as_of": "2027-01-02T13:16:08Z"
       }
     },
     {

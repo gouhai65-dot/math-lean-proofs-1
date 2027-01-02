@@ -14,7 +14,7 @@ The excess of independent vanishing invariant forms over codimension gives a num
 
 [English PDF](https://aixiv.online/pdf/2701.01326) · [HTML](https://aixiv.online/html/2701.01326) · [LaTeX](https://aixiv.online/src/2701.01326v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/short-characters) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
 
-The platform reported **checking** on 2027-01-02T13:11:04Z. No separate check timestamp was returned for this version.
+The platform reported **listed** on 2027-01-02T13:16:22Z. Check timestamp 2027-01-02T13:13:45.000Z.
 
 SHA-256 of the English source archive
 
@@ -29,6 +29,14 @@ The [source archive](https://aixiv.online/src/2701.01326v1) contains a standalon
 ## Provenance
 
 [Earlier project preprint, v0.15.0](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/v0.15.0/papers/liouvillian/en.pdf)
+
+[Earlier text at the verification commit](https://github.com/gouhai65-dot/math-lean-proofs-1/blob/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/papers/liouvillian/en.pdf)
+
+**Details for Lemma 2.1.** Each row paired with the column U has value $U_i^q$ both before and after replacement. For a difference row $U_i e_j-U_j e_i$, contract the alternating product of $e_i,e_j$ and the other $c-1$ rows with U. This product vanishes in rank $c$. Its contraction expresses the determinant with the difference row as a sum of minors multiplied by the other row pairings, up to signs. Every summand lies in $(U_1^q,\ldots,U_c^q)$. Replacing the rows one at a time therefore preserves the determinant modulo this ideal.
+
+At a different selected point Q every squared combination lies in the square of the maximal ideal. In the tensor product used in the proof, choose a coordinate with $P_i\ne Q_i$. The element $U_i-V_i$ is a nonzero scalar plus a nilpotent, hence invertible. The adjugate identity makes the determinant vanish in that tensor product. Applying a linear functional in the first factor preserves this vanishing modulo the square of the ideal at Q.
+
+**Corollary 4.2.** By Lemma 4.1, a form in L vanishes on Z exactly when it annihilates the Lie algebra of H. Thus $b_Z$ is the rank of the restrictions of these forms to that Lie algebra. Their common kernel there is the Lie algebra of the intersection of H and J.
 
 [Original project text](../../papers/liouvillian) · 4819–5016.
 

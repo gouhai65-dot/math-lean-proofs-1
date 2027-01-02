@@ -14,7 +14,7 @@ For two rational orders, pairs of positive Bessel zeros with a fixed positive re
 
 [English PDF](https://aixiv.online/pdf/2701.01297) · [HTML](https://aixiv.online/html/2701.01297) · [LaTeX](https://aixiv.online/src/2701.01297v2) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/bessel-phases) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
 
-The platform reported **listed** on 2027-01-02T13:10:40Z. Check timestamp 2027-01-02T12:01:54.000Z.
+The platform reported **listed** on 2027-01-02T13:15:52Z. Check timestamp 2027-01-02T12:01:54.000Z.
 
 SHA-256 of the English source archive
 

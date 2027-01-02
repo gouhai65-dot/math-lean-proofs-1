@@ -14,7 +14,7 @@ For each prescribed finite p greater than one, sufficiently large odd bases give
 
 [English PDF](https://aixiv.online/pdf/2701.01309) · [HTML](https://aixiv.online/html/2701.01309) · [LaTeX](https://aixiv.online/src/2701.01309v1) · [BibTeX](aixiv.bib) · [Original verification directory](https://github.com/gouhai65-dot/math-lean-proofs-1/tree/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224/publications/digit-observers) · [Commit](https://github.com/gouhai65-dot/math-lean-proofs-1/commit/14b45fe94ef2ca1910c3ce1aa2aa91050f7e5224)
 
-The platform reported **listed** on 2027-01-02T13:10:43Z. Check timestamp 2027-01-02T11:48:38.000Z.
+The platform reported **listed** on 2027-01-02T13:16:08Z. Check timestamp 2027-01-02T11:48:38.000Z.
 
 SHA-256 of the English source archive
 
