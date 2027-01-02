@@ -51,13 +51,13 @@ def objects(r):
             todo.extend(o)
 
 
-def review(path, links, keys):
+def review(path, links, keys, author="Arithmetic and Fractals"):
     raw = path.read_bytes()
     require(raw.strip().endswith(b"%%EOF") and raw.count(b"startxref") == 1, path)
     r = PdfReader(path, strict=True)
     require(not r.is_encrypted and len(r.pages) > 0 and not r.attachments, path)
     md = dict(r.metadata or {})
-    require(md.get("/Author") == "Arithmetic and Fractals" and md.get("/Title"), (path, md.keys()))
+    require(md.get("/Author") == author and md.get("/Title"), (path, md.keys()))
     require(not (set(md)-META) and not CHECK.search(str(md)), path)
     root = r.trailer["/Root"]
     require(isinstance(root.get("/OpenAction", []), (list, ArrayObject)), "action on open")

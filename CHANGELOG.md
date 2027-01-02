@@ -1,5 +1,11 @@
 # Changelog
 
+## Research audit · 2027-01-02
+
+- Index the 15 released texts, their publication dates, source history and declaration signatures.
+- Rebuild both editions, test the verification scripts and distinguish the two Lean environments.
+- Compare the claims about exponential equations with the December preprints. Clarify the reference to Burnol in the palindrome paper. Preserve the original editions.
+
 ## 0.15.0 · 2026-12-29
 
 - Add the bilingual study of Liouvillian closure, exponential systems and the cost of recovering a target field. Credit the earlier root theorems and give a separate proof audit.

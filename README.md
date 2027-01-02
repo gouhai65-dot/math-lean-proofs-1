@@ -4,6 +4,10 @@
 
 These bilingual preprints study exponential systems and Liouvillian closure, Riccati equations and Bessel zeros, palindromic Dirichlet series, ellipse perimeters, Roman domination on cylinders, signed growth of divisor sums, Flint–Hills series, rational approximation, extremal power sums, finite orbit tests, large trigonometric sums, radial limits and projections of digit measures. Each paper includes its own hypotheses, proofs and limits. The [proof guide](FORMALIZATION.md) identifies exactly what can be checked in Lean.
 
+## Verification and attribution
+
+The [release audit](research-audit/BASELINE.md) indexes [each numbered statement](research-audit/INVENTORY.md) and records the [Lean replay](research-audit/FORMALIZATION.md). The [comparison with Wang, Henriksson and Chen](research-audit/PRIORITY.md) separates logical implication from evidence about dates. The papers below retain their original release text. Arithmetic and Fractals is the project name.
+
 ## Can ordinary Lambert $W$ recover a missing root of $\tan x=x$?
 
 [**Independence over Liouvillian numbers and the cost of exponential systems**](papers/liouvillian/en.pdf) · [中文论文](papers/liouvillian/zh.pdf) · [Source](papers/liouvillian/article.inc) · [Bibliography](papers/liouvillian/references.bib) · [Tangent roots in Lean](lean/ExactResults/LiouvillianTangentRoots.lean) · [Guide](docs/liouvillian.md)

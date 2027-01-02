@@ -1,5 +1,7 @@
 # Results and limits
 
+See the [statement inventory](research-audit/INVENTORY.md) and the [exponential-graph comparison and reference correction](research-audit/PRIORITY.md) for the evidence behind the release.
+
 ## Independence over Liouvillian numbers and the cost of exponential systems
 
 [English paper](papers/liouvillian/en.pdf) · [中文论文](papers/liouvillian/zh.pdf) · [Reading guide](docs/liouvillian.md) · [Statement index](docs/liouvillian/INDEX.md) · [Inventory](docs/liouvillian/RESULTS.json)

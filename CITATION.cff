@@ -4,8 +4,7 @@ title: "Arithmetic and Fractals"
 type: software
 authors:
   - name: "Anonymous"
-version: 0.15.0
-date-released: 2026-12-29
+version: "0.15.0-audit.1"
 abstract: "Bilingual mathematical preprints with Lean proofs for selected results and reproducible verification scripts."
 keywords:
   - fractal geometry

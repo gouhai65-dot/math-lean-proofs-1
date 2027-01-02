@@ -1,5 +1,7 @@
 # Proof status
 
+For the two toolchains, assumptions, and the L0–L4 scale of this audit, see the [replay report](research-audit/FORMALIZATION.md). Historical coverage labels below retain their original definitions.
+
 [Liouvillian closure](papers/liouvillian/en.pdf) · [Riccati and Bessel](papers/bessel/en.pdf) · [Palindromes](papers/palindromes/en.pdf) · [Seven perimeters](papers/seven/en.pdf) · [Ellipses](papers/ellipses/en.pdf) · [Cylinders](papers/cylinders/en.pdf) · [Signed growth](papers/directions/en.pdf) · [Flint–Hills series](papers/flint/en.pdf) · [Moving quadratic targets](papers/quadratic/en.pdf) · [Three phases](papers/sector/en.pdf) · [Prescribed exponents](papers/exponents/en.pdf) · [Moving arcs](papers/arcs/en.pdf) · [Planar projections](papers/projections/en.pdf) · [Translated sums](papers/tents/en.pdf) · [Radial returns](papers/radial/en.pdf) · [Audit script](scripts/check_lean.py) · [Full list of checked names](lean/Audit.lean)
 
 The toolchain is [Lean 4.37.1](lean/lean-toolchain) with [Mathlib commit 58f6e1a](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [manifest](lean/lake-manifest.json) fixes the transitive package revisions.

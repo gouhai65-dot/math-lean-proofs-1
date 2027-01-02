@@ -4,6 +4,10 @@
 
 本项目收录指数方程组与 Liouvillian 闭包、Riccati 方程与贝塞尔零点、回文数狄利克雷级数、椭圆周长、圆柱图的罗马支配、半阶约数和的正负增长、Flint–Hills 级数、有理逼近、幂和极值、有限轨道检验、三角和大值、径向极限与数字测度投影的双语预印稿。每篇都写明假设、证明和适用边界。可由 Lean 核查的部分见[形式化说明](FORMALIZATION.md)。
 
+## 复核与归属
+
+[底本记录](research-audit/BASELINE.md)列出[逐项编号](research-audit/INVENTORY.md)与 [Lean 重放范围](research-audit/FORMALIZATION.md)。[与 Wang、Henriksson 和 Chen 的比较](research-audit/PRIORITY.md)把数学蕴含和时间证据分开。下列预印稿保留发行原文。Arithmetic and Fractals 是项目名称。
+
 ## 已知其余正根，能用普通 Lambert $W$ 找回 $\tan x=x$ 的一个正根吗？
 
 [**Liouvillian 数域上的代数无关性与指数方程组的求解成本**](papers/liouvillian/zh.pdf) · [English paper](papers/liouvillian/en.pdf) · [双语源稿](papers/liouvillian/article.inc) · [书目](papers/liouvillian/references.bib) · [正切根的 Lean 证明](lean/ExactResults/LiouvillianTangentRoots.lean) · [专题指南](docs/liouvillian.md)
